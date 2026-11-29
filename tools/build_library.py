@@ -18,7 +18,7 @@ def voice(n):
     except Exception as e:return ''
 rows=[]
 for r in L.R:
-    fn='Reel %d - %s'%(r['n'],r['title'].replace("'",""));
+    fn=re.sub(r'[?:*"<>|/\\]','','Reel %d - %s'%(r['n'],r['title'].replace("'","")));
     folder=f"{OUT}/{r['date']} ({day(r['date'])})/{fn}";os.makedirs(folder,exist_ok=True)
     cap=f"""REEL {r['n']}: {r['title']}
 Post date: {r['date']} ({day(r['date'])})

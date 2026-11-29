@@ -3,7 +3,7 @@ Each date has its own folder. Every short has its own folder with the video (wit
 
 | Date | Day | Type | Video |
 |---|---|---|---|
-| 2026-11-29 | Sunday | Short | Reel 7 - Did Narada Ruin Dakshas Sons? |
+| 2026-11-29 | Sunday | Short | Reel 7 - Did Narada Ruin Dakshas Sons |
 | 2026-11-30 | Monday | Long video | EP03 - The Destroyer Who Made Humans |
 | 2026-11-30 | Monday | Short | Reel 15 - Why Garuda Serves Vishnu |
 | 2026-12-01 | Tuesday | Short | Reel 17 - The God Who Tore Out His Eye |
