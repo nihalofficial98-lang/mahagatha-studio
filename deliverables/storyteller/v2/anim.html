@@ -303,7 +303,7 @@ function diya(t){const x=210,y=1640+110*0;g.save();g.translate(x,y);g.scale(1.5,
  g.fillStyle='#fff3b0';g.beginPath();g.moveTo(sw*.6,-72*fl);g.quadraticCurveTo(15,-34,0,-8);g.quadraticCurveTo(-15,-34,sw*.6,-72*fl);g.fill();g.restore();
  for(let i=0;i<7;i++){const a=(t*.4+i/7)%1;g.fillStyle='rgba(255,'+(170+i*10)+',70,'+(.9*(1-a))+')';g.beginPath();g.arc(x+Math.sin(i*5+t*2)*40,y-120-a*320,3.2*(1-a)+1,0,7);g.fill()}}
 // ---------- one scene ----------
-const T0=2.7,T1=6.7;
+const T0=1.5,T1=4.9;
 function scene(t){
  g.drawImage(bgc,0,0);
  // twinkle
@@ -319,7 +319,7 @@ function scene(t){
   shiva(sx,gy,1.0,phi,tq);
  }
  // old man + lamp light
- const talk=t>.4&&t<7.4;
+ const talk=t>.2&&t<4.4;
  rg(210,1560,1100,[[0,'rgba(255,190,90,.42)'],[.4,'rgba(255,140,50,.13)'],[1,'rgba(0,0,0,0)']]);
  sage(t,talk);
  const fk=1+.08*Math.sin(t*23)+.05*Math.sin(t*37);
@@ -329,13 +329,13 @@ function scene(t){
  g.globalCompositeOperation='overlay';g.globalAlpha=.55;g.drawImage(gr,(Math.floor(t*12)%5)*7,(Math.floor(t*12)%3)*5);g.globalAlpha=1;g.globalCompositeOperation='source-over';
  // text
  g.textAlign='center';g.lineJoin='round';
- if(t>6.3&&t<7.7){g.globalAlpha=Math.min(1,(t-6.3)/.25)*Math.min(1,(7.7-t)/.2);g.font='bold 52px FreeSans, sans-serif';const s3='सुनो… ध्यान से।';g.strokeStyle='#120408';g.lineWidth=12;g.strokeText(s3,540,1790);g.fillStyle='#fff';g.fillText(s3,540,1790);g.globalAlpha=1}
- if(t>2.6&&t<7.2){const a=Math.min(1,(t-2.6)/.4)*Math.min(1,(7.2-t)/.4);g.globalAlpha=a;g.font='bold 60px FreeSans, sans-serif';[['कैसे शिव जी एक असुर से',120],['मरते-मरते बचे',190]].forEach(([s,y],i)=>{g.strokeStyle='#120408';g.lineWidth=14;g.strokeText(s,540,y);g.fillStyle=i?'#ffd24a':'#fff';g.fillText(s,540,y)});g.globalAlpha=1}
- if(t>.4&&t<2.6){const a=Math.min(1,(t-.4)/.3)*Math.min(1,(2.6-t)/.2);g.globalAlpha=a;g.font='bold 52px FreeSans, sans-serif';const s='आज हम Mystery Puran में जानेंगे कि…';g.strokeStyle='#120408';g.lineWidth=12;g.strokeText(s,540,1790);g.fillStyle='#fff';g.fillText(s,540,1790);g.globalAlpha=1}
+ if(false){g.globalAlpha=Math.min(1,(t-6.3)/.25)*Math.min(1,(7.7-t)/.2);g.font='bold 52px FreeSans, sans-serif';const s3='सुनो… ध्यान से।';g.strokeStyle='#120408';g.lineWidth=12;g.strokeText(s3,540,1790);g.fillStyle='#fff';g.fillText(s3,540,1790);g.globalAlpha=1}
+ if(t>1.4&&t<5.1){const a=Math.min(1,(t-1.4)/.3)*Math.min(1,(5.1-t)/.3);g.globalAlpha=a;g.font='bold 60px FreeSans, sans-serif';[['शिव जी एक असुर के हाथों',120],['मरते-मरते बचे थे!',190]].forEach(([s,y],i)=>{g.strokeStyle='#120408';g.lineWidth=14;g.strokeText(s,540,y);g.fillStyle=i?'#ffd24a':'#fff';g.fillText(s,540,y)});g.globalAlpha=1}
+ if(t>.2&&t<1.7){const a=Math.min(1,(t-.2)/.2)*Math.min(1,(1.7-t)/.2);g.globalAlpha=a;g.font='bold 52px FreeSans, sans-serif';const s='क्या आप जानते हैं कि…';g.strokeStyle='#120408';g.lineWidth=12;g.strokeText(s,540,1790);g.fillStyle='#fff';g.fillText(s,540,1790);g.globalAlpha=1}
 }
 function frame(t){g=og;g.clearRect(0,0,W,H);scene(t);
  mg.save();mg.clearRect(0,0,W,H);
- const u=Math.max(0,Math.min(1,(t-7.6)/1.7));
+ const u=Math.max(0,Math.min(1,(t-4.5)/1.5));
  if(u>0){const s=1+Math.pow(u,2.2)*9;mg.filter='blur('+(u*u*22)+'px)';mg.translate(210,1585);mg.scale(s,s);mg.translate(-210,-1585)}
  mg.drawImage(off,0,0);mg.restore();mg.filter='none';
  if(u>0){const a=Math.pow(u,1.6);const q=mg.createRadialGradient(W/2,H*.45,0,W/2,H*.45,1100);q.addColorStop(0,'rgba(255,238,190,'+a+')');q.addColorStop(1,'rgba(232,160,64,'+a*.95+')');mg.fillStyle=q;mg.fillRect(0,0,W,H)}
