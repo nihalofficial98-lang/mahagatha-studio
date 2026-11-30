@@ -24,7 +24,7 @@ CAST=_cast();PFX=_pfx();OBJ=_obj();POSES=_poses();EMO=_emo();FORE=_bgf()
 BG='vista cloudscape earth pillar cel storm voidR night dusk moon palace dawn amber cosmos sea plain yagna kailash garden cosmicsea vaikuntha ashram kacha_room_night forest feasthall council'.split()
 BANNED_FX={'heart','sparkle','fximg'}   # owner rule: no hearts, stars, sparkles; fximg = legacy alias of pfx
 FX=sorted((set(re.findall(r"k==='(\w+)'",rd('scenes.js')))|set(re.findall(r'FXV2\.(\w+)=',''.join(rd(f) for f in ('v2_scenes.js','paper_fx.js')))))-BANNED_FX)
-GRADES='cel warm red night pal cool dark amb earth void ep07_dark'.split()   # ep07_dark = look preset (tint + vignette + matte firelit figures)
+GRADES='cel warm red night pal cool dark amb earth void ep07_dark dark_edge'.split()   # ep07_dark = look preset (tint + vignette + matte firelit figures)
 TRANS=['cut','fade','wipe','iris','flash']
 MOOD_KEYS='smile sad surp anger mouth lx ly blink turn wide laugh smirk tears brow'.split()
 if __name__=='__main__':

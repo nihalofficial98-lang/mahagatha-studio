@@ -221,3 +221,5 @@ SPEC['reel22'].setdefault('over',{}).update({
  18:dict(scene='night',bg='dusk',vertical={'focus':'kalki'},chars=KR(),fx=[pfx('mist_wisps',None,640,600,640,'mist over the village of Shambhala',alpha=.7,behind=True),pfx('red_energy_pulse',None,640,420,460,'a red glow of power',alpha=.6,behind=True)]),
  19:dict(scene='ember',bg='storm',chars=[dict(who='kalki',x=640,y=700,s=1.0,_face=.4,flip=1,pose='stand',emo='rage',look=700,prop='sword')],fx=[pfx('lightning_forks',None,640,260,560,'a storm over the dangerous avatar',alpha=.9,behind=True),pfx('red_energy_pulse',None,640,420,420,'a red glow of danger',alpha=.8,behind=True)]),
 })
+
+SPEC['reel19d']=SPEC['reel19']

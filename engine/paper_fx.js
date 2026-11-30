@@ -163,11 +163,11 @@ const E={
   for(let i=0;i<n;i++){const kk=kind==='mix'?ORD[i%9]:kind,x=(r()-.5)*w*1.6,y=(r()-.5)*w*1.4+((t*20+i*13)%40)*.0,s=w*(.12+r()*.1);ctx.save();ctx.translate(x,y);glow(0,0,s*1.6,'255,240,220',.18);one(kk,s,(r()-.5)*.8);ctx.restore()}}},
  // full-frame paper-cut scenery for the reels. F.kind: forest_dusk | temple_dawn | palace_night | battle_fire | sea_night | cosmos | heaven | village_dusk | hills_night | kailash ; F.pal: ember | indigo | brown | night | teal
  scene_kit:{s:0,f(w,t,F){const W=w,H=w*.5625,X0=-W/2,Y0=-H/2,kind=F.kind||'hills_night',pal=F.pal||'indigo';
-   const SKY={ember:['#12060c','#4a1420','#a83a28','#f09a4a'],indigo:['#0c0820','#2a1858','#5a3a80','#c07a8a'],brown:['#100a06','#36220e','#7a4a24','#e0a860'],night:['#04050c','#0c1636','#1c3470','#5a78b8'],teal:['#04101a','#0c3640','#1c7a78','#9ad0b8']}[pal];
+   const SKY={ember:['#12060c','#4a1420','#a83a28','#f09a4a'],indigo:['#0c0820','#2a1858','#5a3a80','#c07a8a'],brown:['#100a06','#36220e','#7a4a24','#e0a860'],night:['#04050c','#0c1636','#1c3470','#5a78b8'],teal:['#04101a','#0c3640','#1c7a78','#9ad0b8'],void:['#010103','#05050c','#101020','#2a2a44'],dark_ember:['#030102','#14060a','#3c0e14','#7c2418']}[pal];
    const mix=(a,b,k)=>{const h=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)),A=h(a),B=h(b);return'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*k)).join(',')+')'};
    const HL=[mix(SKY[2],'#000000',.4),mix(SKY[2],'#000000',.58),mix(SKY[2],'#000000',.74),mix(SKY[2],'#000000',.88)];
    const g=ctx.createLinearGradient(0,Y0,0,Y0+H);SKY.forEach((c,i)=>g.addColorStop(i/3,c));ctx.fillStyle=g;ctx.fillRect(X0,Y0,W,H);
-   const r=rng(5);const dark=pal==='night'||pal==='indigo'||pal==='ember';
+   const r=rng(5);const dark=pal==='night'||pal==='indigo'||pal==='ember'||pal==='void'||pal==='dark_ember';
    if(kind==='cosmos'||dark){for(let i=0;i<70;i++){const sx=X0+r()*W,sy=Y0+r()*H*.55,sz=.8+r()*1.8;ctx.globalAlpha=.4+.5*Math.abs(Math.sin(t*1.5+i));ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(sx,sy,sz,0,TAU);ctx.fill()}ctx.globalAlpha=1}
    const orb=(x,y,rr,rgb,fill)=>{glow(x,y,rr*3.4,rgb,.35);ctx.fillStyle=fill;ctx.beginPath();ctx.arc(x,y,rr,0,TAU);ctx.fill()};
    if(kind==='temple_dawn'||kind==='forest_dusk'||kind==='village_dusk')orb(-30,Y0+H*.4,52,'255,190,120','#ffe6b0');
@@ -289,13 +289,25 @@ const E={
  palm_leaf:{s:0,f(w,t,F){V2.FX.palm_leaf(ctx,w,t,F)}},
  blood_splash:{s:0,f(w,t,F){V2.FX.blood_splash(ctx,w,t,F)}},
  wild_flowers:{s:0,f(w,t,F){V2.FX.wild_flowers(ctx,w,t,F)}},
+ thunder_edge:{s:0,f(w,t,F){ // dark-edge thunder: a thin sharp forked bolt that strikes for a split second under black clouds, white-blue core, no soft blobs
+  const cyc=2.4,ph=(t%cyc),st=Math.floor(t/cyc),hit=ph<.5?Math.max(0,1-ph/.5):0,dbl=ph>.62&&ph<.72?.7:0,k=Math.max(hit*(hit>.55?1:(.35+.65*Math.abs(Math.sin(ph*60)))),dbl);if(k<.04)return;
+  const sd=31+st*7,r=rng(sd),L=w*1.15,N=16,pts=[[0,-L*.12]];let x=0;for(let i=1;i<=N;i++){x+=(r()-.5)*w*(i<3?.1:.2);pts.push([x,-L*.12+i/N*L])}
+  const strokeP=(P,lw,col,al)=>{ctx.globalAlpha=k*al;ctx.strokeStyle=col;ctx.lineWidth=lw;ctx.lineJoin='miter';ctx.lineCap='butt';ctx.beginPath();P.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));ctx.stroke()};
+  const br=[];[4,7,10,13].forEach((j,i)=>{if(r()<.2)return;const P=[[pts[j][0],pts[j][1]]];let bx=pts[j][0],by=pts[j][1];const dir=(i%2?1:-1),n=4+Math.floor(r()*3);for(let m=1;m<=n;m++){bx+=dir*(10+r()*26)*(w/500);by+=(14+r()*22)*(w/500);P.push([bx,by])}br.push(P)});
+  add(()=>{ctx.fillStyle='rgba(170,190,255,'+(.17*k)+')';ctx.fillRect(-w*3,-w*3,w*6,w*6);
+   [pts,...br].forEach((P,i)=>{const m=i?.5:1;strokeP(P,14*m,'rgba(110,140,255,1)',.10);strokeP(P,6*m,'rgba(170,200,255,1)',.35);strokeP(P,3.2*m,'#eef4ff',.95);strokeP(P,1.4*m,'#ffffff',1)})
+   glow(pts[N][0],pts[N][1],w*.18,'200,215,255',.55*k)})}},
+ smoke_dark:{s:0,am:1,f(w,t,F){ // heavy black smoky clouds drifting slowly; lit faintly from above so the shape reads
+  const r=rng(21);for(let layer=0;layer<3;layer++){for(let i=0;i<9;i++){const bx=((i/9+layer*.31+t*(.006+layer*.004))%1.3-.15)*w*1.5-w*.75,by=-w*.1+layer*w*.12+Math.sin(t*.3+i*2+layer)*8+(r()-.5)*w*.1,rr=w*(.2+r()*.22+layer*.03),a=.5+layer*.12;
+     const g=ctx.createRadialGradient(bx,by-rr*.25,rr*.05,bx,by,rr);g.addColorStop(0,'rgba(6,6,12,'+a+')');g.addColorStop(.6,'rgba(8,8,16,'+(a*.55)+')');g.addColorStop(1,'rgba(8,8,16,0)');ctx.fillStyle=g;ctx.beginPath();ctx.ellipse(bx,by,rr*1.35,rr*.7,0,0,TAU);ctx.fill();
+     const e=ctx.createRadialGradient(bx,by-rr*.55,0,bx,by-rr*.55,rr*.7);e.addColorStop(0,'rgba(120,130,170,.10)');e.addColorStop(1,'rgba(120,130,170,0)');ctx.fillStyle=e;ctx.beginPath();ctx.ellipse(bx,by-rr*.4,rr,rr*.38,0,0,TAU);ctx.fill()}}}},
  whirlpool_churn:{s:0,am:1.8,f(w,t){ctx.save();ctx.scale(1,.5);glow(0,0,w*.5,'90,170,230',.35);for(let k=0;k<5;k++){ctx.save();ctx.rotate(k*TAU/5);ctx.strokeStyle=k%2?'rgba(170,225,255,.75)':'rgba(60,140,210,.8)';ctx.lineWidth=w*.03*(1-k*.08);ctx.lineCap='round';ctx.beginPath();
   for(let i=0;i<=40;i++){const u=i/40,R=w*.48*(1-u),an=u*4.4;ctx.lineTo(Math.cos(an)*R,Math.sin(an)*R)}ctx.stroke();ctx.restore()}glow(0,0,w*.1,'10,30,70',.8);ctx.restore()}}
 };
 window.PFX=E;
 /* looks: a shot preset chosen by its grade name (shot.look or shot.grade = 'ep07_dark'): soft-light tint, heavy vignette, low bloom, and for
    every figure (unless the figure sets its own): warm firelight key + soft ember rim + matte filter (less saturation, no gloss) */
-window.LOOKS={ep07_dark:{grade:'rgba(150,60,20,0.26)',vig:.66,bloom:.02,key:'255,140,70',rim:'rgba(255,140,70,.38)',filt:'saturate(.78) brightness(.9) contrast(1.05)'}};
+window.LOOKS={dark_edge:{grade:'rgba(6,6,26,0.5)',vig:.86,bloom:.012,key:'130,160,255',rim:'rgba(170,200,255,.62)',filt:'saturate(.5) brightness(.8) contrast(1.38)'},ep07_dark:{grade:'rgba(150,60,20,0.26)',vig:.66,bloom:.02,key:'255,140,70',rim:'rgba(255,140,70,.38)',filt:'saturate(.78) brightness(.9) contrast(1.05)'}};
 function pfxName(F){if(F.k)return F.k;const s=String(F.src||'').split('/').pop().replace(/\.png$/,'');return s.replace(/^fx_/,'')}
 FXV2.pfx=FXV2.fximg=function(F,t,P,d,a){const nm=pfxName(F),e=E[nm];if(!e){(window.FX_ERRORS=window.FX_ERRORS||[]);const m='pfx: unknown effect '+nm;if(window.FX_ERRORS.indexOf(m)<0)window.FX_ERRORS.push(m);return}
   if(F.par!=null&&!F._in){layer(F.par,()=>FXV2.pfx(Object.assign({},F,{_in:1,par:null}),t,P,d,a));return}

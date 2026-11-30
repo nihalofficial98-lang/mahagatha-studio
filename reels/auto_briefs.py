@@ -10,7 +10,12 @@ import auto_specs as SP
 IND=['#0e0820','#2a1850','#5a2a58','#b05a48'];EMB=['#12060c','#3a1018','#7a2020','#b04a28'];BRN=['#100a08','#2e1c14','#5e3a24','#9a6a3c'];NITE=['#06060e','#101a38','#24366a','#5a70b0'];TEAL=['#06101a','#12303a','#2a6a6a','#8ac0b0']
 SK={'indigo':IND,'ember':EMB,'brown':BRN,'night':NITE,'teal':TEAL}
 RIDGE={'indigo':['#3a2a5a','#2e2048','#241838','#1a1028'],'ember':['#6a2a2a','#521e22','#3a1618','#2a0e10'],'brown':['#6a4a34','#523a28','#3a281c','#2a1c12'],'night':['#2a3a6a','#202e56','#18224a','#101830'],'teal':['#2a5a5a','#204a4a','#183a3a','#102a2a']}
-GRD='ep07_dark'
+import os
+DARK=os.environ.get('STYLE')=='dark'   # STYLE=dark -> dark/edgy template (see backups/template_v1_soft for the old soft look)
+GRD='dark_edge' if DARK else 'ep07_dark'
+if DARK:
+    SK={'indigo':['#02020a','#080818','#141430','#2c2c54'],'ember':['#030102','#14060a','#3c0e14','#7c2418'],'brown':['#030201','#0e0a06','#1c140c','#3a2a1a'],'night':['#010208','#050a1c','#0c1a3a','#2c4474'],'teal':['#010608','#04141a','#0a2c32','#1c5a58']}
+    RIDGE={k:(['#2a0c10','#1e080c','#140508','#0a0204'] if k=='ember' else ['#14142a','#0e0e20','#0a0a16','#04040a']) for k in SK}
 KIND_BY_THEME={'forest':'forest_dusk','temple':'temple_dawn','sea':'sea_night','cosmos':'cosmos','lanka':'palace_night','palace':'palace_night','heaven':'heaven','battle':'battle_fire','village':'village_dusk','hills':'hills_night','ashram':'forest_dusk'}
 KIND_BY_BG={'palace':'palace_night','council':'palace_night','garden':'forest_dusk','forest':'forest_dusk','dusk':'village_dusk','storm':'battle_fire','night':'hills_night','cloudscape':'heaven','vaikuntha':'heaven','sea':'sea_night','cosmos':'cosmos','kailash':'kailash','plain':'battle_fire','ashram':'forest_dusk'}
 def layers(sc,theme='hills'):
@@ -47,6 +52,7 @@ WALKRX=r'\b(walked|walking|wandering|wander|wandered|went|moved|entered|approach
 EMO=[('anger',r'\b(angry|furious|rage|cursed|curse|killed|kill|struck|attack|attacked|hit)\b'),('fear',r'\b(scared|afraid|fear|terrified|froze|trapped)\b'),('sad',r'\b(sad|pain|wound|wounded|blood|cried|wandering|lost|punishment)\b'),('surprise',r'\b(suddenly|shock|shocked|surprised|bright|jewels|amazing)\b'),('devotion',r'\b(pray|prayed|worship|worshipped|devotee|loved|blessed)\b'),('pride',r'\b(strong|strongest|powerful|beat|won|brave)\b'),('scheme',r'\b(trick|plan|idea|secret|mistake)\b'),('joy',r'\b(smiled|laughed|happy|gift)\b')]
 POSE=[('sitpray',r'\b(prayed|worshipped|chanted|meditation)\b'),('sleep',r'\b(asleep|sleeping|slept)\b'),('plead',r'\b(begged|asked|forgive)\b'),('lunge',r'\b(killed|struck|attacked|threw|hit|drove|cut)\b'),('fall',r'\b(fell|collapsed|snapped)\b'),('namaste',r'\b(bowed|blessed)\b'),('point',r'\b(told|said|warned|named)\b'),('open',r'\b(spread|rose|appeared)\b')]
 FX=[('ember_fire',r'\b(fire|flames|burned|burning|yajna|yagna)\b',(640,560,300)),('blood_splash',r'\b(blood)\b',(640,500,260)),('curse_glow',r'\b(curse|cursed)\b',(640,420,420)),('lightning_forks',r'\b(lightning|thunder|storm)\b',(640,260,500)),('smoke_plume',r'\b(smoke|ashes|ash)\b',(640,560,300)),('wave_ocean',r'\b(ocean|sea|water|river)\b',(640,640,640)),('divine_rays',r'\b(light|glowing|shine|bright|golden|divine)\b',(640,330,520)),('sudarshan_chakra',r'\b(chakra|disc)\b',(640,400,260)),('red_energy_pulse',r'\b(boon|power|powers|weapon|astra)\b',(640,420,300)),('mist_wisps',r'\b(night|dark|silent|mystery)\b',(640,540,640))]
+if DARK:FX=[(('thunder_edge' if a=='lightning_forks' else a),b,c) for a,b,c in FX]
 EVENTS=[(r'\b(tore|pulled|plucked|placed)\b.*\beye\b|\beye\b.*\b(tore|pulled|plucked|placed)\b|\b(plucked|pulled) out his eye\b','selfcut','pain',[('blood_splash',640,330,150,1.0,False),('divine_rays',640,330,380,.7,True)]),
  (r'\b(cut off|snapped|whipped|beheaded|cut off vishnu)\b','fall','shock',[('blood_splash',640,360,200,.9,False),('red_energy_pulse',640,420,420,.6,True)]),
  (r'\bchakra\b|\bdisc\b','open','calm',[('sudarshan_chakra',640,330,320,1.0,False),('divine_rays',640,330,520,.6,True)]),
@@ -160,7 +166,8 @@ def main(reel):
         kind_=KIND_BY_BG.get(bgk) if bgk else None
         kind_=kind_ or KIND_BY_THEME.get(theme,'hills_night')
         pal_=scene if scene in SK else PAL.get(scene,'indigo')
-        fxs=[pfx('scene_kit',first,640,360,1280,'a full paper-cut landscape of the place where this happens',alpha=1,behind=True,kind=kind_,pal=pal_)]+[f_ for f_ in fxs if f_.get('k')!='scene_kit']
+        if DARK:pal_='dark_ember' if pal_=='ember' else 'void'
+        fxs=[pfx('scene_kit',first,640,360,1280,'a full paper-cut landscape of the place where this happens',alpha=1,behind=True,kind=kind_,pal=pal_)]+([pfx('smoke_dark',first,640,330,1500,'heavy black smoke clouds drifting slowly across the dark sky',alpha=1,behind=True)] if DARK else [])+[f_ for f_ in fxs if f_.get('k')!='scene_kit']
         cname,ca,cb,shs=CAMS[ci%len(CAMS)];ci+=1
         # planned camera (owner: dramatic, planned moves, not constant zoom): reveal first, impact shake on violent beats, push-in on tension, tilt/pull-out on calm, pull back to close
         tense=emo in ('anger','rage','fury','fear','horror','shock','pain');soft=emo in ('calm','devotion','sad','joy','love','pride')
