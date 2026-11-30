@@ -1,0 +1,19 @@
+# Project rules for Claude
+
+**File name rule (owner):** whenever a video is sent to the owner, the file name must be the video title (for example "EP07 - Kacha Steals the Secret of the Dead.mp4" or "Reel 5 - How Was Shiva Born.mp4"), so the downloaded file has its title as the name. Copy the video with `studio/titled_copy.sh <video> "<Title>"` and send that copy with SendUserFile. Never send files named like `ep07_scored_1080p.mp4`.
+
+**Calendar rule (owner):** the posting calendar is the Google-style Sheet at https://claude.ai/artifact/7LK5C8NFniARNdbLbjJZzN (Claude Docs project id 334919dc-b58d-4f0e-8f1f-259bde2d6bc7, sheet "Calendar", columns Date, Day, Type, Title, Status, Thumbnail, Notes). Whenever a video, reel, thumbnail or script is finished, recorded, rendered or posted, or the owner changes a date or title, update its row in the same turn (Status: Needs recording / Ready to post / Posted; Thumbnail: Needed / Prompt ready / Done). Read the sheet first, since the owner edits it too. Also keep deliverables/Posting_Calendar_27Nov-11Dec.md in step only if the owner asks.
+
+**Posted column rule (owner):** column H "Posted? (you set this)" of the calendar belongs to the owner (Not posted / Posted). Each time I read the calendar, for every row where H is Posted, set Status (column E) to Posted and leave H alone. Never change H myself.
+
+- **Name the character in the hook (owner):** the VERY FIRST SENTENCE (and the title and thumbnail text; the first 2 to 3 spoken lines at most) of every reel and episode, and its title and thumbnail text, must name the main character (or the object, for a story about one), so the viewer knows at once who the story is about. Never open with "a man", "a demon" or "someone" for a named figure.
+
+- **Keep it simple (owner):** the narration must be easy for an Indian listener who knows everyday English: short plain sentences, common words, one idea each, a clear story told in order. No abstract or "wise" lines (for example "being able to do a job and being the one meant to do it are two different things"). If a sentence needs a second listen, rewrite it with simpler words. Prefer "belly button", "hugged", "caught" over fancy words; no words like govern, beneath, propitiate, mannered phrases or idioms.
+
+- **Endings (owner):** end a reel with a question only if it is a real debate about the story that the viewer can answer in a few words (for example "Which one do you think is the strongest?"). Never ask empty questions ("What do you think?", "Would you have saved X?", "Did you know...?"). If there is no good question, end on the last strong fact of the story. Do not claim an epithet or title for a god unless it is a real traditional name (for example Kalantaka for Shiva, the one who ended Yama); mark anything unsure with (check).
+
+- **No invented calls to action (owner):** never write "comment X for the full video", "follow", "like" or "tell us in the comments" in a script unless the owner asks for it. The only thing allowed at the end is a good question about the story itself, or the last strong fact.
+
+- **Close the loop (owner, most important):** the LAST lines of every reel and episode must spin back to the hook: repeat the hook's key claim in a new light, now that the viewer knows the story (for example hook "Shiva killed Yama to save a boy" -> ending "Shiva killed Yama to save one sixteen-year-old boy. Because of this he is called Kalantaka"). The ending is never a new topic and never a vague "what do you think?". Before sending any script, check the first line against the last line and fix it if they do not connect.
+
+- **Save usage (owner): do not look at or review the rendered frames yourself.** After the frames are rendered and the contact sheets exist, push them and tell the owner; the owner checks them. Do not open the images, do not run extra review passes, and keep the work as cheap as possible (the weekly limit is small).
