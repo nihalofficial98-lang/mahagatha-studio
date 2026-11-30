@@ -69,4 +69,45 @@ if(V=='b'){ // transition: push into flame, story scene blurs in
  g.fillStyle='#f6d070';g.beginPath();g.arc(540,760,200,0,7);g.fill();g.fillStyle='#0b0a2a';g.beginPath();g.moveTo(420,900);g.quadraticCurveTo(540,600,660,900);g.quadraticCurveTo(540,820,420,900);g.fill();g.filter='none';
  rg(540,960,900,[[0,'rgba(255,230,150,.95)'],[.25,'rgba(255,190,80,.7)'],[.6,'rgba(200,90,30,.35)'],[1,'rgba(20,6,6,.85)']]);
  g.save();g.translate(540,1000);g.scale(5,5);g.filter='blur(6px)';g.fillStyle='rgba(255,220,120,.9)';g.beginPath();g.moveTo(0,-110);g.quadraticCurveTo(34,-40,0,-4);g.quadraticCurveTo(-34,-40,0,-110);g.fill();g.restore();g.filter='none'}
+
+function cartoon(cx,cy,r){g.save();g.beginPath();g.arc(cx,cy,r,0,7);g.clip();
+ let q=g.createLinearGradient(0,cy-r,0,cy+r);q.addColorStop(0,'#2a1a5a');q.addColorStop(.6,'#c8602a');q.addColorStop(1,'#e8a040');g.fillStyle=q;g.fillRect(cx-r,cy-r,2*r,2*r);
+ g.fillStyle='#3a1a40';g.beginPath();g.moveTo(cx-r,cy+60);g.lineTo(cx-90,cy-20);g.lineTo(cx-10,cy+50);g.lineTo(cx+80,cy-50);g.lineTo(cx+r,cy+40);g.lineTo(cx+r,cy+r);g.lineTo(cx-r,cy+r);g.fill();
+ g.fillStyle='#5a2a20';g.fillRect(cx-r,cy+80,2*r,r);
+ // speed lines
+ g.strokeStyle='rgba(255,255,255,.55)';g.lineWidth=5;[[-30,-30],[-50,0],[-20,30]].forEach(([dx,dy])=>{g.beginPath();g.moveTo(cx-20+dx,cy+dy+30);g.lineTo(cx-100+dx,cy+dy+30);g.stroke()});
+ // demon (chasing from left)
+ g.save();g.translate(cx-85,cy+10);
+ g.fillStyle='#7a1018';g.beginPath();g.ellipse(0,40,62,74,.2,0,7);g.fill();
+ g.fillStyle='#8a141c';g.beginPath();g.arc(8,-40,50,0,7);g.fill();
+ g.fillStyle='#f2e8c8';[[-30,-84,-8],[40,-84,8]].forEach(([x,y,a])=>{g.beginPath();g.moveTo(x,y+14);g.lineTo(x+a*2,y-42);g.lineTo(x+22,y+14);g.fill()});
+ g.fillStyle='#fff';[[-8,-48],[28,-48]].forEach(([x,y])=>{g.beginPath();g.ellipse(x,y,13,10,0,0,7);g.fill()});g.fillStyle='#ffd24a';[[-8,-48],[28,-48]].forEach(([x,y])=>{g.beginPath();g.arc(x,y,5,0,7);g.fill()});
+ g.strokeStyle='#120408';g.lineWidth=5;g.beginPath();g.moveTo(-14,-66);g.lineTo(0,-58);g.moveTo(34,-66);g.lineTo(20,-58);g.stroke();
+ g.fillStyle='#120408';g.beginPath();g.ellipse(10,-20,22,14,0,0,7);g.fill();g.fillStyle='#fff';g.beginPath();g.moveTo(-6,-24);g.lineTo(-2,-8);g.lineTo(2,-24);g.moveTo(18,-24);g.lineTo(22,-8);g.lineTo(26,-24);g.fill();
+ // reaching arm with glowing hand
+ g.strokeStyle='#8a141c';g.lineWidth=22;g.lineCap='round';g.beginPath();g.moveTo(50,10);g.lineTo(110,-6);g.stroke();
+ let gl=g.createRadialGradient(126,-8,0,126,-8,44);gl.addColorStop(0,'rgba(255,240,170,1)');gl.addColorStop(.5,'rgba(255,140,40,.8)');gl.addColorStop(1,'rgba(255,60,0,0)');g.fillStyle=gl;g.beginPath();g.arc(126,-8,44,0,7);g.fill();
+ g.restore();
+ // shiva cartoon running (right)
+ g.save();g.translate(cx+70,cy+30);
+ g.strokeStyle='#8fb4d8';g.lineWidth=14;g.lineCap='round';
+ g.beginPath();g.moveTo(-10,30);g.lineTo(-34,70);g.moveTo(8,30);g.lineTo(34,64);g.stroke(); // legs
+ g.beginPath();g.moveTo(-12,0);g.lineTo(-42,-22);g.moveTo(12,0);g.lineTo(44,-30);g.stroke(); // arms up
+ g.fillStyle='#e8a030';g.beginPath();g.moveTo(-24,6);g.lineTo(24,6);g.lineTo(28,44);g.lineTo(-28,44);g.fill();g.fillStyle='#2a1208';for(let i=-2;i<=2;i++)g.fillRect(i*10-2,10,4,30);
+ g.fillStyle='#8fb4d8';g.beginPath();g.arc(0,-34,40,0,7);g.fill();g.strokeStyle='#4a6a8a';g.lineWidth=3;g.stroke();
+ g.fillStyle='#1a1a2a';g.beginPath();g.arc(2,-84,22,0,7);g.fill();g.strokeStyle='#f6e7b4';g.lineWidth=5;g.beginPath();g.arc(2,-96,14,.6,5.6);g.stroke();
+ g.fillStyle='#fff';[[-14,-36],[14,-36]].forEach(([x,y])=>{g.beginPath();g.arc(x,y,12,0,7);g.fill()});g.fillStyle='#111';[[-17,-36],[11,-36]].forEach(([x,y])=>{g.beginPath();g.arc(x,y,5,0,7);g.fill()});
+ g.strokeStyle='#111';g.lineWidth=4;g.beginPath();g.moveTo(-26,-54);g.lineTo(-6,-48);g.moveTo(26,-54);g.lineTo(6,-48);g.stroke();
+ g.fillStyle='#8a1a1a';g.beginPath();g.ellipse(0,-12,10,12,0,0,7);g.fill();
+ g.strokeStyle='#4a8a50';g.lineWidth=7;g.beginPath();g.arc(0,2,28,.2,2.9);g.stroke();
+ g.fillStyle='#8ad0ff';[[-48,-60],[50,-62],[-52,-34]].forEach(([x,y])=>{g.beginPath();g.moveTo(x,y-12);g.quadraticCurveTo(x+8,y,x,y+6);g.quadraticCurveTo(x-8,y,x,y-12);g.fill()});
+ g.restore();
+ // dust
+ g.fillStyle='rgba(255,230,190,.5)';[[cx-40,cy+110,26],[cx-80,cy+104,20],[cx+20,cy+114,18]].forEach(([x,y,rr])=>{g.beginPath();g.arc(x,y,rr,0,7);g.fill()});
+ g.restore();g.strokeStyle='#ffd27a';g.lineWidth=8;g.beginPath();g.arc(cx,cy,r,0,7);g.stroke()}
+if(V=='c'){night();rg(210,1540,900,[[0,'rgba(255,190,90,.55)'],[.4,'rgba(255,140,50,.18)'],[1,'rgba(0,0,0,0)']]);man();rg(210,1560,1000,[[0,'rgba(255,200,110,.5)'],[.35,'rgba(255,150,60,.15)'],[1,'rgba(0,0,0,.55)']]);diya(210,1640,1.5);
+ const q=g.createRadialGradient(W/2,H/2,500,W/2,H/2,1250);q.addColorStop(0,'rgba(0,0,0,0)');q.addColorStop(1,'rgba(0,0,0,.7)');g.fillStyle=q;g.fillRect(0,0,W,H);
+ cartoon(540,360,190);
+ g.textAlign='center';g.font='bold 58px FreeSans, sans-serif';g.lineJoin='round';
+ [['कैसे शिव जी एक असुर से',110],['मरते-मरते बचे',176]].forEach(([s,y],i)=>{g.strokeStyle='#120408';g.lineWidth=12;g.strokeText(s,540,y);g.fillStyle=i?'#ffd24a':'#fff';g.fillText(s,540,y)})}
 </script>
