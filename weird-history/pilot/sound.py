@@ -13,31 +13,9 @@ def tone(f,d,kind='sq',a=.004,r=.15,vol=.3):
 def put(buf,x,t):
     i=int(t*SR);j=min(N,i+len(x))
     if i<N and i>=0: buf[i:j]+=x[:j-i]
-# ---- music: playful 112 bpm, minor-ish groove with marimba melody
-bpm=112;beat=60/bpm;music=np.zeros(N)
-chords=[(57,'A'),(53,'F'),(48,'C'),(55,'G')]  # roots in midi
-def mf(m):return 440*2**((m-69)/12)
-mel=[0,3,7,3,5,3,0,-2]  # relative steps, minor pentatonic-ish
-for bar in range(int(DUR/(beat*4))+1):
-    root=[45,41,48,43][bar%4]
-    for b in range(4):
-        t0=(bar*4+b)*beat
-        put(music,tone(mf(root),beat*.9,'tri',vol=.34,r=.1),t0)            # bass
-        if b%2==1: put(music,tone(mf(root+12+7),beat*.4,'sq',vol=.05,r=.05),t0+beat*.5)  # offbeat chirp
-        # marimba melody on 8ths
-        for h in range(2):
-            idx=(bar*8+b*2+h)
-            if (idx%8) in (0,2,3,5,6):
-                note=root+24+mel[idx%8]
-                put(music,tone(mf(note),beat*.5,'mar',vol=.20),t0+h*beat/2)
-        # light hat
-        n=int(.04*SR);hat=rng.standard_normal(n)*np.linspace(1,0,n)*.05
-        put(music,hat,t0);put(music,hat*.6,t0+beat/2)
-        if b in (0,2):
-            k=np.sin(2*np.pi*(90*np.exp(-np.arange(int(.18*SR))/SR*18))*np.arange(int(.18*SR))/SR)*np.linspace(1,0,int(.18*SR))*.4
-            put(music,k,t0)
-# fade in/out
-music*=np.minimum(1,np.arange(N)/SR/.6)*np.minimum(1,(DUR-np.arange(N)/SR)/1.2)
+# ---- music (v2 funk groove)
+from music_v2 import make_music
+music=make_music(SR,N,t0=0.3,stabs=[x+OFF for x in (5.8,24.0,31.4,40.3,41.8)],end_hit=OFF+42.9,intro_hits=[(0.3,True),(2.2,False),(2.88,True),(3.3,False)],story_start=OFF)
 # ---- sfx
 sfx=np.zeros(N)
 def pop(t,f=620):put(sfx,tone(f,.12,'sin',vol=.35,r=.1)*np.concatenate([np.linspace(1.4,1,int(.12*SR))]),t);put(sfx,tone(f*1.5,.07,'sin',vol=.2,r=.06),t+.02)
@@ -80,7 +58,7 @@ subprocess.check_call(['ffmpeg','-v','error','-y','-i','v2/i.wav','-ar',str(SR),
 # duck music under voice
 e=np.abs(voz);k=np.ones(int(SR*.15))/int(SR*.15);env_=np.convolve(e,k,'same');duck=1-np.clip(env_*6,0,1)*.7
 duck=np.convolve(duck,np.ones(2000)/2000,'same')
-mix=voz*1.0+music*.55*duck+sfx*.8
+mix=voz*1.0+music*.62*duck+sfx*.8
 mix/= max(1,np.max(np.abs(mix))/.95)
 out=(mix*32767).astype('<i2')
 w=wave.open('mix.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes(out.tobytes());w.close()
