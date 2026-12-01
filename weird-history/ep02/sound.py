@@ -1,5 +1,5 @@
 import numpy as np, wave, subprocess, json
-SR=44100; OFF=4.8; DUR=48.8; N=int(SR*DUR)
+SR=44100; OFF=4.8; DUR=49.6; N=int(SR*DUR)
 rng=np.random.default_rng(7)
 def env(n,a=.005,r=.2):
     e=np.ones(n);na=max(1,int(a*SR));e[:na]=np.linspace(0,1,na);nr=min(n,int(r*SR));e[-nr:]*=np.linspace(1,0,nr);return e
@@ -13,9 +13,14 @@ def tone(f,d,kind='sq',a=.004,r=.15,vol=.3):
 def put(buf,x,t):
     i=int(t*SR);j=min(N,i+len(x))
     if i<N and i>=0: buf[i:j]+=x[:j-i]
+import json as _j
+_P=_j.load(open('warp.json'));_nt=[p[0] for p in _P];_ot=[p[1] for p in _P]
+def M(t):
+    if t>=_ot[-1]: return _nt[-1]+(t-_ot[-1])
+    return float(np.interp(t,_ot,_nt))
 # ---- music (v2 funk groove)
 from music_v2 import make_music
-music=make_music(SR,N,t0=0.3,stabs=[x+OFF for x in (4.44,12.3,27.5,36.62,40.5)],end_hit=OFF+42.9,intro_hits=[(0.3,True),(2.2,False),(2.88,True),(3.3,False)],story_start=OFF)
+music=make_music(SR,N,t0=0.3,stabs=[M(x)+OFF for x in (4.44,12.3,27.5,36.62,40.5)],end_hit=OFF+M(42.9),intro_hits=[(0.3,True),(2.2,False),(2.88,True),(3.3,False)],story_start=OFF)
 # ---- sfx
 sfx=np.zeros(N)
 def pop(t,f=620):put(sfx,tone(f,.12,'sin',vol=.35,r=.1)*np.concatenate([np.linspace(1.4,1,int(.12*SR))]),t);put(sfx,tone(f*1.5,.07,'sin',vol=.2,r=.06),t+.02)
@@ -34,14 +39,14 @@ def trombone(t):
         tt=np.arange(int(dd*SR))/SR;vib=1+ (0.02*np.sin(2*np.pi*6*tt) if i==3 else 0)
         put(sfx,np.sign(np.sin(2*np.pi*f*vib*tt))*.12*env(len(tt),.02,.1),t+sum(d for _,d in [(0,0)]+[(0,0)])+i*.3)
 cuts=[0,5.64,12.24,15.7,19.0,22.0,24.8,28.6,32.8,35.3,38.5,40.4]
-for c in cuts[1:]:whoosh(c)
-for t in [.05,1.7,3.3,3.7,5.7,7.6,8.6,9.7,11.0,12.7,14.7,15.8,17.0,18.3,19.1,20.3,22.1,22.9,25.3,26.1,26.5,28.9,30.5,32.2,33.4,33.9,36.7,36.9,38.6,39.9]:pop(t)
-for t in [15.72+i*.09 for i in range(10)]:tick(t)
-for t in [16.3+i*.07 for i in range(21)]:tick(t)
-thump(4.44,.9);thump(36.4,.9);thump(36.62,.6);thump(27.5,.7);thump(40.5,.7);thump(41.1,.7);thump(41.7,.8)
-click(18.4)
-ding(15.8)
-trombone(24.1)
+for c in cuts[1:]:whoosh(M(c))
+for t in [.05,1.7,3.3,3.7,5.7,7.6,8.6,9.7,11.0,12.7,14.7,15.8,17.0,18.3,19.1,20.3,22.1,22.9,25.3,26.1,26.5,28.9,30.5,32.2,33.4,33.9,36.7,36.9,38.6,39.9]:pop(M(t))
+for t in [15.72+i*.09 for i in range(10)]:tick(M(t))
+for t in [16.3+i*.07 for i in range(21)]:tick(M(t))
+for t,v in [(4.44,.9),(36.4,.9),(36.62,.6),(27.5,.7),(40.5,.7),(41.1,.7),(41.7,.8)]:thump(M(t),v)
+click(M(18.4))
+ding(M(15.8))
+trombone(M(24.1))
 sfx=np.concatenate([np.zeros(int(OFF*SR)),sfx])[:N]
 for t in [.3,2.2,2.88,3.3]:pop(t,880)
 thump(2.9,.7);whoosh(4.7)

@@ -1,7 +1,8 @@
 <!doctype html><meta charset=utf-8><body style="margin:0;background:#000"><canvas id=c width=720 height=1280></canvas>
 <script>
 const W=720,H=1280,c=document.getElementById('c'),g=c.getContext('2d');
-let WORDS=[];
+let WORDS=[],WP=[[0,0],[1000,1000]];
+function WARP(t){if(t<=0)return t;const n=WP.length;if(t>=WP[n-1][0])return WP[n-1][1]+(t-WP[n-1][0]);let lo=0;while(WP[lo+1][0]<t)lo++;const a=WP[lo],b=WP[lo+1];return a[1]+(t-a[0])*(b[1]-a[1])/(b[0]-a[0])}
 const INK='#2b1a10';
 const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)), seg=(t,a,b)=>cl((t-a)/(b-a));
 const eo=x=>1-Math.pow(1-x,3), eb=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
@@ -245,7 +246,7 @@ function m12(u,d,t){blobBG('#3c1d08','#7a4a1c');for(let i=0;i<9;i++){const x=40+
   [['HOW THE',250,110,40.5],['FUCK DID',410,120,41.1],['THIS HAPPEN?',570,100,41.7]].forEach(([w,y,z,a],i)=>gold(w,360,y,z,eb(seg(t,a,a+.25)),(i-1)*.04))}
 
 /* ---------- master ---------- */
-function drawMain(t){
+function drawMain(tr){const t=WARP(tr);
   g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,W,H);
   let s=SH[SH.length-1];for(const q of SH)if(t>=q[0]&&t<q[1]){s=q;break}
   const u=t-s[0],d=s[1]-s[0],z=1+.07*cl(u/d);
@@ -255,9 +256,9 @@ function drawMain(t){
   const v=g.createRadialGradient(W/2,H/2,300,W/2,H/2,900);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(30,10,0,.28)');g.fillStyle=v;g.fillRect(0,0,W,H);
   // whip flash on cut
   for(const q of SH){const dt=t-q[0];if(q[0]>0&&dt>=0&&dt<.1){g.fillStyle='rgba(255,255,255,'+(.5*(1-dt/.1))+')';g.fillRect(0,0,W,H)}}
-  captions(t);
+  captions(tr);
 }
-fetch('words.json').then(r=>r.json()).then(j=>{WORDS=j;window.READY=true;draw(0)});
+Promise.all([fetch('words.json').then(r=>r.json()),fetch('warp.json').then(r=>r.json())]).then(([j,w])=>{WORDS=j;WP=w;window.READY=true;draw(0)});
 
 const OFF=4.8,SPEECH=[[.3,1.9],[2.2,4.5]];
 
