@@ -1,7 +1,7 @@
 ---
 name: yt-script
 description: >-
-  Write a 35-50 second sarcastic, swearing "How the Fuck Did This Happen?"
+  Write a 50-60 second sarcastic, swearing "How the Fuck Did This Happen?"
   weird-history script (Reels/Shorts) from a true, absurd story. Five hook
   options off 21 formulas, scored, then the full narration with on-screen beats,
   a looped ending and (check) marks on shaky facts. Use for "write a script",
@@ -26,7 +26,7 @@ python3 hookscore.py hooks.txt              # rank several
 3. Choose ONE stand-up joke structure for this script and say which (misdirect / observational /
    rant / deadpan / storytelling / Indian conversational). Borrow the structure only, never the jokes.
 
-## The shape (35-50 s, 100-125 words)
+## The shape (50-60 s total, 125-140 spoken words)
 1. **Hook (first sentence).** Names the main subject and the absurd claim in one line
    ("In 1932, Australia sent the army, with machine guns, to fight fucking emus. And the emus won.").
    Write FIVE against [the 21 formulas](hooks.json), score them, show the best two, recommend one.
@@ -45,7 +45,7 @@ of... HOW THE FUCK DID THIS HAPPEN?", then straight into the story, no title car
 - The hook scorer rewards "you/stakes" hooks. Our hooks are story claims, so a "WEAK" score on a
   clean claim hook is not a reason to rewrite. Use the score to catch vague or buried hooks only.
 - No subscribe pitch, no "before we get started" (agrees with the generic advice).
-- Runtime: about 150-170 spoken wpm; ElevenLabs v4 with tags reads slower, so aim for 100-115 words.
+- Runtime: owner wants 50-60 s total. ElevenLabs v4 with tags reads about 2.6 words/s, so write 125-140 words; add the ~5 s intro on top.
 - Do NOT generate ElevenLabs audio until the owner approves the script (credits). Reuse saved audio.
 
 ## What to hand back

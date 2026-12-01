@@ -17,7 +17,7 @@ Fast, deadpan, sarcastic, a mate telling you something insane. Short sentences, 
 No invented numbers, quotes or sources. Anything unsure is marked (check) and said as "some say", "by his own report", "reports say". Legends are called legends (e.g. the bucket in the War of the Bucket).
 
 ## Format (fixed)
-- Vertical 9:16, 35-50 s, about 100-125 spoken words at ~150-170 wpm after pacing.
+- Vertical 9:16, 50-60 s TOTAL (owner decision), about 125-140 spoken words (ElevenLabs v4 reads about 2.6 words/s after trimming pauses; intro is ~5 s).
 - Intro: drop-in whoosh, "Welcome to a new episode of... HOW THE FUCK DID THIS HAPPEN?" then the story immediately (no title card after intro).
 - First spoken line names the main subject (person/animal/object/place) and the absurd claim.
 - Close the loop: last lines repeat the hook's claim in a new light, then "How the fuck did this happen?"
