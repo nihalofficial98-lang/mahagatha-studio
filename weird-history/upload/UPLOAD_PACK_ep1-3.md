@@ -37,3 +37,9 @@ Tags: pig war, pig war 1859, san juan island, weird history, funny history, hist
 - Name: not decided yet (working: "How the Fuck Did This Happen?"; YouTube may limit reach for profanity in the channel name — a clean alternative: "How Did This Even Happen?").
 - Audience: "No, not made for kids". Age restriction: none needed, but swearing may reduce ads.
 - Post order: Ep3 (strongest visuals) or Ep1 first; 1 per day.
+
+## Scheduled via Metricool (brand id 8492546, YouTube only)
+- Ep1: 2026-12-01 22:40 IST (test post) — clean title
+- Ep2: 2026-12-02 19:00 America/New_York — clean title
+- Ep3: 2026-12-03 19:00 America/New_York — clean title
+Media: compressed copies (<3 MB) in Drive folder "HTFDTH uploads", shared anyone-with-link (Metricool needs it).
