@@ -49,7 +49,7 @@ Refs: Meat Pie Madness (62 s), Electronics 1859 (74 s), Food Safer (87 s), Stone
 
 ## 7. What we take and what we change
 TAKE: fast 3.5 words/sec narration, date card + place-in-first-line hook, one fact per sentence, number comedy, a recurring host, big prop close-ups, colour-coded moods, maps and counts as pictures, music + sfx on every action, callback ending.
-CHANGE: our own channel name, host, art, jokes and music. Add readable karaoke-style captions (reels are often watched muted; the refs have none). Easier English for an Indian listener (the refs use idioms and US politics jokes; we avoid both).
+CHANGE: our own channel name, host, art, jokes and music. Add readable karaoke-style captions (reels are often watched muted; the refs have none). Nothing is avoided: we DO use idioms, sarcasm and political jokes like the refs (owner decision for this channel; the plain-words rule of the mythology channel does not apply here).
 
 ## 8. Our look (can be drawn in code)
 - Flat cartoon, thick dark outline, round heads, dot eyes, brows + mouth shapes, stick legs, mitten hands — easy in canvas. Caricature by hat, hair, moustache, colour of coat (no real faces).
