@@ -248,7 +248,7 @@ fetch('words.json').then(r=>r.json()).then(j=>{WORDS=j;window.READY=true;draw(0)
 
 const OFF=4.8,SPEECH=[[.3,1.9],[2.2,4.5]];
 
-const STYLE=new URLSearchParams(location.search).get('style')||'A';
+const STYLE=new URLSearchParams(location.search).get('style')||'K';
 function blast(t){ // drop-into-feed: speed lines rushing out + white flash in first 0.4 s
   if(t>.45)return;const k=1-t/.45;g.save();g.translate(W/2,H*.55);
   for(let i=0;i<46;i++){const a=i/46*6.2832+rnd(i)*.1,r0=140+rnd(i+5)*140+(1-k)*500,r1=r0+260+rnd(i+9)*300;line([Math.cos(a)*r0,Math.sin(a)*r0],[Math.cos(a)*r1,Math.sin(a)*r1],5+rnd(i+3)*9,'rgba(255,255,255,'+(.8*k)+')')}
