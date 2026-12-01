@@ -247,6 +247,36 @@ function drawMain(t){
 fetch('words.json').then(r=>r.json()).then(j=>{WORDS=j;window.READY=true;draw(0)});
 
 const OFF=4.8,SPEECH=[[.3,1.9],[2.2,4.5]];
+
+const STYLE=new URLSearchParams(location.search).get('style')||'A';
+function blast(t){ // drop-into-feed: speed lines rushing out + white flash in first 0.4 s
+  if(t>.45)return;const k=1-t/.45;g.save();g.translate(W/2,H*.55);
+  for(let i=0;i<46;i++){const a=i/46*6.2832+rnd(i)*.1,r0=140+rnd(i+5)*140+(1-k)*500,r1=r0+260+rnd(i+9)*300;line([Math.cos(a)*r0,Math.sin(a)*r0],[Math.cos(a)*r1,Math.sin(a)*r1],5+rnd(i+3)*9,'rgba(255,255,255,'+(.8*k)+')')}
+  g.restore();g.fillStyle='rgba(255,255,255,'+(.75*k*k)+')';g.fillRect(0,0,W,H)}
+function welcome(t){
+  const a=.3,b=2.1; if(t<a-.05||t>b+.25)return; const ent=eb(seg(t,a,a+.2)),ext=1-seg(t,b,b+.2);
+  if(STYLE==='A'){ // two news tapes scrolling in opposite directions
+    const msg='WELCOME TO A NEW EPISODE OF   \u2605   ';g.save();font(40,900);const tw=g.measureText(msg).width;
+    [0,1].forEach(i=>{const y=300+i*92,h=78*ent*ext;g.save();g.beginPath();g.rect(0,y-h/2,W,h);g.clip();g.fillStyle=i?'#14141c':'#c4161c';g.fillRect(0,y-40,W,80);
+      const off=((t*(i?-380:380))%tw+tw)%tw;g.textBaseline='middle';g.textAlign='left';g.fillStyle=i?'#ffd23c':'#fff';
+      for(let x=-tw+off;x<W+tw;x+=tw)g.fillText(msg,x,y+2);g.restore();
+      g.fillStyle='#000';g.fillRect(0,y-h/2-3,W,3);g.fillRect(0,y+h/2,W,3)});g.restore()}
+  else if(STYLE==='B'){ // breaking-news bar with typed text
+    const sl=eo(seg(t,a,a+.25))*ext;g.save();g.translate(0,330);g.globalAlpha=Math.min(1,ext*3);
+    g.translate(-(1-sl)*760,0);rrect(30,-60,660,120,10,'#14141c',5);rrect(30,-60,230,120,10,'#c4161c',5);
+    font(40,900);g.fillStyle='#fff';g.textAlign='center';g.textBaseline='middle';g.fillText('NEW',145,-18);g.fillText('EPISODE',145,24);
+    const full='WELCOME TO A NEW EPISODE OF',n=Math.floor(seg(t,a+.15,1.5)*full.length);font(31,900);g.textAlign='left';g.fillStyle='#fff';g.fillText(full.slice(0,n)+(Math.floor(t*6)%2?'|':''),282,2);
+    if(Math.floor(t*4)%2){g.beginPath();g.arc(668,-40,7,0,7);g.fillStyle='#ff2a2a';g.fill()}
+    g.restore()}
+  else{ // C: glitch text straight on the picture, no box
+    const z=1+.5*(1-eo(seg(t,a,a+.3))),al=Math.min(1,ent*2)*ext,gl=t<a+.5?9:2;g.save();g.globalAlpha=al;g.translate(360,350);g.scale(z,z);
+    const lines=['WELCOME TO','A NEW EPISODE OF'];font(64,900);g.textAlign='center';g.textBaseline='middle';
+    lines.forEach((tx,i)=>{let fz=64;const w=g.measureText(tx).width;if(w>560){fz=64*560/w;font(fz,900)}
+      const y=i*84-30,j=Math.sin(t*90+i*3)*gl;
+      g.fillStyle='rgba(255,40,80,.9)';g.fillText(tx,j-gl,y);g.fillStyle='rgba(40,220,255,.9)';g.fillText(tx,-j+gl,y+2);
+      g.lineWidth=12;g.strokeStyle=INK;g.lineJoin='round';g.strokeText(tx,0,y);g.fillStyle='#fff';g.fillText(tx,0,y);font(64,900)});
+    g.restore();g.save();g.globalAlpha=.18*al;for(let y=0;y<H;y+=6)g.fillRect(0,y,W,2);g.restore()}
+}
 function intro(t){
   const q=g.createLinearGradient(0,0,0,H);q.addColorStop(0,'#3a1658');q.addColorStop(1,'#a8325a');g.fillStyle=q;g.fillRect(0,0,W,H);
   // curtains
@@ -256,7 +286,7 @@ function intro(t){
   blob(360,1190,230,34,'rgba(255,230,160,.5)',0,0);
   // floor
   grad(1180,H,'#4a2a1a','#2a160c');
-  const z=1+.1*cl(t/4);g.save();g.translate(W/2,H*.62);g.scale(z,z);g.translate(-W/2,-H*.62);
+  const z=1+.1*cl(t/4)+(t<.35?.7*(1-eo(t/.35)):0);g.save();g.translate(W/2,H*.62);g.scale(z,z);g.translate(-W/2,-H*.62);
   // singing mouth
   let open=0;for(const [a,b] of SPEECH){if(t>=a&&t<=b){open=.5+.5*Math.abs(Math.sin((t-a)*9))}}
   const sway=Math.sin(t*5)*.06;
@@ -264,11 +294,12 @@ function intro(t){
   person(300,1180,1.5,{hat:null,hair:'#3a2415',glasses:1,coat:'#3f8f6a',pants:'#2f3f5a',mic:1,mouth:open>.2?'open':'smile',brow:open>.2?.3:0,bob:Math.sin(t*10)*4,armUp:1});
   g.restore();
   // title words
-  if(t>=.3&&t<2.2){const k=eb(seg(t,.3,.6));card('WELCOME TO A NEW EPISODE OF',0,360,330,k,'#fff7e0')}
+  welcome(t);
   [['HOW THE',2.2,250,110],['FUCK',2.88,390,200],['DID THIS HAPPEN?',3.3,520,84]].forEach(([w,a,y,z],i)=>{if(t>=a){const k=eb(seg(t,a,a+.25));gold(w,360+(i==1?Math.sin(t*60)*(t<a+.4?5:0):0),y,z,k,(i-1)*.04)}});
   // notes
   for(let i=0;i<9;i++){const st=.3+i*.4,u=t-st;if(u>0&&u<2){g.save();g.globalAlpha=1-u/2;g.fillStyle=['#ffd23c','#6fe0ff','#ff9ad0'][i%3];font(70,900);g.textAlign='center';g.fillText(i%2?'\u266B':'\u266A',100+((i*137)%520),900-u*320);g.restore()}}
   g.restore();
+  blast(t);
   const v=g.createRadialGradient(W/2,H/2,300,W/2,H/2,900);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(20,0,20,.3)');g.fillStyle=v;g.fillRect(0,0,W,H);
 }
 function draw(t){ if(t<OFF){g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,W,H);intro(t)} else drawMain(t-OFF) }

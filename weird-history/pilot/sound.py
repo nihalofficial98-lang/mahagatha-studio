@@ -67,6 +67,9 @@ trombone(36.3)
 sfx=np.concatenate([np.zeros(int(OFF*SR)),sfx])[:N]
 for t in [.3,2.2,2.88,3.3]:pop(t,880)
 thump(2.9,.7);whoosh(4.7)
+n_=int(.32*SR);x_=np.convolve(rng.standard_normal(n_),np.ones(25)/25,'same')*np.linspace(0,1,n_)**2*.8;put(sfx,x_,0.0)  # suck-in riser
+n2=int(.5*SR);tt=np.arange(n2)/SR;put(sfx,np.convolve(rng.standard_normal(n2),np.ones(12)/12,'same')*np.exp(-tt*7)*.7,.3)  # blast
+thump(.3,.9)
 # ---- voice
 def rd(p):
     w=wave.open(p);x=np.frombuffer(w.readframes(w.getnframes()),'<i2').astype(float)/32768
