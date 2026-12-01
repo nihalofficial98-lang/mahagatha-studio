@@ -10,8 +10,8 @@ Fast, deadpan, sarcastic, a mate telling you something insane. Short sentences, 
 ## Humor
 Dark jokes are OK (owner approved). Aim them at death, power, institutions and the absurdity of the story. Do not mock real victims' identity, religion, caste or community. Never joke on an unconfirmed fact.
 
-## Delivery
-Owner heard both Ep2 takes (loud rant with shouted lines vs calm deadpan) and preferred the louder rant for Ep2. Match delivery to the comedian structure of each script: rant = louder, deadpan = flat. The calm take is kept as an alternative ((calm version) file). Keep the intro line shouted.
+## Delivery (owner rule)
+Not shouting, not flat. A natural veteran-comedian voice with enough lift on the punchlines to break a monotone: a little louder or sharper on 2-3 key lines per script, never a full shout. ElevenLabs: one [sarcastic] tag at the start, optionally [amused] or [incredulous] on one or two punchlines; no [shouting]/[angry]; at most one or two exclamation marks per script. The intro line stays shouted.
 
 ## Words / habits we use
 "Mate", "bro", "Okay, truth time", "Now think about this", "And the best part?", "Yes. The birds." Understatement after an absurd fact.
