@@ -10,8 +10,8 @@ Fast, deadpan, sarcastic, a mate telling you something insane. Short sentences, 
 ## Humor
 Dark jokes are OK (owner approved). Aim them at death, power, institutions and the absurdity of the story. Do not mock real victims' identity, religion, caste or community. Never joke on an unconfirmed fact.
 
-## Delivery (owner, from Ep2 feedback)
-NO shouting, no over-emphasis on jokes. Keep the narration calm and natural like a veteran stand-up: deadpan, dry, even pace, the joke lands because it is said flat. Use periods, not exclamation marks, in narration scripts and use at most one [deadpan] or [dry] tag at the start. The only shouted line is the fixed intro ("HOW THE FUCK DID THIS HAPPEN?").
+## Delivery
+Owner heard both Ep2 takes (loud rant with shouted lines vs calm deadpan) and preferred the louder rant for Ep2. Match delivery to the comedian structure of each script: rant = louder, deadpan = flat. The calm take is kept as an alternative ((calm version) file). Keep the intro line shouted.
 
 ## Words / habits we use
 "Mate", "bro", "Okay, truth time", "Now think about this", "And the best part?", "Yes. The birds." Understatement after an absurd fact.

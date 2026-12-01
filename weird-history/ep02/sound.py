@@ -1,5 +1,5 @@
 import numpy as np, wave, subprocess, json
-SR=44100; OFF=4.8; DUR=49.6; N=int(SR*DUR)
+SR=44100; OFF=4.8; DUR=48.8; N=int(SR*DUR)
 rng=np.random.default_rng(7)
 def env(n,a=.005,r=.2):
     e=np.ones(n);na=max(1,int(a*SR));e[:na]=np.linspace(0,1,na);nr=min(n,int(r*SR));e[-nr:]*=np.linspace(1,0,nr);return e
