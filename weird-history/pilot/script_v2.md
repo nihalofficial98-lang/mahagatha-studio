@@ -1,0 +1,5 @@
+# Show: "How the Fuck Did This Happen?" (working name) — Ep 1: Australia Lost a War to Some Birds
+Intro line (spoken/shouted): "Welcome to a new episode of... HOW THE FUCK DID THIS HAPPEN?"
+Narration (sarcastic, cussing; ElevenLabs Jay, eleven_v4):
+In 1932, Australia sent the army, with machine guns, to fight fucking emus. And the emus won. Yes. The birds. About 20,000 emus were eating the farmers' wheat in Western Australia. Those farmers were war veterans, so they called the army. Major Meredith showed up with two soldiers, two machine guns, and ten thousand bullets. Against birds. But the emus split up and ran in every direction. Smart bastards. One gun jammed, and the truck couldn't even catch up. A fucking truck. Lost to a bird. By his own report, he got 986 emus. That's ten bullets per bird. Great aim, mate. Within weeks, the army went home. Soldiers with machine guns, against emus. And the emus won. How the fuck did this happen?
+Facts: 20,000 emus varies by source (check); 986 is Meredith's own report, doubted by historians; one gun jammed.
