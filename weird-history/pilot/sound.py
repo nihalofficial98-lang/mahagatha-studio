@@ -1,5 +1,5 @@
 import numpy as np, wave, subprocess, json
-SR=44100; OFF=5.0; DUR=42.0; N=int(SR*DUR)
+SR=44100; OFF=5.6; DUR=50.0; N=int(SR*DUR)
 rng=np.random.default_rng(7)
 def env(n,a=.005,r=.2):
     e=np.ones(n);na=max(1,int(a*SR));e[:na]=np.linspace(0,1,na);nr=min(n,int(r*SR));e[-nr:]*=np.linspace(1,0,nr);return e
@@ -55,25 +55,25 @@ def trombone(t):
     for i,(f,dd) in enumerate([(311,.3),(294,.3),(277,.3),(233,.9)]):
         tt=np.arange(int(dd*SR))/SR;vib=1+ (0.02*np.sin(2*np.pi*6*tt) if i==3 else 0)
         put(sfx,np.sign(np.sin(2*np.pi*f*vib*tt))*.12*env(len(tt),.02,.1),t+sum(d for _,d in [(0,0)]+[(0,0)])+i*.3)
-cuts=[0,5.9,9.9,12.9,17.5,20.8,23.4,26.9,28.6,30.9]
+cuts=[0,8.76,12.56,15.36,21.0,25.1,30.2,33.2,35.9,37.7]
 for c in cuts[1:]:whoosh(c)
-for t in [.05,.6,4.7,6.0,8.9,10.1,12.95,13.1,14.4,15.1,16.0,17.6,21.3,23.5,24.2,27.0,29.0,31.1]:pop(t)
-for t in [24.7+i*.06 for i in range(14)]:tick(t)
-for t in [16.0+i*.05 for i in range(10)]:tick(t)
-thump(.1,.6);thump(5.05);thump(31.15,.6);thump(34.8,.7);thump(24.9,.4)
-click(21.3);gun(18.0);gun(18.9)
-ding(26.0);ding(35.35)
-trombone(33.2)
+for t in [.05,.6,4.3,5.8,7.1,8.9,11.5,12.7,14.6,15.5,16.6,17.4,18.2,19.8,21.2,25.7,26.6,30.3,31.3,33.4,34.9,36.0,37.9,40.4]:pop(t)
+for t in [31.34+i*.09 for i in range(14)]:tick(t)
+for t in [18.2+i*.05 for i in range(10)]:tick(t)
+thump(5.8,.6);thump(31.4,.4);thump(40.4,.6);thump(41.8,.8);thump(43.0,.6)
+click(25.7);gun(20.0);gun(20.7)
+ding(32.6);ding(41.1)
+trombone(36.3)
 sfx=np.concatenate([np.zeros(int(OFF*SR)),sfx])[:N]
-for t in [.3,1.16,2.44]:pop(t,880); 
-thump(3.6,.5);whoosh(3.6)
+for t in [.3,2.2,2.88,3.3]:pop(t,880)
+thump(2.9,.7);thump(4.4,.5);whoosh(4.4)
 # ---- voice
 def rd(p):
     w=wave.open(p);x=np.frombuffer(w.readframes(w.getnframes()),'<i2').astype(float)/32768
     if w.getnchannels()==2:x=x.reshape(-1,2).mean(1)
     return x
-vo=rd('vo.wav');voz=np.zeros(N);i0=int(OFF*SR);voz[i0:i0+len(vo)]=vo[:N-i0]
-subprocess.check_call(['ffmpeg','-v','error','-y','-i','jingle/b.mp3','-ar',str(SR),'-ac','1','jingle/b44.wav']);jg=rd('jingle/b44.wav');j0=int(.3*SR);voz[j0:j0+len(jg)]+=jg*1.1
+vo=rd('v2/n.wav');voz=np.zeros(N);i0=int(OFF*SR);voz[i0:i0+len(vo)]=vo[:N-i0]
+subprocess.check_call(['ffmpeg','-v','error','-y','-i','v2/i.wav','-ar',str(SR),'-ac','1','v2/i44.wav']);jg=rd('v2/i44.wav');j0=int(.3*SR);voz[j0:j0+len(jg)]+=jg*1.1
 # duck music under voice
 e=np.abs(voz);k=np.ones(int(SR*.15))/int(SR*.15);env_=np.convolve(e,k,'same');duck=1-np.clip(env_*6,0,1)*.7
 duck=np.convolve(duck,np.ones(2000)/2000,'same')

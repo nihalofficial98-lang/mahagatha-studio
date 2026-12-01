@@ -1,5 +1,5 @@
 const {chromium}=require('playwright');const fs=require('fs');const path=require('path');
-const FPS=30,DUR=42,out=path.join(__dirname,'frames');fs.mkdirSync(out,{recursive:true});
+const FPS=30,DUR=50,out=path.join(__dirname,'frames');fs.mkdirSync(out,{recursive:true});
 const only=process.argv[2]?process.argv[2].split(',').map(Number):null;
 (async()=>{const b=await chromium.launch({args:['--allow-file-access-from-files']});const p=await b.newPage({viewport:{width:720,height:1280}});
 p.on('pageerror',e=>console.log('PAGEERR',e.message));
