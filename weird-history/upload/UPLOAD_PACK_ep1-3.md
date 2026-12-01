@@ -43,3 +43,10 @@ Tags: pig war, pig war 1859, san juan island, weird history, funny history, hist
 - Ep2: 2026-12-02 19:00 America/New_York — clean title
 - Ep3: 2026-12-03 19:00 America/New_York — clean title
 Media: compressed copies (<3 MB) in Drive folder "HTFDTH uploads", shared anyone-with-link (Metricool needs it).
+
+## Schedule (2/day, 12:00 and 19:00 America/New_York; titles only, no reveal)
+- Ep1 PUBLISHED https://www.youtube.com/shorts/yculpqghQRQ
+- Dec 2 12:00 Ep2 "The Deadliest Pancake Topping in History"; 19:00 Ep3 "America vs Britain Over the Dumbest Thing Ever"
+- Dec 3 12:00 Ep4 "They Put a Dead Body on Trial and It Won"; 19:00 Ep5 "The Most Expensive Wedding in History Wasn't for a Human"
+- Dec 4 12:00 Ep6 "Thousands Died Over the Dumbest Prize in History"; 19:00 Ep7 "The Government Plan That Backfired Hilariously"
+- Dec 5 12:00 Ep8 "America Had an Emperor and Nobody Told You"; 19:00 Ep9 "The Party That Wiped Out a City"

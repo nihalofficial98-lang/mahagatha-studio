@@ -30,3 +30,7 @@ No invented numbers, quotes or sources. Anything unsure is marked (check) and sa
 - Each script borrows the JOKE STRUCTURE of one stand-up style (misdirect, observational, rant, deadpan, storytelling, Indian conversational). Never copy actual jokes.
 - Captions: <=3 words, inside frame, swear words in red, key words in yellow.
 - Voice: ElevenLabs (Jay, eleven_v4). Generate audio only after the owner approves the script (it costs credits).
+
+## ElevenLabs credit rule (owner)
+Before every voice generation, check mcp__ElevenLabs__account_get_usage. If remaining credits (character_limit - character_count) are at or below 20% of the limit, tell the owner before generating.
+Check on 2026-12-01: 85,215 / 132,801 used, 47,586 left (35.8%). 20% line = 26,560 left. Each episode voice costs ~700-860.
