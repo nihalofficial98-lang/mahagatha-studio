@@ -1,5 +1,5 @@
 import numpy as np, wave, subprocess, json
-SR=44100; OFF=5.6; DUR=50.0; N=int(SR*DUR)
+SR=44100; OFF=4.8; DUR=49.2; N=int(SR*DUR)
 rng=np.random.default_rng(7)
 def env(n,a=.005,r=.2):
     e=np.ones(n);na=max(1,int(a*SR));e[:na]=np.linspace(0,1,na);nr=min(n,int(r*SR));e[-nr:]*=np.linspace(1,0,nr);return e
@@ -66,7 +66,7 @@ ding(32.6);ding(41.1)
 trombone(36.3)
 sfx=np.concatenate([np.zeros(int(OFF*SR)),sfx])[:N]
 for t in [.3,2.2,2.88,3.3]:pop(t,880)
-thump(2.9,.7);thump(4.4,.5);whoosh(4.4)
+thump(2.9,.7);whoosh(4.7)
 # ---- voice
 def rd(p):
     w=wave.open(p);x=np.frombuffer(w.readframes(w.getnframes()),'<i2').astype(float)/32768

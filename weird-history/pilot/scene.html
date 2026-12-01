@@ -246,7 +246,7 @@ function drawMain(t){
 }
 fetch('words.json').then(r=>r.json()).then(j=>{WORDS=j;window.READY=true;draw(0)});
 
-const OFF=5.6,SPEECH=[[.3,1.9],[2.2,4.5]];
+const OFF=4.8,SPEECH=[[.3,1.9],[2.2,4.5]];
 function intro(t){
   const q=g.createLinearGradient(0,0,0,H);q.addColorStop(0,'#3a1658');q.addColorStop(1,'#a8325a');g.fillStyle=q;g.fillRect(0,0,W,H);
   // curtains
@@ -269,8 +269,6 @@ function intro(t){
   // notes
   for(let i=0;i<9;i++){const st=.3+i*.4,u=t-st;if(u>0&&u<2){g.save();g.globalAlpha=1-u/2;g.fillStyle=['#ffd23c','#6fe0ff','#ff9ad0'][i%3];font(70,900);g.textAlign='center';g.fillText(i%2?'\u266B':'\u266A',100+((i*137)%520),900-u*320);g.restore()}}
   g.restore();
-  // episode title
-  if(t>=4.4){const k=eb(seg(t,4.4,4.8));g.save();g.translate(360,1000);g.scale(k,k);rrect(-290,-120,580,240,30,'#fff7e0',8);font(32,900);g.fillStyle='#b4302a';g.textAlign='center';g.textBaseline='middle';g.fillText('EPISODE 1',0,-82);font(46,900);g.fillStyle=INK;g.fillText('AUSTRALIA LOST A WAR',0,-24);g.fillText('TO SOME BIRDS',0,48);g.restore()}
   const v=g.createRadialGradient(W/2,H/2,300,W/2,H/2,900);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(20,0,20,.3)');g.fillStyle=v;g.fillRect(0,0,W,H);
 }
 function draw(t){ if(t<OFF){g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,W,H);intro(t)} else drawMain(t-OFF) }
