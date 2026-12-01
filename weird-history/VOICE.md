@@ -7,6 +7,9 @@ One viewer scrolling Reels/Shorts, young, Indian or global, English-speaking, li
 ## How the narrator talks
 Fast, deadpan, sarcastic, a mate telling you something insane. Short sentences, one fact each. Swears like a normal person (fuck, fucking, bastards, hell) as punctuation and for emphasis, never for no reason. Idioms and political jokes are allowed. Real numbers do the comedy ("ten bullets per bird"). One strong aside per beat ("Smart bastards.", "Great aim, mate.").
 
+## Humor
+Dark jokes are OK (owner approved). Aim them at death, power, institutions and the absurdity of the story. Do not mock real victims' identity, religion, caste or community. Never joke on an unconfirmed fact.
+
 ## Words / habits we use
 "Mate", "bro", "Okay, truth time", "Now think about this", "And the best part?", "Yes. The birds." Understatement after an absurd fact.
 
