@@ -19,11 +19,9 @@ python3 title.py titles.txt            # one per line, ranked
 
 ## Before you write
 
-1. Read `~/.claude/youtube/voice.md` if it exists. That is the user's voice profile: how they talk
-   on camera, the words they never use, who they are talking to, what they will not claim. If it
-   does not exist, ask for **three of their own videos**, read or transcribe them, infer the voice,
-   and write the file. A script in the wrong voice is worse than no script, because they have to
-   read it out loud.
+1. Read `weird-history/VOICE.md` (weird-history channel only). Titles are funny and name the subject,
+   e.g. "Australia Lost a War to Some Birds". Swearing is allowed in titles and on thumbnails; say if
+   a version should be clean for ad safety.
 2. Never invent a number, a result or a source. If a figure would strengthen it and you do not have
    one, ask for it or write the line without it.
 
@@ -42,6 +40,11 @@ python3 title.py titles.txt            # one per line, ranked
 Generate ten titles, run them all through `title.py`, show the user the top three with their scores
 and the specific issue on each. For the winner, write the thumbnail brief: the expression, the
 framing, the three words, and what the background has to do to hold contrast at feed size.
+
+## Our additions
+- The title or the thumbnail text must name the main subject (person, animal, object).
+- The thumbnail may carry the show tag "HOW THE FUCK DID THIS HAPPEN?" only as a small badge, not as one of the three words.
+- Offer a clean and a sweary version.
 
 ## The gate
 

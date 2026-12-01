@@ -1,58 +1,55 @@
 ---
 name: yt-script
 description: >-
-  Write a YouTube video script from a raw idea - hook options off 21
-  formulas, scored, then the full spoken script with the retention beats
-  marked. Use whenever the user wants a video script, a hook, an opening
-  line, "what should I say", "write my next video", or is about to record
-  and does not have the first fifteen seconds yet.
+  Write a 35-50 second sarcastic, swearing "How the Fuck Did This Happen?"
+  weird-history script (Reels/Shorts) from a true, absurd story. Five hook
+  options off 21 formulas, scored, then the full narration with on-screen beats,
+  a looped ending and (check) marks on shaky facts. Use for "write a script",
+  "next story", "another episode", "hook for this", for the weird-history channel.
 ---
 
-# yt-script
+# yt-script (weird-history edition)
 
-One idea into a script somebody finishes.
-
-Two tools live in this folder and both actually run. Use them. Do not eyeball the hook.
+Adapted for the owner's channel "How the Fuck Did This Happen?" (working name). It is NOT for the
+mythology channel. Read `weird-history/VOICE.md` first, every time. The house rules there beat any
+generic YouTube advice in this file.
 
 ```bash
-python3 hookscore.py hooks.txt              # rank your hook options
-python3 hookscore.py --hook "one line"      # score a single one
+python3 hookscore.py --hook "one line"      # sanity score, see note below
+python3 hookscore.py hooks.txt              # rank several
 ```
 
 ## Before you write
+1. Read `weird-history/VOICE.md` (voice, words, format) and `weird-history/STYLE_BIBLE.md` (pace, structure).
+2. Verify the facts with web search. Name the sources. Never invent a number, quote or source.
+   Mark shaky facts `(check)`; call legends legends; say "by his own report", "some say".
+3. Choose ONE stand-up joke structure for this script and say which (misdirect / observational /
+   rant / deadpan / storytelling / Indian conversational). Borrow the structure only, never the jokes.
 
-1. Read `~/.claude/youtube/voice.md` if it exists. That is the user's voice profile: how they talk
-   on camera, the words they never use, who they are talking to, what they will not claim. If it
-   does not exist, ask for **three of their own videos**, read or transcribe them, infer the voice,
-   and write the file. A script in the wrong voice is worse than no script, because they have to
-   read it out loud.
-2. Never invent a number, a result or a source. If a figure would strengthen it and you do not have
-   one, ask for it or write the line without it.
+## The shape (35-50 s, 100-125 words)
+1. **Hook (first sentence).** Names the main subject and the absurd claim in one line
+   ("In 1932, Australia sent the army, with machine guns, to fight fucking emus. And the emus won.").
+   Write FIVE against [the 21 formulas](hooks.json), score them, show the best two, recommend one.
+2. **The setup** (2-3 sentences). Date, place, who, why. One fact per sentence.
+3. **The escalation.** The absurd details, real numbers doing the comedy, one sarcastic aside per beat.
+4. **The turn / payoff.** The dumbest or darkest fact, stated plainly.
+5. **The loop (last lines).** Repeat the hook's claim in a new light, then
+   "How the fuck did this happen?". No call to action. No "follow / like / comment".
 
-## The shape
+Marking: after every beat add `[ON SCREEN: ...]` (map, counter, prop close-up, character action, gold
+text card) and the stand-up structure used. Intro is fixed (whoosh drop-in, "Welcome to a new episode
+of... HOW THE FUCK DID THIS HAPPEN?", then straight into the story, no title card).
 
-**The first 15 seconds is the whole job.** It does three things or the video leaks: confirm the
-click the title promised, open a question the viewer cannot close, and prove the payoff exists.
-
-1. **Hook.** Write FIVE against [the 21 formulas](hooks.json), run them through `hookscore.py`,
-   keep the top two, and show the user both with their scores. Never hand over one hook.
-2. **The turn** (0:15-0:45). Say what the video is going to do, in one sentence, and start doing it.
-   No channel intro, no "before we get started", no subscribe pitch. Those are the single most
-   common cause of the 0:30 cliff.
-3. **The body.** One idea per beat. Mark each beat with what is ON SCREEN, not just what is said -
-   a talking head with nothing to look at is a podcast.
-4. **The payoff.** Deliver the thing the hook promised, explicitly, and say that you are delivering
-   it: "that is the prompt, it is in the description".
-5. **The close.** One ask. Not three.
+## Rules that override generic advice
+- Swearing and sarcasm are the brand. Idioms and political jokes are allowed.
+- The hook scorer rewards "you/stakes" hooks. Our hooks are story claims, so a "WEAK" score on a
+  clean claim hook is not a reason to rewrite. Use the score to catch vague or buried hooks only.
+- No subscribe pitch, no "before we get started" (agrees with the generic advice).
+- Runtime: about 150-170 spoken wpm; ElevenLabs v4 with tags reads slower, so aim for 100-115 words.
+- Do NOT generate ElevenLabs audio until the owner approves the script (credits). Reuse saved audio.
 
 ## What to hand back
-
-- the two best hooks with their scored panels
-- the script, beat by beat, with `[ON SCREEN: ...]` on every beat
-- the runtime estimate at 150 words per minute
-- one line naming which formula the winning hook used and why it fits this idea
-
-## The gate
-
-Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
-copies, and the last line of every run is the question: **ship it, or change it?**
+- the two best hooks with scores, and which one you recommend
+- the full script with `[ON SCREEN: ...]`, the joke structure named, word count and estimated runtime
+- a `Facts to check` list with the source links
+- the last line is always: **approve, or change it?**
