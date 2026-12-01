@@ -1,5 +1,5 @@
 import numpy as np, wave, subprocess, json
-SR=44100; DUR=37.0; N=int(SR*DUR)
+SR=44100; OFF=5.0; DUR=42.0; N=int(SR*DUR)
 rng=np.random.default_rng(7)
 def env(n,a=.005,r=.2):
     e=np.ones(n);na=max(1,int(a*SR));e[:na]=np.linspace(0,1,na);nr=min(n,int(r*SR));e[-nr:]*=np.linspace(1,0,nr);return e
@@ -64,12 +64,16 @@ thump(.1,.6);thump(5.05);thump(31.15,.6);thump(34.8,.7);thump(24.9,.4)
 click(21.3);gun(18.0);gun(18.9)
 ding(26.0);ding(35.35)
 trombone(33.2)
+sfx=np.concatenate([np.zeros(int(OFF*SR)),sfx])[:N]
+for t in [.3,1.16,2.44]:pop(t,880); 
+thump(3.6,.5);whoosh(3.6)
 # ---- voice
 def rd(p):
     w=wave.open(p);x=np.frombuffer(w.readframes(w.getnframes()),'<i2').astype(float)/32768
     if w.getnchannels()==2:x=x.reshape(-1,2).mean(1)
     return x
-vo=rd('vo.wav');voz=np.zeros(N);voz[:min(N,len(vo))]=vo[:N]
+vo=rd('vo.wav');voz=np.zeros(N);i0=int(OFF*SR);voz[i0:i0+len(vo)]=vo[:N-i0]
+subprocess.check_call(['ffmpeg','-v','error','-y','-i','jingle/b.mp3','-ar',str(SR),'-ac','1','jingle/b44.wav']);jg=rd('jingle/b44.wav');j0=int(.3*SR);voz[j0:j0+len(jg)]+=jg*1.1
 # duck music under voice
 e=np.abs(voz);k=np.ones(int(SR*.15))/int(SR*.15);env_=np.convolve(e,k,'same');duck=1-np.clip(env_*6,0,1)*.7
 duck=np.convolve(duck,np.ones(2000)/2000,'same')
