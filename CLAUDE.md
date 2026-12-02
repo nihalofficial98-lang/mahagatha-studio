@@ -19,3 +19,5 @@
 - **Save usage (owner): do not look at or review the rendered frames yourself.** After the frames are rendered and the contact sheets exist, push them and tell the owner; the owner checks them. Do not open the images, do not run extra review passes, and keep the work as cheap as possible (the weekly limit is small).
 
 - **Reminder for the owner (say this in the first reply of the next working session, then delete this line once the owner has handled it):** (1) Review the director/direction of the stories made so far (the auto-director, camera planning and shot choices). (2) Try out different visual styles and animation styles (dark/edgy template test is in reel19d; sadhu-narrator opening; kathputli and other ideas were explored).
+
+- **Scheduling rule (owner):** schedule Mystery Puraan posts in Metricool ONLY on Facebook and Instagram. Never schedule on YouTube: the YouTube channel linked to the Metricool brand "themysterypuraan" is History WTF, not Mystery Puraan. Do not touch the History WTF Shorts in the planner. Reel 8's YouTube post went to the wrong channel by mistake (owner deletes it); Reel 16 and 18 YouTube posts were turned into drafts.
