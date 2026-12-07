@@ -5,3 +5,10 @@
 - Data: waiting for owner's numbers.
 - 2026-12-02 credits: 85,951 / 132,801 used, 46,850 left (35.3%).
 - 2026-12-02: Ep10 Buffett bet voiced (803 credits) -> ~46,050 left.
+- 2026-12-03 credits: 86,754 / 132,801 used, 46,047 left (34.7%).
+- 2026-12-04 credits: 86,754 / 132,801 used, 46,047 left (34.7%).
+- 2026-12-04 status: Ep5 dog wedding PUBLISHED https://www.youtube.com/shorts/ZUF78y15yCk (Dec 4 05:30 IST). Queue left: Ep6 Dec 4 22:30 IST, Ep7 Dec 5 05:30, Ep8 Dec 5 22:30, Ep9 Dec 6 05:30 IST. Buffett (Ep10) and countdown pilot NOT yet scheduled (Drive sharing blocked). Owner rule: Metricool YouTube = History WTF only; mythology posts go to FB/IG only.
+- 2026-12-05 credits: 86,754 / 132,801 used, 46,047 left (34.7%).
+- 2026-12-05 status: Ep7 rats PUBLISHED https://www.youtube.com/shorts/Tmq_bEvzMQY. Queue left: Ep8 Dec 5 22:30 IST, Ep9 Dec 6 05:30 IST. Mythology posts in the planner are Facebook/Instagram only (good).
+- 2026-12-06 credits: 86,754 / 132,801 used, 46,047 left (34.7%).
+- 2026-12-06 status: Ep9 dancing plague PUBLISHED https://www.youtube.com/shorts/3K7xmYXLEvw. YouTube queue is now EMPTY (Ep1-Ep9 live). Not yet posted: Ep10 Buffett (Drive sharing blocked), countdown pilot. Planner only holds mythology FB/IG posts (correct).
