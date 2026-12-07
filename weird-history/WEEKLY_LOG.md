@@ -12,3 +12,4 @@
 - 2026-12-05 status: Ep7 rats PUBLISHED https://www.youtube.com/shorts/Tmq_bEvzMQY. Queue left: Ep8 Dec 5 22:30 IST, Ep9 Dec 6 05:30 IST. Mythology posts in the planner are Facebook/Instagram only (good).
 - 2026-12-06 credits: 86,754 / 132,801 used, 46,047 left (34.7%).
 - 2026-12-06 status: Ep9 dancing plague PUBLISHED https://www.youtube.com/shorts/3K7xmYXLEvw. YouTube queue is now EMPTY (Ep1-Ep9 live). Not yet posted: Ep10 Buffett (Drive sharing blocked), countdown pilot. Planner only holds mythology FB/IG posts (correct).
+- 2026-12-07 credits: 86,754 / 132,801 used, 46,047 left (34.7%).
