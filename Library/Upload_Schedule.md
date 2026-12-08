@@ -22,3 +22,18 @@ Each date has its own folder. Every short has its own folder with the video (wit
 | 2026-12-10 | Thursday | Short | Reel 27 - Who Are the Seven Who Cannot Die |
 | 2026-12-11 | Friday | Long video | EP06 - Why No One Worships Brahma |
 | 2026-12-11 | Friday | Short | Reel 28 - Did Ravana Really Never Touch Sita |
+
+## YouTube catch-up: Wed 9 Dec to Sat 12 Dec (IST, manual upload to the Mystery Puraan channel)
+YouTube is uploaded by hand. The YouTube channel in Metricool is History WTF, so nothing here is scheduled there. Last Mystery Puraan upload: Reel 16 (Bala), 2 Dec. The CSV has the same dates in two new columns.
+Instagram and Facebook dates in the table above are unchanged.
+
+| Date | 11:00 | 13:00 | 17:30 | 21:00 |
+|---|---|---|---|---|
+| Wed 9 Dec | EP04 Shiva Cut Off Brahma's Head | Reel 8 Vishnu's Head* | Reel 18 Parashurama | Reel 19 Yama |
+| Thu 10 Dec | EP05 They Chose to Hate Vishnu | Reel 20 Ashwatthama | Reel 22 Kalki | Reel 23 Hanuman mace |
+| Fri 11 Dec | EP06 Why No One Worships Brahma | Reel 24 Brahmastra | Reel 25 Sheshnag | Reel 26 Indra vs Ravana |
+| Sat 12 Dec | EP07 Kacha Steals the Secret | Reel 27 Seven Chiranjeevis | Reel 28 Ravana and Sita | free |
+
+*Reel 8's earlier YouTube post went to the wrong channel; upload it to Mystery Puraan if it is not there.
+All 11 reels have their video in the date folders of this Library. The long videos EP04 to EP07 are rendered but not in this folder.
+Not in this plan: EP01 (not rendered here), Reels 5 to 7, 9, 10, 15, 17 (assumed already posted).

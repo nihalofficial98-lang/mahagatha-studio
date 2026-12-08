@@ -25,3 +25,9 @@ Score each idea 1-5: instant hook (can it be said in 8 words?), US relevance/fam
 
 ## Weekly log
 See WEEKLY_LOG.md.
+
+## Owner decisions (2026-12-07, tick-box answers)
+- Intro test: C = cold open (start on the craziest moment, then the intro, then the story). Keep A (full intro) as control on other videos.
+- Content moves ON: weekly countdown video; recent news that is now history.
+- Packaging: YouTube series playlists only (owner creates playlists in Studio). NO channel rename, NO anchor profile picture, NO cover-frame work for now.
+- Spreading beyond YouTube: not yet (YouTube only).
