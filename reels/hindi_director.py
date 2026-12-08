@@ -113,6 +113,17 @@ STORY['reel32']=[
  S(12,0,'ujjain','night',[C('rudra',640,1.0,'stand','calm',face=.42),C('villager',470,.5,'kneel','devotion',face=.66),C('villager_w',810,.5,'kneel','devotion',face=.66,flip=-1)],[RAYS('a calm golden light after the fight',.8),F('lingam',640,670,140,'the Shivling glowing in the temple',.9,False,glow=.8)],'pull','after the attack Mahakal stays: devotees bow',emo='calm'),
  S(13,0,'ujjain','night',[C('rudra',640,1.0,'stand','calm',face=.42)],[RAYS('the golden glow rising over the temple',.8),F('mist_wisps',640,560,640,'mist around the Ujjain temples at night',.5,True)],'reveal','the closing view: Mahakal over the Ujjain skyline, as at the start',emo='calm'),
  S(13,8,'ujjain','gold',[C('shrikar',640,.9,'sitpray','devotion',face=.55)],[F('lingam',860,650,190,'the glowing Shivling the boy worships',.95,False,glow=1.0),RAYS('a golden light over the boy and the Shivling',.9),F('smoke_dark',640,330,1500,'a huge dark shape of Mahakal standing behind the boy',.5,True)],'end','the boy prays before the glowing Shivling with Mahakal behind him',theme='temple',emo='devotion')]
+SETS={ # story place -> hand-made set_piece location (engine/paper_fx.js set_piece); OVR = per-shot overrides (index in STORY list)
+ 'reel29':{'kailash':'kailash_puja','battle':'battlefield','palace':'demon_hall','hills':'battlefield','village':'tulsi_court','heaven':'vaikuntha'},
+ 'reel30':{'kailash':'kailash_puja','forest':'deep_forest','battle':'battlefield'},
+ 'reel31':{'village':'ashram_home','forest':'banyan_night','sea':'milk_shore','kailash':'ashram_home','battle':'banyan_night','heaven':'banyan_night'},
+ 'reel32':{'ujjain':'ujjain_night','meadow':'meadow','palace':'shrine_hall','battle':'city_gate'}}
+OVR={'reel29':{7:'tulsi_court'},'reel30':{7:'battlefield',8:'battlefield',9:'battlefield',10:'battlefield',16:'battlefield'},
+ 'reel31':{2:'milk_shore',11:'indra_sky',19:'milk_shore'},'reel32':{12:'city_gate'}}
+DROP={'smoke_plume','smoke_dark','mist_wisps','red_energy_pulse','ember_fire','flower_petals','wild_flowers','demon_crowd','trishul','kavach','vajra_thrown',
+ 'blood_splash','magic_circle','fire_ring','milk_sea','cloud_white_cluster','mandara_mountain','empty_bowl','boulder'}
+BOLT={'lightning_forks','thunder_edge'}
+HELD={'upamanyu':'bowl'}   # shots where the boy holds the empty bowl get prop:'bowl' (set per shot below via 'bowl' in the fx list)
 def build(reel):
     G=Gen(reel);sents=SCRIPTS[reel];base=[];c=0
     for s_ in sents:base.append(c);c+=len(s_.split())
@@ -122,18 +133,32 @@ def build(reel):
         ch=[dict(c_) for c_ in sb['chars']];who=[c_['who'] for c_ in ch];emo=sb['emo'] or (ch[0]['emo'] if ch else 'calm')
         kind=KIND[sb['kind']];pal=sb['pal']
         move,ca,cb,shs,mot,shk,rr=CAMP[sb['cam']]
-        fxs=[pfx('scene_kit',first,640,360,1280,'a full paper-cut landscape of the place where this happens',alpha=1,behind=True,kind=kind,pal=pal)]
+        idx=STORY[reel].index(sb);setk=OVR[reel].get(idx) or SETS[reel][sb['kind']]
+        ks=[f.get('k') for f in sb['fx']];bolt=any(k in BOLT for k in ks)
+        if any(k in('empty_bowl',) for k in ks):
+            for c_ in ch:
+                if c_['who']=='upamanyu':c_['prop']='bowl'
+        fx0=ch[0]['x']-640 if ch else 0
+        sp=dict(kind=setk)
+        if bolt:sp.update(bolt=1,boltX=[fx0-150,fx0+170])
+        fxs=[pfx('set_piece',first,640,360,1280,'a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors',alpha=1,behind=True,**sp)]
+        cx=[c_['x'] for c_ in ch]
         for f in sb['fx']:
             if f.get('name'):
                 ww=[x for x in sb_words(G,i0,sb) if re.sub(r'[,.?!"।:“”]','',x)==f['word']] or [first]
-                fxs.append(name(ww[0],f['text'],f['x'],f['y'],f['size']))
-            else:
-                fxs.append(pfx(f['k'],f['word'] or first,f['x'],f['y'],f['w'],f['m'],alpha=f['a'],behind=f['b'],**f['kw']))
+                fxs.append(name(ww[0],f['text'],f['x'],f['y'],f['size']));continue
+            if (f['k'] in DROP and not (f['k']=='boulder' and reel=='reel32')) or f['k'] in BOLT:continue
+            kw=dict(f['kw']);x=f['x'];a=f['a'];beh=True
+            if f['k'] in('conch','lingam','ash_pile','gems','boulder'):
+                if cx and abs(x-cx[0])>175:x=cx[0]+(165 if x>cx[0] else -165)   # keep it inside the 9:16 window, beside the focus figure
+                if not cx or min(abs(x-c)for c in cx)>120:beh=False   # a story object on the ground beside the actors, never over them
+            if f['k']=='divine_rays':a=min(a,.45)
+            fxs.append(pfx(f['k'],f['word'] or first,x,f['y'],f['w'],f['m'],alpha=a,behind=beh,**kw))
         theme=sb['theme']
         sh={"id":"x","beat":1,"start":{"t":t,"word":first}};G.S.append(sh)
         mean=sb['mean'] if len(sb['mean'])>=10 else sb['mean']+' (a story frame)'
         sh.update(meaning=mean[:110],why=('The frame shows: '+sb['mean']+'.')[:160],camera=cam(move,ca,cb,shs,'normal',shk,mot,rr),focus={"subject":who[0] if who else "scene","depth":"deep"},
-          vertical=sb['vert'] or ({"focus":who[0]} if who else {}),layers=AB.scene_layers(pal,theme),background=dict(AB.background(pal),sx=640),mood={"emotion":emo,"grade":AB.GRD},characters=ch,effects=fxs,transition_in="cut")
+          vertical=sb['vert'] or ({"focus":who[0]} if who else {}),layers=[dict(d='far',contents='the sky and distant scenery are part of the hand-made set piece',items=[],from_background=True,blur=0,hazeBand=False),dict(d='mid',contents='the buildings, trees and walls of the place are part of the set piece behind the actors',items=[],from_background=True,blur=0)],background=dict(AB.background(pal),sx=640,fore=False),mood={"emotion":emo,"grade":AB.GRD},characters=ch,effects=fxs,transition_in="cut")
     G.finish()
     bp=f'/home/user/mahagatha-studio/reels/{reel}/briefs.json';bj=json.load(open(bp));bj['flow']=True;json.dump(bj,open(bp,'w'),ensure_ascii=False,indent=1)
 def sb_words(G,i0,sb):

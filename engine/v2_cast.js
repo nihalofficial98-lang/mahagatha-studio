@@ -935,6 +935,7 @@ function wildFlowers(c,x,y,s,t){c.save();c.translate(x,y);c.scale(s,s);const F=[
   F.forEach(([fx,fy,col],i)=>{const sw=Math.sin(t*1.5+i)*1.5;for(let k=0;k<5;k++){const a=k/5*Math.PI*2+i;PK.cut(c,PK.P.ell(fx+sw+Math.cos(a)*5,fy+Math.sin(a)*5,4.2,2.8,a),col,{lw:.8,ink:'#3a2414',sh:0})}PK.cut(c,PK.P.ell(fx+sw,fy,2.6,2.6),'#e8c040',{lw:.6,sh:0})});c.restore()}
 const HPROP={cup:(c,p,t,F)=>wineCup(c,p[0],p[1]-6,.8,t,F.ash||0),cloth:(c,p,t)=>burntCloth(c,p[0],p[1]+4,.9,t),leaf:(c,p,t,F)=>palmLeaf(c,p[0]+4,p[1]-12,.9,t,F.glow||0),
   flowers:(c,p,t)=>wildFlowers(c,p[0],p[1]-4,.9,t),veda:(c,p)=>PK.veda(c,p[0]+2,p[1]-26,-.12)};
+HPROP.bowl=(c,p,t)=>{const x=p[0],y=p[1]-4;PK.cut(c,cc=>{cc.moveTo(x-26,y-10);cc.quadraticCurveTo(x-24,y+16,x,y+18);cc.quadraticCurveTo(x+24,y+16,x+26,y-10);cc.closePath()},PK.lg(c,0,y-10,0,y+18,['#c87a3a','#7a3a14']),{lw:1.6});PK.cut(c,cc=>cc.ellipse(x,y-10,26,6,0,0,Math.PI*2),'#3a1a08',{lw:1.2})};   // empty clay bowl (Upamanyu)
 // dark-red paper splashes (no gore realism): a burst of drops + a pool; w = size
 function bloodSplash(c,w,t,F){const n=F&&F.n||14,s=w/200;c.save();c.scale(s,s);const sp=F&&F.spread!=null?F.spread:1;
   const pool=[];for(let i=0;i<16;i++){const a=i/16*Math.PI*2,rr=(i%2?46:58)+Math.sin(i*3.1)*8;pool.push([Math.cos(a)*rr,Math.sin(a)*rr*.42+12])}PK.cut(c,PK.P.smooth(pool),PK.lg(c,0,-14,0,40,['#7a1018','#4a0810','#2a0408']),{lw:1.6,ink:'#1a0206'});

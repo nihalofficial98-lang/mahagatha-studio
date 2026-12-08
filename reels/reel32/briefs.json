@@ -42,215 +42,18 @@
    "layers": [
     {
      "d": "far",
-     "contents": "layered dark mountains and distant clouds",
-     "fog": 0.6,
-     "haze": "#5a70b0",
-     "items": [
-      {
-       "o": "mountain",
-       "x": 420,
-       "y": 470,
-       "s": 1.1,
-       "w": 230,
-       "h": 190,
-       "col": "#2a3a6a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 550,
-       "y": 478,
-       "s": 0.9,
-       "w": 200,
-       "h": 130,
-       "col": "#202e56",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 700,
-       "y": 468,
-       "s": 1.25,
-       "w": 250,
-       "h": 215,
-       "col": "#2a3a6a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 835,
-       "y": 480,
-       "s": 0.95,
-       "w": 210,
-       "h": 150,
-       "col": "#202e56",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 480,
-       "y": 490,
-       "s": 0.6,
-       "w": 160,
-       "h": 90,
-       "col": "#202e56",
-       "snow": false
-      },
-      {
-       "o": "cloud",
-       "x": 500,
-       "y": 200,
-       "s": 1.0,
-       "col": "#24366a"
-      },
-      {
-       "o": "cloud",
-       "x": 790,
-       "y": 250,
-       "s": 0.9,
-       "col": "#24366a"
-      }
-     ]
+     "contents": "the sky and distant scenery are part of the hand-made set piece",
+     "items": [],
+     "from_background": true,
+     "blur": 0,
+     "hazeBand": false
     },
     {
      "d": "mid",
-     "contents": "faded dark silhouettes of the place far behind the figures",
-     "fog": 0.5,
-     "items": [
-      {
-       "o": "hill",
-       "x": 640,
-       "y": 482,
-       "s": 1.0,
-       "w": 1100,
-       "h": 12,
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 405,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 450,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 495,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 540,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 585,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 630,
-       "y": 508,
-       "s": 0.4,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 675,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 720,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 765,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 810,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 855,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "rock",
-       "x": 450,
-       "y": 522,
-       "s": 0.9,
-       "col": "#101830"
-      },
-      {
-       "o": "rock",
-       "x": 840,
-       "y": 518,
-       "s": 0.8,
-       "col": "#101830"
-      }
-     ]
-    },
-    {
-     "d": "near",
-     "contents": "small low dark rocks at the very bottom corners, nothing in front of the faces",
-     "dark": 0.5,
-     "blur": 2,
-     "items": [
-      {
-       "o": "rock",
-       "x": 432,
-       "y": 758,
-       "s": 0.9,
-       "col": "#0a0610"
-      },
-      {
-       "o": "rock",
-       "x": 852,
-       "y": 760,
-       "s": 0.85,
-       "col": "#0a0610"
-      }
-     ]
+     "contents": "the buildings, trees and walls of the place are part of the set piece behind the actors",
+     "items": [],
+     "from_background": true,
+     "blur": 0
     }
    ],
    "background": {
@@ -270,7 +73,8 @@
      "#101830"
     ],
     "haze": "200,160,170",
-    "dust": 10
+    "dust": 10,
+    "fore": false
    },
    "mood": {
     "emotion": "calm",
@@ -290,7 +94,7 @@
    ],
    "effects": [
     {
-     "k": "scene_kit",
+     "k": "set_piece",
      "word": "उज्जैन",
      "x": 640,
      "y": 360,
@@ -298,9 +102,8 @@
      "alpha": 1,
      "par": 1.0,
      "behind": true,
-     "meaning": "a full paper-cut landscape of the place where this happens",
-     "kind": "ujjain_night",
-     "pal": "night"
+     "meaning": "a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors",
+     "kind": "ujjain_night"
     },
     {
      "k": "name",
@@ -317,21 +120,10 @@
      "x": 640,
      "y": 330,
      "w": 520,
-     "alpha": 0.7,
+     "alpha": 0.45,
      "par": 1.0,
      "behind": true,
      "meaning": "a golden glow rising from the temple"
-    },
-    {
-     "k": "mist_wisps",
-     "word": "उज्जैन",
-     "x": 640,
-     "y": 560,
-     "w": 640,
-     "alpha": 0.5,
-     "par": 1.0,
-     "behind": true,
-     "meaning": "mist around the Ujjain temples at night"
     }
    ],
    "transition_in": "cut"
@@ -376,215 +168,18 @@
    "layers": [
     {
      "d": "far",
-     "contents": "layered dark mountains and distant clouds",
-     "fog": 0.6,
-     "haze": "#fff2c8",
-     "items": [
-      {
-       "o": "mountain",
-       "x": 420,
-       "y": 470,
-       "s": 1.1,
-       "w": 230,
-       "h": 190,
-       "col": "#8cc060",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 550,
-       "y": 478,
-       "s": 0.9,
-       "w": 200,
-       "h": 130,
-       "col": "#6aa84a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 700,
-       "y": 468,
-       "s": 1.25,
-       "w": 250,
-       "h": 215,
-       "col": "#8cc060",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 835,
-       "y": 480,
-       "s": 0.95,
-       "w": 210,
-       "h": 150,
-       "col": "#6aa84a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 480,
-       "y": 490,
-       "s": 0.6,
-       "w": 160,
-       "h": 90,
-       "col": "#6aa84a",
-       "snow": false
-      },
-      {
-       "o": "cloud",
-       "x": 500,
-       "y": 200,
-       "s": 1.0,
-       "col": "#ffe2a0"
-      },
-      {
-       "o": "cloud",
-       "x": 790,
-       "y": 250,
-       "s": 0.9,
-       "col": "#ffe2a0"
-      }
-     ]
+     "contents": "the sky and distant scenery are part of the hand-made set piece",
+     "items": [],
+     "from_background": true,
+     "blur": 0,
+     "hazeBand": false
     },
     {
      "d": "mid",
-     "contents": "faded dark silhouettes of the place far behind the figures",
-     "fog": 0.5,
-     "items": [
-      {
-       "o": "hill",
-       "x": 640,
-       "y": 482,
-       "s": 1.0,
-       "w": 1100,
-       "h": 12,
-       "col": "#4a8a3a"
-      },
-      {
-       "o": "tree",
-       "x": 405,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#4a8a3a"
-      },
-      {
-       "o": "tree",
-       "x": 450,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#4a8a3a"
-      },
-      {
-       "o": "tree",
-       "x": 495,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#4a8a3a"
-      },
-      {
-       "o": "tree",
-       "x": 540,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#4a8a3a"
-      },
-      {
-       "o": "tree",
-       "x": 585,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#4a8a3a"
-      },
-      {
-       "o": "tree",
-       "x": 630,
-       "y": 508,
-       "s": 0.4,
-       "kind": "pine",
-       "col": "#4a8a3a"
-      },
-      {
-       "o": "tree",
-       "x": 675,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#4a8a3a"
-      },
-      {
-       "o": "tree",
-       "x": 720,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#4a8a3a"
-      },
-      {
-       "o": "tree",
-       "x": 765,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#4a8a3a"
-      },
-      {
-       "o": "tree",
-       "x": 810,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#4a8a3a"
-      },
-      {
-       "o": "tree",
-       "x": 855,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#4a8a3a"
-      },
-      {
-       "o": "rock",
-       "x": 450,
-       "y": 522,
-       "s": 0.9,
-       "col": "#2f6a2c"
-      },
-      {
-       "o": "rock",
-       "x": 840,
-       "y": 518,
-       "s": 0.8,
-       "col": "#2f6a2c"
-      }
-     ]
-    },
-    {
-     "d": "near",
-     "contents": "small low dark rocks at the very bottom corners, nothing in front of the faces",
-     "dark": 0.5,
-     "blur": 2,
-     "items": [
-      {
-       "o": "rock",
-       "x": 432,
-       "y": 758,
-       "s": 0.9,
-       "col": "#0a0610"
-      },
-      {
-       "o": "rock",
-       "x": 852,
-       "y": 760,
-       "s": 0.85,
-       "col": "#0a0610"
-      }
-     ]
+     "contents": "the buildings, trees and walls of the place are part of the set piece behind the actors",
+     "items": [],
+     "from_background": true,
+     "blur": 0
     }
    ],
    "background": {
@@ -604,7 +199,8 @@
      "#2f6a2c"
     ],
     "haze": "200,160,170",
-    "dust": 10
+    "dust": 10,
+    "fore": false
    },
    "mood": {
     "emotion": "calm",
@@ -634,7 +230,7 @@
    ],
    "effects": [
     {
-     "k": "scene_kit",
+     "k": "set_piece",
      "word": "इसके",
      "x": 640,
      "y": 360,
@@ -642,20 +238,8 @@
      "alpha": 1,
      "par": 1.0,
      "behind": true,
-     "meaning": "a full paper-cut landscape of the place where this happens",
-     "kind": "meadow_day",
-     "pal": "day"
-    },
-    {
-     "k": "wild_flowers",
-     "word": "इसके",
-     "x": 640,
-     "y": 690,
-     "w": 600,
-     "alpha": 0.8,
-     "par": 1.0,
-     "behind": false,
-     "meaning": "flowers in a sunlit meadow"
+     "meaning": "a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors",
+     "kind": "meadow"
     }
    ],
    "transition_in": "cut"
@@ -700,201 +284,18 @@
    "layers": [
     {
      "d": "far",
-     "contents": "layered dark mountains and distant clouds",
-     "fog": 0.6,
-     "haze": "#ffe0a0",
-     "items": [
-      {
-       "o": "mountain",
-       "x": 420,
-       "y": 470,
-       "s": 1.1,
-       "w": 230,
-       "h": 190,
-       "col": "#7a4a1a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 550,
-       "y": 478,
-       "s": 0.9,
-       "w": 200,
-       "h": 130,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 700,
-       "y": 468,
-       "s": 1.25,
-       "w": 250,
-       "h": 215,
-       "col": "#7a4a1a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 835,
-       "y": 480,
-       "s": 0.95,
-       "w": 210,
-       "h": 150,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 480,
-       "y": 490,
-       "s": 0.6,
-       "w": 160,
-       "h": 90,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "cloud",
-       "x": 500,
-       "y": 200,
-       "s": 1.0,
-       "col": "#e89a3a"
-      },
-      {
-       "o": "cloud",
-       "x": 790,
-       "y": 250,
-       "s": 0.9,
-       "col": "#e89a3a"
-      },
-      {
-       "o": "wall",
-       "x": 600,
-       "y": 470,
-       "s": 0.8,
-       "col": "#3e240e"
-      },
-      {
-       "o": "pillar",
-       "x": 470,
-       "y": 525,
-       "s": 0.5,
-       "col": "#3e240e"
-      },
-      {
-       "o": "pillar",
-       "x": 560,
-       "y": 525,
-       "s": 0.45,
-       "col": "#3e240e"
-      },
-      {
-       "o": "pillar",
-       "x": 720,
-       "y": 525,
-       "s": 0.45,
-       "col": "#3e240e"
-      },
-      {
-       "o": "pillar",
-       "x": 810,
-       "y": 525,
-       "s": 0.5,
-       "col": "#3e240e"
-      }
-     ]
+     "contents": "the sky and distant scenery are part of the hand-made set piece",
+     "items": [],
+     "from_background": true,
+     "blur": 0,
+     "hazeBand": false
     },
     {
      "d": "mid",
-     "contents": "faded dark silhouettes of the place far behind the figures",
-     "fog": 0.5,
-     "items": [
-      {
-       "o": "hill",
-       "x": 640,
-       "y": 482,
-       "s": 1.0,
-       "w": 1100,
-       "h": 12,
-       "col": "#3e240e"
-      },
-      {
-       "o": "pillar",
-       "x": 452,
-       "y": 545,
-       "s": 0.8,
-       "col": "#2a1808"
-      },
-      {
-       "o": "pillar",
-       "x": 834,
-       "y": 545,
-       "s": 0.8,
-       "col": "#2a1808"
-      },
-      {
-       "o": "wall",
-       "x": 640,
-       "y": 505,
-       "s": 0.7,
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 405,
-       "y": 508,
-       "s": 0.3,
-       "kind": "palm",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 450,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 495,
-       "y": 508,
-       "s": 0.4,
-       "kind": "palm",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 540,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#3e240e"
-      }
-     ]
-    },
-    {
-     "d": "near",
-     "contents": "small low dark rocks at the very bottom corners, nothing in front of the faces",
-     "dark": 0.5,
-     "blur": 2,
-     "items": [
-      {
-       "o": "rock",
-       "x": 432,
-       "y": 758,
-       "s": 0.9,
-       "col": "#0a0610"
-      },
-      {
-       "o": "rock",
-       "x": 852,
-       "y": 760,
-       "s": 0.85,
-       "col": "#0a0610"
-      }
-     ]
+     "contents": "the buildings, trees and walls of the place are part of the set piece behind the actors",
+     "items": [],
+     "from_background": true,
+     "blur": 0
     }
    ],
    "background": {
@@ -914,7 +315,8 @@
      "#2a1808"
     ],
     "haze": "200,160,170",
-    "dust": 10
+    "dust": 10,
+    "fore": false
    },
    "mood": {
     "emotion": "devotion",
@@ -934,7 +336,7 @@
    ],
    "effects": [
     {
-     "k": "scene_kit",
+     "k": "set_piece",
      "word": "उज्जैन",
      "x": 640,
      "y": 360,
@@ -942,9 +344,8 @@
      "alpha": 1,
      "par": 1.0,
      "behind": true,
-     "meaning": "a full paper-cut landscape of the place where this happens",
-     "kind": "palace_night",
-     "pal": "gold"
+     "meaning": "a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors",
+     "kind": "shrine_hall"
     },
     {
      "k": "name",
@@ -958,7 +359,7 @@
     {
      "k": "lingam",
      "word": "उज्जैन",
-     "x": 860,
+     "x": 805,
      "y": 650,
      "w": 170,
      "alpha": 0.9,
@@ -966,28 +367,6 @@
      "behind": false,
      "meaning": "the Shivling in the palace temple",
      "glow": 0.6
-    },
-    {
-     "k": "ember_fire",
-     "word": "उज्जैन",
-     "x": 0.8,
-     "y": 672,
-     "w": 70,
-     "alpha": 0.8,
-     "par": 1.0,
-     "behind": false,
-     "meaning": "a small fire burning on the ground"
-    },
-    {
-     "k": "flower_petals",
-     "word": "उज्जैन",
-     "x": 640,
-     "y": 380,
-     "w": 500,
-     "alpha": 0.7,
-     "par": 1.0,
-     "behind": false,
-     "meaning": "petals falling around the king prayer"
     }
    ],
    "transition_in": "cut"
@@ -1032,215 +411,18 @@
    "layers": [
     {
      "d": "far",
-     "contents": "layered dark mountains and distant clouds",
-     "fog": 0.6,
-     "haze": "#ffd68a",
-     "items": [
-      {
-       "o": "mountain",
-       "x": 420,
-       "y": 470,
-       "s": 1.1,
-       "w": 230,
-       "h": 190,
-       "col": "#5a3a6a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 550,
-       "y": 478,
-       "s": 0.9,
-       "w": 200,
-       "h": 130,
-       "col": "#4a2a5a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 700,
-       "y": 468,
-       "s": 1.25,
-       "w": 250,
-       "h": 215,
-       "col": "#5a3a6a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 835,
-       "y": 480,
-       "s": 0.95,
-       "w": 210,
-       "h": 150,
-       "col": "#4a2a5a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 480,
-       "y": 490,
-       "s": 0.6,
-       "w": 160,
-       "h": 90,
-       "col": "#4a2a5a",
-       "snow": false
-      },
-      {
-       "o": "cloud",
-       "x": 500,
-       "y": 200,
-       "s": 1.0,
-       "col": "#e8804a"
-      },
-      {
-       "o": "cloud",
-       "x": 790,
-       "y": 250,
-       "s": 0.9,
-       "col": "#e8804a"
-      }
-     ]
+     "contents": "the sky and distant scenery are part of the hand-made set piece",
+     "items": [],
+     "from_background": true,
+     "blur": 0,
+     "hazeBand": false
     },
     {
      "d": "mid",
-     "contents": "faded dark silhouettes of the place far behind the figures",
-     "fog": 0.5,
-     "items": [
-      {
-       "o": "hill",
-       "x": 640,
-       "y": 482,
-       "s": 1.0,
-       "w": 1100,
-       "h": 12,
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 405,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 450,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 495,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 540,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 585,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 630,
-       "y": 508,
-       "s": 0.4,
-       "kind": "pine",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 675,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 720,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 765,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 810,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 855,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "rock",
-       "x": 450,
-       "y": 522,
-       "s": 0.9,
-       "col": "#2a1038"
-      },
-      {
-       "o": "rock",
-       "x": 840,
-       "y": 518,
-       "s": 0.8,
-       "col": "#2a1038"
-      }
-     ]
-    },
-    {
-     "d": "near",
-     "contents": "small low dark rocks at the very bottom corners, nothing in front of the faces",
-     "dark": 0.5,
-     "blur": 2,
-     "items": [
-      {
-       "o": "rock",
-       "x": 432,
-       "y": 758,
-       "s": 0.9,
-       "col": "#0a0610"
-      },
-      {
-       "o": "rock",
-       "x": 852,
-       "y": 760,
-       "s": 0.85,
-       "col": "#0a0610"
-      }
-     ]
+     "contents": "the buildings, trees and walls of the place are part of the set piece behind the actors",
+     "items": [],
+     "from_background": true,
+     "blur": 0
     }
    ],
    "background": {
@@ -1260,7 +442,8 @@
      "#2a1038"
     ],
     "haze": "200,160,170",
-    "dust": 10
+    "dust": 10,
+    "fore": false
    },
    "mood": {
     "emotion": "calm",
@@ -1280,7 +463,7 @@
    ],
    "effects": [
     {
-     "k": "scene_kit",
+     "k": "set_piece",
      "word": "एक",
      "x": 640,
      "y": 360,
@@ -1288,9 +471,8 @@
      "alpha": 1,
      "par": 1.0,
      "behind": true,
-     "meaning": "a full paper-cut landscape of the place where this happens",
-     "kind": "meadow_day",
-     "pal": "dawn"
+     "meaning": "a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors",
+     "kind": "meadow"
     },
     {
      "k": "name",
@@ -1300,17 +482,6 @@
      "y": 150,
      "size": 34,
      "meaning": "the name श्रीकर on screen the moment it is spoken"
-    },
-    {
-     "k": "wild_flowers",
-     "word": "एक",
-     "x": 640,
-     "y": 690,
-     "w": 600,
-     "alpha": 0.7,
-     "par": 1.0,
-     "behind": false,
-     "meaning": "flowers along the path"
     }
    ],
    "transition_in": "cut"
@@ -1355,201 +526,18 @@
    "layers": [
     {
      "d": "far",
-     "contents": "layered dark mountains and distant clouds",
-     "fog": 0.6,
-     "haze": "#ffe0a0",
-     "items": [
-      {
-       "o": "mountain",
-       "x": 420,
-       "y": 470,
-       "s": 1.1,
-       "w": 230,
-       "h": 190,
-       "col": "#7a4a1a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 550,
-       "y": 478,
-       "s": 0.9,
-       "w": 200,
-       "h": 130,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 700,
-       "y": 468,
-       "s": 1.25,
-       "w": 250,
-       "h": 215,
-       "col": "#7a4a1a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 835,
-       "y": 480,
-       "s": 0.95,
-       "w": 210,
-       "h": 150,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 480,
-       "y": 490,
-       "s": 0.6,
-       "w": 160,
-       "h": 90,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "cloud",
-       "x": 500,
-       "y": 200,
-       "s": 1.0,
-       "col": "#e89a3a"
-      },
-      {
-       "o": "cloud",
-       "x": 790,
-       "y": 250,
-       "s": 0.9,
-       "col": "#e89a3a"
-      },
-      {
-       "o": "wall",
-       "x": 600,
-       "y": 470,
-       "s": 0.8,
-       "col": "#3e240e"
-      },
-      {
-       "o": "pillar",
-       "x": 470,
-       "y": 525,
-       "s": 0.5,
-       "col": "#3e240e"
-      },
-      {
-       "o": "pillar",
-       "x": 560,
-       "y": 525,
-       "s": 0.45,
-       "col": "#3e240e"
-      },
-      {
-       "o": "pillar",
-       "x": 720,
-       "y": 525,
-       "s": 0.45,
-       "col": "#3e240e"
-      },
-      {
-       "o": "pillar",
-       "x": 810,
-       "y": 525,
-       "s": 0.5,
-       "col": "#3e240e"
-      }
-     ]
+     "contents": "the sky and distant scenery are part of the hand-made set piece",
+     "items": [],
+     "from_background": true,
+     "blur": 0,
+     "hazeBand": false
     },
     {
      "d": "mid",
-     "contents": "faded dark silhouettes of the place far behind the figures",
-     "fog": 0.5,
-     "items": [
-      {
-       "o": "hill",
-       "x": 640,
-       "y": 482,
-       "s": 1.0,
-       "w": 1100,
-       "h": 12,
-       "col": "#3e240e"
-      },
-      {
-       "o": "pillar",
-       "x": 452,
-       "y": 545,
-       "s": 0.8,
-       "col": "#2a1808"
-      },
-      {
-       "o": "pillar",
-       "x": 834,
-       "y": 545,
-       "s": 0.8,
-       "col": "#2a1808"
-      },
-      {
-       "o": "wall",
-       "x": 640,
-       "y": 505,
-       "s": 0.7,
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 405,
-       "y": 508,
-       "s": 0.3,
-       "kind": "palm",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 450,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 495,
-       "y": 508,
-       "s": 0.4,
-       "kind": "palm",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 540,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#3e240e"
-      }
-     ]
-    },
-    {
-     "d": "near",
-     "contents": "small low dark rocks at the very bottom corners, nothing in front of the faces",
-     "dark": 0.5,
-     "blur": 2,
-     "items": [
-      {
-       "o": "rock",
-       "x": 432,
-       "y": 758,
-       "s": 0.9,
-       "col": "#0a0610"
-      },
-      {
-       "o": "rock",
-       "x": 852,
-       "y": 760,
-       "s": 0.85,
-       "col": "#0a0610"
-      }
-     ]
+     "contents": "the buildings, trees and walls of the place are part of the set piece behind the actors",
+     "items": [],
+     "from_background": true,
+     "blur": 0
     }
    ],
    "background": {
@@ -1569,7 +557,8 @@
      "#2a1808"
     ],
     "haze": "200,160,170",
-    "dust": 10
+    "dust": 10,
+    "fore": false
    },
    "mood": {
     "emotion": "devotion",
@@ -1599,7 +588,7 @@
    ],
    "effects": [
     {
-     "k": "scene_kit",
+     "k": "set_piece",
      "word": "राजा",
      "x": 640,
      "y": 360,
@@ -1607,9 +596,8 @@
      "alpha": 1,
      "par": 1.0,
      "behind": true,
-     "meaning": "a full paper-cut landscape of the place where this happens",
-     "kind": "palace_night",
-     "pal": "gold"
+     "meaning": "a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors",
+     "kind": "shrine_hall"
     },
     {
      "k": "lingam",
@@ -1622,17 +610,6 @@
      "behind": false,
      "meaning": "the king Shivling in the temple",
      "glow": 0.6
-    },
-    {
-     "k": "ember_fire",
-     "word": "राजा",
-     "x": 0.8,
-     "y": 672,
-     "w": 70,
-     "alpha": 0.8,
-     "par": 1.0,
-     "behind": false,
-     "meaning": "a small fire burning on the ground"
     }
    ],
    "transition_in": "cut"
@@ -1677,215 +654,18 @@
    "layers": [
     {
      "d": "far",
-     "contents": "layered dark mountains and distant clouds",
-     "fog": 0.6,
-     "haze": "#ffd68a",
-     "items": [
-      {
-       "o": "mountain",
-       "x": 420,
-       "y": 470,
-       "s": 1.1,
-       "w": 230,
-       "h": 190,
-       "col": "#5a3a6a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 550,
-       "y": 478,
-       "s": 0.9,
-       "w": 200,
-       "h": 130,
-       "col": "#4a2a5a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 700,
-       "y": 468,
-       "s": 1.25,
-       "w": 250,
-       "h": 215,
-       "col": "#5a3a6a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 835,
-       "y": 480,
-       "s": 0.95,
-       "w": 210,
-       "h": 150,
-       "col": "#4a2a5a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 480,
-       "y": 490,
-       "s": 0.6,
-       "w": 160,
-       "h": 90,
-       "col": "#4a2a5a",
-       "snow": false
-      },
-      {
-       "o": "cloud",
-       "x": 500,
-       "y": 200,
-       "s": 1.0,
-       "col": "#e8804a"
-      },
-      {
-       "o": "cloud",
-       "x": 790,
-       "y": 250,
-       "s": 0.9,
-       "col": "#e8804a"
-      }
-     ]
+     "contents": "the sky and distant scenery are part of the hand-made set piece",
+     "items": [],
+     "from_background": true,
+     "blur": 0,
+     "hazeBand": false
     },
     {
      "d": "mid",
-     "contents": "faded dark silhouettes of the place far behind the figures",
-     "fog": 0.5,
-     "items": [
-      {
-       "o": "hill",
-       "x": 640,
-       "y": 482,
-       "s": 1.0,
-       "w": 1100,
-       "h": 12,
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 405,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 450,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 495,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 540,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 585,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 630,
-       "y": 508,
-       "s": 0.4,
-       "kind": "pine",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 675,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 720,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 765,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 810,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "tree",
-       "x": 855,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#3a1a4a"
-      },
-      {
-       "o": "rock",
-       "x": 450,
-       "y": 522,
-       "s": 0.9,
-       "col": "#2a1038"
-      },
-      {
-       "o": "rock",
-       "x": 840,
-       "y": 518,
-       "s": 0.8,
-       "col": "#2a1038"
-      }
-     ]
-    },
-    {
-     "d": "near",
-     "contents": "small low dark rocks at the very bottom corners, nothing in front of the faces",
-     "dark": 0.5,
-     "blur": 2,
-     "items": [
-      {
-       "o": "rock",
-       "x": 432,
-       "y": 758,
-       "s": 0.9,
-       "col": "#0a0610"
-      },
-      {
-       "o": "rock",
-       "x": 852,
-       "y": 760,
-       "s": 0.85,
-       "col": "#0a0610"
-      }
-     ]
+     "contents": "the buildings, trees and walls of the place are part of the set piece behind the actors",
+     "items": [],
+     "from_background": true,
+     "blur": 0
     }
    ],
    "background": {
@@ -1905,7 +685,8 @@
      "#2a1038"
     ],
     "haze": "200,160,170",
-    "dust": 10
+    "dust": 10,
+    "fore": false
    },
    "mood": {
     "emotion": "calm",
@@ -1925,7 +706,7 @@
    ],
    "effects": [
     {
-     "k": "scene_kit",
+     "k": "set_piece",
      "word": "उसने",
      "x": 640,
      "y": 360,
@@ -1933,31 +714,19 @@
      "alpha": 1,
      "par": 1.0,
      "behind": true,
-     "meaning": "a full paper-cut landscape of the place where this happens",
-     "kind": "meadow_day",
-     "pal": "dawn"
+     "meaning": "a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors",
+     "kind": "meadow"
     },
     {
      "k": "boulder",
      "word": "उसने",
-     "x": 860,
+     "x": 805,
      "y": 650,
      "w": 170,
      "alpha": 0.95,
      "par": 1.0,
      "behind": false,
      "meaning": "a plain stone he has just picked up"
-    },
-    {
-     "k": "wild_flowers",
-     "word": "उसने",
-     "x": 640,
-     "y": 690,
-     "w": 600,
-     "alpha": 0.6,
-     "par": 1.0,
-     "behind": false,
-     "meaning": "flowers in the meadow"
     }
    ],
    "transition_in": "cut"
@@ -2002,215 +771,18 @@
    "layers": [
     {
      "d": "far",
-     "contents": "layered dark mountains and distant clouds",
-     "fog": 0.6,
-     "haze": "#ffe0a0",
-     "items": [
-      {
-       "o": "mountain",
-       "x": 420,
-       "y": 470,
-       "s": 1.1,
-       "w": 230,
-       "h": 190,
-       "col": "#7a4a1a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 550,
-       "y": 478,
-       "s": 0.9,
-       "w": 200,
-       "h": 130,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 700,
-       "y": 468,
-       "s": 1.25,
-       "w": 250,
-       "h": 215,
-       "col": "#7a4a1a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 835,
-       "y": 480,
-       "s": 0.95,
-       "w": 210,
-       "h": 150,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 480,
-       "y": 490,
-       "s": 0.6,
-       "w": 160,
-       "h": 90,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "cloud",
-       "x": 500,
-       "y": 200,
-       "s": 1.0,
-       "col": "#e89a3a"
-      },
-      {
-       "o": "cloud",
-       "x": 790,
-       "y": 250,
-       "s": 0.9,
-       "col": "#e89a3a"
-      }
-     ]
+     "contents": "the sky and distant scenery are part of the hand-made set piece",
+     "items": [],
+     "from_background": true,
+     "blur": 0,
+     "hazeBand": false
     },
     {
      "d": "mid",
-     "contents": "faded dark silhouettes of the place far behind the figures",
-     "fog": 0.5,
-     "items": [
-      {
-       "o": "hill",
-       "x": 640,
-       "y": 482,
-       "s": 1.0,
-       "w": 1100,
-       "h": 12,
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 405,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 450,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 495,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 540,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 585,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 630,
-       "y": 508,
-       "s": 0.4,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 675,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 720,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 765,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 810,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 855,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "rock",
-       "x": 450,
-       "y": 522,
-       "s": 0.9,
-       "col": "#2a1808"
-      },
-      {
-       "o": "rock",
-       "x": 840,
-       "y": 518,
-       "s": 0.8,
-       "col": "#2a1808"
-      }
-     ]
-    },
-    {
-     "d": "near",
-     "contents": "small low dark rocks at the very bottom corners, nothing in front of the faces",
-     "dark": 0.5,
-     "blur": 2,
-     "items": [
-      {
-       "o": "rock",
-       "x": 432,
-       "y": 758,
-       "s": 0.9,
-       "col": "#0a0610"
-      },
-      {
-       "o": "rock",
-       "x": 852,
-       "y": 760,
-       "s": 0.85,
-       "col": "#0a0610"
-      }
-     ]
+     "contents": "the buildings, trees and walls of the place are part of the set piece behind the actors",
+     "items": [],
+     "from_background": true,
+     "blur": 0
     }
    ],
    "background": {
@@ -2230,7 +802,8 @@
      "#2a1808"
     ],
     "haze": "200,160,170",
-    "dust": 10
+    "dust": 10,
+    "fore": false
    },
    "mood": {
     "emotion": "devotion",
@@ -2260,7 +833,7 @@
    ],
    "effects": [
     {
-     "k": "scene_kit",
+     "k": "set_piece",
      "word": "उसे",
      "x": 640,
      "y": 360,
@@ -2268,14 +841,13 @@
      "alpha": 1,
      "par": 1.0,
      "behind": true,
-     "meaning": "a full paper-cut landscape of the place where this happens",
-     "kind": "meadow_day",
-     "pal": "gold"
+     "meaning": "a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors",
+     "kind": "meadow"
     },
     {
      "k": "boulder",
      "word": "उसे",
-     "x": 860,
+     "x": 805,
      "y": 650,
      "w": 170,
      "alpha": 0.95,
@@ -2284,23 +856,12 @@
      "meaning": "the plain stone he now worships as Shiva"
     },
     {
-     "k": "flower_petals",
-     "word": "उसे",
-     "x": 860,
-     "y": 420,
-     "w": 300,
-     "alpha": 0.8,
-     "par": 1.0,
-     "behind": false,
-     "meaning": "petals he offers to the stone"
-    },
-    {
      "k": "divine_rays",
      "word": "उसे",
      "x": 640,
      "y": 330,
      "w": 520,
-     "alpha": 0.6,
+     "alpha": 0.45,
      "par": 1.0,
      "behind": true,
      "meaning": "a warm light on the boy at worship"
@@ -2348,215 +909,18 @@
    "layers": [
     {
      "d": "far",
-     "contents": "layered dark mountains and distant clouds",
-     "fog": 0.6,
-     "haze": "#ffe0a0",
-     "items": [
-      {
-       "o": "mountain",
-       "x": 420,
-       "y": 470,
-       "s": 1.1,
-       "w": 230,
-       "h": 190,
-       "col": "#7a4a1a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 550,
-       "y": 478,
-       "s": 0.9,
-       "w": 200,
-       "h": 130,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 700,
-       "y": 468,
-       "s": 1.25,
-       "w": 250,
-       "h": 215,
-       "col": "#7a4a1a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 835,
-       "y": 480,
-       "s": 0.95,
-       "w": 210,
-       "h": 150,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 480,
-       "y": 490,
-       "s": 0.6,
-       "w": 160,
-       "h": 90,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "cloud",
-       "x": 500,
-       "y": 200,
-       "s": 1.0,
-       "col": "#e89a3a"
-      },
-      {
-       "o": "cloud",
-       "x": 790,
-       "y": 250,
-       "s": 0.9,
-       "col": "#e89a3a"
-      }
-     ]
+     "contents": "the sky and distant scenery are part of the hand-made set piece",
+     "items": [],
+     "from_background": true,
+     "blur": 0,
+     "hazeBand": false
     },
     {
      "d": "mid",
-     "contents": "faded dark silhouettes of the place far behind the figures",
-     "fog": 0.5,
-     "items": [
-      {
-       "o": "hill",
-       "x": 640,
-       "y": 482,
-       "s": 1.0,
-       "w": 1100,
-       "h": 12,
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 405,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 450,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 495,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 540,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 585,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 630,
-       "y": 508,
-       "s": 0.4,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 675,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 720,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 765,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 810,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 855,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "rock",
-       "x": 450,
-       "y": 522,
-       "s": 0.9,
-       "col": "#2a1808"
-      },
-      {
-       "o": "rock",
-       "x": 840,
-       "y": 518,
-       "s": 0.8,
-       "col": "#2a1808"
-      }
-     ]
-    },
-    {
-     "d": "near",
-     "contents": "small low dark rocks at the very bottom corners, nothing in front of the faces",
-     "dark": 0.5,
-     "blur": 2,
-     "items": [
-      {
-       "o": "rock",
-       "x": 432,
-       "y": 758,
-       "s": 0.9,
-       "col": "#0a0610"
-      },
-      {
-       "o": "rock",
-       "x": 852,
-       "y": 760,
-       "s": 0.85,
-       "col": "#0a0610"
-      }
-     ]
+     "contents": "the buildings, trees and walls of the place are part of the set piece behind the actors",
+     "items": [],
+     "from_background": true,
+     "blur": 0
     }
    ],
    "background": {
@@ -2576,7 +940,8 @@
      "#2a1808"
     ],
     "haze": "200,160,170",
-    "dust": 10
+    "dust": 10,
+    "fore": false
    },
    "mood": {
     "emotion": "doubt",
@@ -2596,7 +961,7 @@
    ],
    "effects": [
     {
-     "k": "scene_kit",
+     "k": "set_piece",
      "word": "उसे",
      "x": 640,
      "y": 360,
@@ -2604,9 +969,8 @@
      "alpha": 1,
      "par": 1.0,
      "behind": true,
-     "meaning": "a full paper-cut landscape of the place where this happens",
-     "kind": "meadow_day",
-     "pal": "gold"
+     "meaning": "a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors",
+     "kind": "meadow"
     },
     {
      "k": "om_symbol",
@@ -2662,215 +1026,18 @@
    "layers": [
     {
      "d": "far",
-     "contents": "layered dark mountains and distant clouds",
-     "fog": 0.6,
-     "haze": "#ffe0a0",
-     "items": [
-      {
-       "o": "mountain",
-       "x": 420,
-       "y": 470,
-       "s": 1.1,
-       "w": 230,
-       "h": 190,
-       "col": "#7a4a1a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 550,
-       "y": 478,
-       "s": 0.9,
-       "w": 200,
-       "h": 130,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 700,
-       "y": 468,
-       "s": 1.25,
-       "w": 250,
-       "h": 215,
-       "col": "#7a4a1a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 835,
-       "y": 480,
-       "s": 0.95,
-       "w": 210,
-       "h": 150,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 480,
-       "y": 490,
-       "s": 0.6,
-       "w": 160,
-       "h": 90,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "cloud",
-       "x": 500,
-       "y": 200,
-       "s": 1.0,
-       "col": "#e89a3a"
-      },
-      {
-       "o": "cloud",
-       "x": 790,
-       "y": 250,
-       "s": 0.9,
-       "col": "#e89a3a"
-      }
-     ]
+     "contents": "the sky and distant scenery are part of the hand-made set piece",
+     "items": [],
+     "from_background": true,
+     "blur": 0,
+     "hazeBand": false
     },
     {
      "d": "mid",
-     "contents": "faded dark silhouettes of the place far behind the figures",
-     "fog": 0.5,
-     "items": [
-      {
-       "o": "hill",
-       "x": 640,
-       "y": 482,
-       "s": 1.0,
-       "w": 1100,
-       "h": 12,
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 405,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 450,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 495,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 540,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 585,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 630,
-       "y": 508,
-       "s": 0.4,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 675,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 720,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 765,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 810,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 855,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "rock",
-       "x": 450,
-       "y": 522,
-       "s": 0.9,
-       "col": "#2a1808"
-      },
-      {
-       "o": "rock",
-       "x": 840,
-       "y": 518,
-       "s": 0.8,
-       "col": "#2a1808"
-      }
-     ]
-    },
-    {
-     "d": "near",
-     "contents": "small low dark rocks at the very bottom corners, nothing in front of the faces",
-     "dark": 0.5,
-     "blur": 2,
-     "items": [
-      {
-       "o": "rock",
-       "x": 432,
-       "y": 758,
-       "s": 0.9,
-       "col": "#0a0610"
-      },
-      {
-       "o": "rock",
-       "x": 852,
-       "y": 760,
-       "s": 0.85,
-       "col": "#0a0610"
-      }
-     ]
+     "contents": "the buildings, trees and walls of the place are part of the set piece behind the actors",
+     "items": [],
+     "from_background": true,
+     "blur": 0
     }
    ],
    "background": {
@@ -2890,7 +1057,8 @@
      "#2a1808"
     ],
     "haze": "200,160,170",
-    "dust": 10
+    "dust": 10,
+    "fore": false
    },
    "mood": {
     "emotion": "devotion",
@@ -2910,7 +1078,7 @@
    ],
    "effects": [
     {
-     "k": "scene_kit",
+     "k": "set_piece",
      "word": "बस",
      "x": 640,
      "y": 360,
@@ -2918,9 +1086,8 @@
      "alpha": 1,
      "par": 1.0,
      "behind": true,
-     "meaning": "a full paper-cut landscape of the place where this happens",
-     "kind": "meadow_day",
-     "pal": "gold"
+     "meaning": "a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors",
+     "kind": "meadow"
     },
     {
      "k": "divine_rays",
@@ -2928,21 +1095,10 @@
      "x": 640,
      "y": 330,
      "w": 520,
-     "alpha": 0.9,
+     "alpha": 0.45,
      "par": 1.0,
      "behind": true,
      "meaning": "golden light rising from his heart"
-    },
-    {
-     "k": "flower_petals",
-     "word": "बस",
-     "x": 640,
-     "y": 380,
-     "w": 500,
-     "alpha": 0.8,
-     "par": 1.0,
-     "behind": false,
-     "meaning": "petals of pure devotion"
     }
    ],
    "transition_in": "cut"
@@ -2987,215 +1143,18 @@
    "layers": [
     {
      "d": "far",
-     "contents": "layered dark mountains and distant clouds",
-     "fog": 0.6,
-     "haze": "#ffe0a0",
-     "items": [
-      {
-       "o": "mountain",
-       "x": 420,
-       "y": 470,
-       "s": 1.1,
-       "w": 230,
-       "h": 190,
-       "col": "#7a4a1a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 550,
-       "y": 478,
-       "s": 0.9,
-       "w": 200,
-       "h": 130,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 700,
-       "y": 468,
-       "s": 1.25,
-       "w": 250,
-       "h": 215,
-       "col": "#7a4a1a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 835,
-       "y": 480,
-       "s": 0.95,
-       "w": 210,
-       "h": 150,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 480,
-       "y": 490,
-       "s": 0.6,
-       "w": 160,
-       "h": 90,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "cloud",
-       "x": 500,
-       "y": 200,
-       "s": 1.0,
-       "col": "#e89a3a"
-      },
-      {
-       "o": "cloud",
-       "x": 790,
-       "y": 250,
-       "s": 0.9,
-       "col": "#e89a3a"
-      }
-     ]
+     "contents": "the sky and distant scenery are part of the hand-made set piece",
+     "items": [],
+     "from_background": true,
+     "blur": 0,
+     "hazeBand": false
     },
     {
      "d": "mid",
-     "contents": "faded dark silhouettes of the place far behind the figures",
-     "fog": 0.5,
-     "items": [
-      {
-       "o": "hill",
-       "x": 640,
-       "y": 482,
-       "s": 1.0,
-       "w": 1100,
-       "h": 12,
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 405,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 450,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 495,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 540,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 585,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 630,
-       "y": 508,
-       "s": 0.4,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 675,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 720,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 765,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 810,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#3e240e"
-      },
-      {
-       "o": "tree",
-       "x": 855,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#3e240e"
-      },
-      {
-       "o": "rock",
-       "x": 450,
-       "y": 522,
-       "s": 0.9,
-       "col": "#2a1808"
-      },
-      {
-       "o": "rock",
-       "x": 840,
-       "y": 518,
-       "s": 0.8,
-       "col": "#2a1808"
-      }
-     ]
-    },
-    {
-     "d": "near",
-     "contents": "small low dark rocks at the very bottom corners, nothing in front of the faces",
-     "dark": 0.5,
-     "blur": 2,
-     "items": [
-      {
-       "o": "rock",
-       "x": 432,
-       "y": 758,
-       "s": 0.9,
-       "col": "#0a0610"
-      },
-      {
-       "o": "rock",
-       "x": 852,
-       "y": 760,
-       "s": 0.85,
-       "col": "#0a0610"
-      }
-     ]
+     "contents": "the buildings, trees and walls of the place are part of the set piece behind the actors",
+     "items": [],
+     "from_background": true,
+     "blur": 0
     }
    ],
    "background": {
@@ -3215,7 +1174,8 @@
      "#2a1808"
     ],
     "haze": "200,160,170",
-    "dust": 10
+    "dust": 10,
+    "fore": false
    },
    "mood": {
     "emotion": "surprise",
@@ -3235,7 +1195,7 @@
    ],
    "effects": [
     {
-     "k": "scene_kit",
+     "k": "set_piece",
      "word": "कहा",
      "x": 640,
      "y": 360,
@@ -3243,14 +1203,13 @@
      "alpha": 1,
      "par": 1.0,
      "behind": true,
-     "meaning": "a full paper-cut landscape of the place where this happens",
-     "kind": "meadow_day",
-     "pal": "gold"
+     "meaning": "a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors",
+     "kind": "meadow"
     },
     {
      "k": "lingam",
      "word": "कहा",
-     "x": 830,
+     "x": 725,
      "y": 640,
      "w": 190,
      "alpha": 0.95,
@@ -3262,7 +1221,7 @@
     {
      "k": "gems",
      "word": "कहा",
-     "x": 830,
+     "x": 725,
      "y": 520,
      "w": 260,
      "alpha": 0.9,
@@ -3276,7 +1235,7 @@
      "x": 640,
      "y": 330,
      "w": 520,
-     "alpha": 0.9,
+     "alpha": 0.45,
      "par": 1.0,
      "behind": true,
      "meaning": "a golden glow as the stone changes"
@@ -3324,148 +1283,18 @@
    "layers": [
     {
      "d": "far",
-     "contents": "layered dark mountains and distant clouds",
-     "fog": 0.6,
-     "haze": "#b04a28",
-     "items": [
-      {
-       "o": "mountain",
-       "x": 420,
-       "y": 470,
-       "s": 1.1,
-       "w": 230,
-       "h": 190,
-       "col": "#6a2a2a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 550,
-       "y": 478,
-       "s": 0.9,
-       "w": 200,
-       "h": 130,
-       "col": "#521e22",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 700,
-       "y": 468,
-       "s": 1.25,
-       "w": 250,
-       "h": 215,
-       "col": "#6a2a2a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 835,
-       "y": 480,
-       "s": 0.95,
-       "w": 210,
-       "h": 150,
-       "col": "#521e22",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 480,
-       "y": 490,
-       "s": 0.6,
-       "w": 160,
-       "h": 90,
-       "col": "#521e22",
-       "snow": false
-      },
-      {
-       "o": "cloud",
-       "x": 500,
-       "y": 200,
-       "s": 1.0,
-       "col": "#7a2020"
-      },
-      {
-       "o": "cloud",
-       "x": 790,
-       "y": 250,
-       "s": 0.9,
-       "col": "#7a2020"
-      }
-     ]
+     "contents": "the sky and distant scenery are part of the hand-made set piece",
+     "items": [],
+     "from_background": true,
+     "blur": 0,
+     "hazeBand": false
     },
     {
      "d": "mid",
-     "contents": "faded dark silhouettes of the place far behind the figures",
-     "fog": 0.5,
-     "items": [
-      {
-       "o": "hill",
-       "x": 640,
-       "y": 482,
-       "s": 1.0,
-       "w": 1100,
-       "h": 12,
-       "col": "#3a1618"
-      },
-      {
-       "o": "wall",
-       "x": 500,
-       "y": 515,
-       "s": 0.45,
-       "col": "#2a0e10"
-      },
-      {
-       "o": "wall",
-       "x": 790,
-       "y": 515,
-       "s": 0.4,
-       "col": "#2a0e10"
-      },
-      {
-       "o": "rock",
-       "x": 450,
-       "y": 525,
-       "s": 0.95,
-       "col": "#2a0e10"
-      },
-      {
-       "o": "rock",
-       "x": 840,
-       "y": 520,
-       "s": 0.85,
-       "col": "#2a0e10"
-      },
-      {
-       "o": "rock",
-       "x": 640,
-       "y": 515,
-       "s": 0.5,
-       "col": "#3a1618"
-      }
-     ]
-    },
-    {
-     "d": "near",
-     "contents": "small low dark rocks at the very bottom corners, nothing in front of the faces",
-     "dark": 0.5,
-     "blur": 2,
-     "items": [
-      {
-       "o": "rock",
-       "x": 432,
-       "y": 758,
-       "s": 0.9,
-       "col": "#0a0610"
-      },
-      {
-       "o": "rock",
-       "x": 852,
-       "y": 760,
-       "s": 0.85,
-       "col": "#0a0610"
-      }
-     ]
+     "contents": "the buildings, trees and walls of the place are part of the set piece behind the actors",
+     "items": [],
+     "from_background": true,
+     "blur": 0
     }
    ],
    "background": {
@@ -3485,7 +1314,8 @@
      "#2a0e10"
     ],
     "haze": "200,160,170",
-    "dust": 10
+    "dust": 10,
+    "fore": false
    },
    "mood": {
     "emotion": "rage",
@@ -3515,7 +1345,7 @@
    ],
    "effects": [
     {
-     "k": "scene_kit",
+     "k": "set_piece",
      "word": "उसी",
      "x": 640,
      "y": 360,
@@ -3523,53 +1353,8 @@
      "alpha": 1,
      "par": 1.0,
      "behind": true,
-     "meaning": "a full paper-cut landscape of the place where this happens",
-     "kind": "battle_fire",
-     "pal": "ember"
-    },
-    {
-     "k": "demon_crowd",
-     "word": "उसी",
-     "x": 640,
-     "y": 470,
-     "w": 700,
-     "alpha": 0.85,
-     "par": 1.0,
-     "behind": true,
-     "meaning": "an enemy army rushing toward the city"
-    },
-    {
-     "k": "smoke_plume",
-     "word": "उसी",
-     "x": 640,
-     "y": 580,
-     "w": 420,
-     "alpha": 0.6,
-     "par": 1.0,
-     "behind": false,
-     "meaning": "smoke rising from the ground"
-    },
-    {
-     "k": "ember_fire",
-     "word": "उसी",
-     "x": 460,
-     "y": 672,
-     "w": 70,
-     "alpha": 0.8,
-     "par": 1.0,
-     "behind": false,
-     "meaning": "a small fire burning on the ground"
-    },
-    {
-     "k": "ember_fire",
-     "word": "उसी",
-     "x": 830,
-     "y": 672,
-     "w": 70,
-     "alpha": 0.8,
-     "par": 1.0,
-     "behind": false,
-     "meaning": "a small fire burning on the ground"
+     "meaning": "a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors",
+     "kind": "city_gate"
     }
    ],
    "transition_in": "cut"
@@ -3614,141 +1399,18 @@
    "layers": [
     {
      "d": "far",
-     "contents": "layered dark mountains and distant clouds",
-     "fog": 0.6,
-     "haze": "#b05a48",
-     "items": [
-      {
-       "o": "mountain",
-       "x": 420,
-       "y": 470,
-       "s": 1.1,
-       "w": 230,
-       "h": 190,
-       "col": "#3a2a5a",
-       "snow": true
-      },
-      {
-       "o": "mountain",
-       "x": 550,
-       "y": 478,
-       "s": 0.9,
-       "w": 200,
-       "h": 130,
-       "col": "#2e2048",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 700,
-       "y": 468,
-       "s": 1.25,
-       "w": 250,
-       "h": 215,
-       "col": "#3a2a5a",
-       "snow": true
-      },
-      {
-       "o": "mountain",
-       "x": 835,
-       "y": 480,
-       "s": 0.95,
-       "w": 210,
-       "h": 150,
-       "col": "#2e2048",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 480,
-       "y": 490,
-       "s": 0.6,
-       "w": 160,
-       "h": 90,
-       "col": "#2e2048",
-       "snow": false
-      },
-      {
-       "o": "cloud",
-       "x": 500,
-       "y": 200,
-       "s": 1.0,
-       "col": "#5a2a58"
-      },
-      {
-       "o": "cloud",
-       "x": 790,
-       "y": 250,
-       "s": 0.9,
-       "col": "#5a2a58"
-      }
-     ]
+     "contents": "the sky and distant scenery are part of the hand-made set piece",
+     "items": [],
+     "from_background": true,
+     "blur": 0,
+     "hazeBand": false
     },
     {
      "d": "mid",
-     "contents": "faded dark silhouettes of the place far behind the figures",
-     "fog": 0.5,
-     "items": [
-      {
-       "o": "hill",
-       "x": 640,
-       "y": 482,
-       "s": 1.0,
-       "w": 1100,
-       "h": 12,
-       "col": "#241838"
-      },
-      {
-       "o": "pillar",
-       "x": 455,
-       "y": 545,
-       "s": 0.7,
-       "col": "#1a1028"
-      },
-      {
-       "o": "pillar",
-       "x": 830,
-       "y": 545,
-       "s": 0.7,
-       "col": "#1a1028"
-      },
-      {
-       "o": "rock",
-       "x": 560,
-       "y": 525,
-       "s": 0.7,
-       "col": "#241838"
-      },
-      {
-       "o": "rock",
-       "x": 730,
-       "y": 525,
-       "s": 0.6,
-       "col": "#241838"
-      }
-     ]
-    },
-    {
-     "d": "near",
-     "contents": "small low dark rocks at the very bottom corners, nothing in front of the faces",
-     "dark": 0.5,
-     "blur": 2,
-     "items": [
-      {
-       "o": "rock",
-       "x": 432,
-       "y": 758,
-       "s": 0.9,
-       "col": "#0a0610"
-      },
-      {
-       "o": "rock",
-       "x": 852,
-       "y": 760,
-       "s": 0.85,
-       "col": "#0a0610"
-      }
-     ]
+     "contents": "the buildings, trees and walls of the place are part of the set piece behind the actors",
+     "items": [],
+     "from_background": true,
+     "blur": 0
     }
    ],
    "background": {
@@ -3768,7 +1430,8 @@
      "#1a1028"
     ],
     "haze": "200,160,170",
-    "dust": 10
+    "dust": 10,
+    "fore": false
    },
    "mood": {
     "emotion": "fear",
@@ -3798,7 +1461,7 @@
    ],
    "effects": [
     {
-     "k": "scene_kit",
+     "k": "set_piece",
      "word": "भक्तों",
      "x": 640,
      "y": 360,
@@ -3806,9 +1469,8 @@
      "alpha": 1,
      "par": 1.0,
      "behind": true,
-     "meaning": "a full paper-cut landscape of the place where this happens",
-     "kind": "ujjain_night",
-     "pal": "indigo"
+     "meaning": "a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors",
+     "kind": "ujjain_night"
     },
     {
      "k": "light_beam",
@@ -3820,17 +1482,6 @@
      "par": 1.0,
      "behind": true,
      "meaning": "a thin beam of light from the sky answering the call"
-    },
-    {
-     "k": "mist_wisps",
-     "word": "भक्तों",
-     "x": 640,
-     "y": 560,
-     "w": 640,
-     "alpha": 0.5,
-     "par": 1.0,
-     "behind": true,
-     "meaning": "low mist along the ground"
     }
    ],
    "transition_in": "cut"
@@ -3875,215 +1526,18 @@
    "layers": [
     {
      "d": "far",
-     "contents": "layered dark mountains and distant clouds",
-     "fog": 0.6,
-     "haze": "#5a70b0",
-     "items": [
-      {
-       "o": "mountain",
-       "x": 420,
-       "y": 470,
-       "s": 1.1,
-       "w": 230,
-       "h": 190,
-       "col": "#2a3a6a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 550,
-       "y": 478,
-       "s": 0.9,
-       "w": 200,
-       "h": 130,
-       "col": "#202e56",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 700,
-       "y": 468,
-       "s": 1.25,
-       "w": 250,
-       "h": 215,
-       "col": "#2a3a6a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 835,
-       "y": 480,
-       "s": 0.95,
-       "w": 210,
-       "h": 150,
-       "col": "#202e56",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 480,
-       "y": 490,
-       "s": 0.6,
-       "w": 160,
-       "h": 90,
-       "col": "#202e56",
-       "snow": false
-      },
-      {
-       "o": "cloud",
-       "x": 500,
-       "y": 200,
-       "s": 1.0,
-       "col": "#24366a"
-      },
-      {
-       "o": "cloud",
-       "x": 790,
-       "y": 250,
-       "s": 0.9,
-       "col": "#24366a"
-      }
-     ]
+     "contents": "the sky and distant scenery are part of the hand-made set piece",
+     "items": [],
+     "from_background": true,
+     "blur": 0,
+     "hazeBand": false
     },
     {
      "d": "mid",
-     "contents": "faded dark silhouettes of the place far behind the figures",
-     "fog": 0.5,
-     "items": [
-      {
-       "o": "hill",
-       "x": 640,
-       "y": 482,
-       "s": 1.0,
-       "w": 1100,
-       "h": 12,
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 405,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 450,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 495,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 540,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 585,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 630,
-       "y": 508,
-       "s": 0.4,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 675,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 720,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 765,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 810,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 855,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "rock",
-       "x": 450,
-       "y": 522,
-       "s": 0.9,
-       "col": "#101830"
-      },
-      {
-       "o": "rock",
-       "x": 840,
-       "y": 518,
-       "s": 0.8,
-       "col": "#101830"
-      }
-     ]
-    },
-    {
-     "d": "near",
-     "contents": "small low dark rocks at the very bottom corners, nothing in front of the faces",
-     "dark": 0.5,
-     "blur": 2,
-     "items": [
-      {
-       "o": "rock",
-       "x": 432,
-       "y": 758,
-       "s": 0.9,
-       "col": "#0a0610"
-      },
-      {
-       "o": "rock",
-       "x": 852,
-       "y": 760,
-       "s": 0.85,
-       "col": "#0a0610"
-      }
-     ]
+     "contents": "the buildings, trees and walls of the place are part of the set piece behind the actors",
+     "items": [],
+     "from_background": true,
+     "blur": 0
     }
    ],
    "background": {
@@ -4103,7 +1557,8 @@
      "#101830"
     ],
     "haze": "200,160,170",
-    "dust": 10
+    "dust": 10,
+    "fore": false
    },
    "mood": {
     "emotion": "anger",
@@ -4123,7 +1578,7 @@
    ],
    "effects": [
     {
-     "k": "scene_kit",
+     "k": "set_piece",
      "word": "शिव",
      "x": 640,
      "y": 360,
@@ -4131,42 +1586,13 @@
      "alpha": 1,
      "par": 1.0,
      "behind": true,
-     "meaning": "a full paper-cut landscape of the place where this happens",
-     "kind": "ujjain_night",
-     "pal": "night"
-    },
-    {
-     "k": "lightning_forks",
-     "word": "शिव",
-     "x": 640,
-     "y": 260,
-     "w": 560,
-     "alpha": 0.95,
-     "par": 1.0,
-     "behind": true,
-     "meaning": "lightning cracking the sky"
-    },
-    {
-     "k": "thunder_edge",
-     "word": "शिव",
-     "x": 640,
-     "y": 260,
-     "w": 520,
-     "alpha": 0.95,
-     "par": 1.0,
-     "behind": true,
-     "meaning": "a thin sharp bolt of lightning as Mahakal appears"
-    },
-    {
-     "k": "red_energy_pulse",
-     "word": "शिव",
-     "x": 640,
-     "y": 420,
-     "w": 440,
-     "alpha": 0.7,
-     "par": 1.0,
-     "behind": true,
-     "meaning": "a red glow as Mahakal appears"
+     "meaning": "a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors",
+     "kind": "city_gate",
+     "bolt": 1,
+     "boltX": [
+      -150,
+      170
+     ]
     }
    ],
    "transition_in": "cut"
@@ -4211,148 +1637,18 @@
    "layers": [
     {
      "d": "far",
-     "contents": "layered dark mountains and distant clouds",
-     "fog": 0.6,
-     "haze": "#b04a28",
-     "items": [
-      {
-       "o": "mountain",
-       "x": 420,
-       "y": 470,
-       "s": 1.1,
-       "w": 230,
-       "h": 190,
-       "col": "#6a2a2a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 550,
-       "y": 478,
-       "s": 0.9,
-       "w": 200,
-       "h": 130,
-       "col": "#521e22",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 700,
-       "y": 468,
-       "s": 1.25,
-       "w": 250,
-       "h": 215,
-       "col": "#6a2a2a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 835,
-       "y": 480,
-       "s": 0.95,
-       "w": 210,
-       "h": 150,
-       "col": "#521e22",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 480,
-       "y": 490,
-       "s": 0.6,
-       "w": 160,
-       "h": 90,
-       "col": "#521e22",
-       "snow": false
-      },
-      {
-       "o": "cloud",
-       "x": 500,
-       "y": 200,
-       "s": 1.0,
-       "col": "#7a2020"
-      },
-      {
-       "o": "cloud",
-       "x": 790,
-       "y": 250,
-       "s": 0.9,
-       "col": "#7a2020"
-      }
-     ]
+     "contents": "the sky and distant scenery are part of the hand-made set piece",
+     "items": [],
+     "from_background": true,
+     "blur": 0,
+     "hazeBand": false
     },
     {
      "d": "mid",
-     "contents": "faded dark silhouettes of the place far behind the figures",
-     "fog": 0.5,
-     "items": [
-      {
-       "o": "hill",
-       "x": 640,
-       "y": 482,
-       "s": 1.0,
-       "w": 1100,
-       "h": 12,
-       "col": "#3a1618"
-      },
-      {
-       "o": "wall",
-       "x": 500,
-       "y": 515,
-       "s": 0.45,
-       "col": "#2a0e10"
-      },
-      {
-       "o": "wall",
-       "x": 790,
-       "y": 515,
-       "s": 0.4,
-       "col": "#2a0e10"
-      },
-      {
-       "o": "rock",
-       "x": 450,
-       "y": 525,
-       "s": 0.95,
-       "col": "#2a0e10"
-      },
-      {
-       "o": "rock",
-       "x": 840,
-       "y": 520,
-       "s": 0.85,
-       "col": "#2a0e10"
-      },
-      {
-       "o": "rock",
-       "x": 640,
-       "y": 515,
-       "s": 0.5,
-       "col": "#3a1618"
-      }
-     ]
-    },
-    {
-     "d": "near",
-     "contents": "small low dark rocks at the very bottom corners, nothing in front of the faces",
-     "dark": 0.5,
-     "blur": 2,
-     "items": [
-      {
-       "o": "rock",
-       "x": 432,
-       "y": 758,
-       "s": 0.9,
-       "col": "#0a0610"
-      },
-      {
-       "o": "rock",
-       "x": 852,
-       "y": 760,
-       "s": 0.85,
-       "col": "#0a0610"
-      }
-     ]
+     "contents": "the buildings, trees and walls of the place are part of the set piece behind the actors",
+     "items": [],
+     "from_background": true,
+     "blur": 0
     }
    ],
    "background": {
@@ -4372,7 +1668,8 @@
      "#2a0e10"
     ],
     "haze": "200,160,170",
-    "dust": 10
+    "dust": 10,
+    "fore": false
    },
    "mood": {
     "emotion": "anger",
@@ -4392,7 +1689,7 @@
    ],
    "effects": [
     {
-     "k": "scene_kit",
+     "k": "set_piece",
      "word": "और",
      "x": 640,
      "y": 360,
@@ -4400,42 +1697,13 @@
      "alpha": 1,
      "par": 1.0,
      "behind": true,
-     "meaning": "a full paper-cut landscape of the place where this happens",
-     "kind": "battle_fire",
-     "pal": "ember"
-    },
-    {
-     "k": "trishul",
-     "word": "और",
-     "x": 860,
-     "y": 330,
-     "w": 110,
-     "alpha": 0.95,
-     "par": 1.0,
-     "behind": false,
-     "meaning": "the trident raised against the attackers"
-    },
-    {
-     "k": "lightning_forks",
-     "word": "और",
-     "x": 640,
-     "y": 260,
-     "w": 560,
-     "alpha": 0.8,
-     "par": 1.0,
-     "behind": true,
-     "meaning": "lightning cracking the sky"
-    },
-    {
-     "k": "smoke_plume",
-     "word": "और",
-     "x": 640,
-     "y": 580,
-     "w": 420,
-     "alpha": 0.5,
-     "par": 1.0,
-     "behind": false,
-     "meaning": "smoke rising from the ground"
+     "meaning": "a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors",
+     "kind": "city_gate",
+     "bolt": 1,
+     "boltX": [
+      -150,
+      170
+     ]
     }
    ],
    "transition_in": "cut"
@@ -4480,215 +1748,18 @@
    "layers": [
     {
      "d": "far",
-     "contents": "layered dark mountains and distant clouds",
-     "fog": 0.6,
-     "haze": "#5a70b0",
-     "items": [
-      {
-       "o": "mountain",
-       "x": 420,
-       "y": 470,
-       "s": 1.1,
-       "w": 230,
-       "h": 190,
-       "col": "#2a3a6a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 550,
-       "y": 478,
-       "s": 0.9,
-       "w": 200,
-       "h": 130,
-       "col": "#202e56",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 700,
-       "y": 468,
-       "s": 1.25,
-       "w": 250,
-       "h": 215,
-       "col": "#2a3a6a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 835,
-       "y": 480,
-       "s": 0.95,
-       "w": 210,
-       "h": 150,
-       "col": "#202e56",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 480,
-       "y": 490,
-       "s": 0.6,
-       "w": 160,
-       "h": 90,
-       "col": "#202e56",
-       "snow": false
-      },
-      {
-       "o": "cloud",
-       "x": 500,
-       "y": 200,
-       "s": 1.0,
-       "col": "#24366a"
-      },
-      {
-       "o": "cloud",
-       "x": 790,
-       "y": 250,
-       "s": 0.9,
-       "col": "#24366a"
-      }
-     ]
+     "contents": "the sky and distant scenery are part of the hand-made set piece",
+     "items": [],
+     "from_background": true,
+     "blur": 0,
+     "hazeBand": false
     },
     {
      "d": "mid",
-     "contents": "faded dark silhouettes of the place far behind the figures",
-     "fog": 0.5,
-     "items": [
-      {
-       "o": "hill",
-       "x": 640,
-       "y": 482,
-       "s": 1.0,
-       "w": 1100,
-       "h": 12,
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 405,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 450,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 495,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 540,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 585,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 630,
-       "y": 508,
-       "s": 0.4,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 675,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 720,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 765,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 810,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 855,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "rock",
-       "x": 450,
-       "y": 522,
-       "s": 0.9,
-       "col": "#101830"
-      },
-      {
-       "o": "rock",
-       "x": 840,
-       "y": 518,
-       "s": 0.8,
-       "col": "#101830"
-      }
-     ]
-    },
-    {
-     "d": "near",
-     "contents": "small low dark rocks at the very bottom corners, nothing in front of the faces",
-     "dark": 0.5,
-     "blur": 2,
-     "items": [
-      {
-       "o": "rock",
-       "x": 432,
-       "y": 758,
-       "s": 0.9,
-       "col": "#0a0610"
-      },
-      {
-       "o": "rock",
-       "x": 852,
-       "y": 760,
-       "s": 0.85,
-       "col": "#0a0610"
-      }
-     ]
+     "contents": "the buildings, trees and walls of the place are part of the set piece behind the actors",
+     "items": [],
+     "from_background": true,
+     "blur": 0
     }
    ],
    "background": {
@@ -4708,7 +1779,8 @@
      "#101830"
     ],
     "haze": "200,160,170",
-    "dust": 10
+    "dust": 10,
+    "fore": false
    },
    "mood": {
     "emotion": "calm",
@@ -4748,7 +1820,7 @@
    ],
    "effects": [
     {
-     "k": "scene_kit",
+     "k": "set_piece",
      "word": "भक्तों",
      "x": 640,
      "y": 360,
@@ -4756,9 +1828,8 @@
      "alpha": 1,
      "par": 1.0,
      "behind": true,
-     "meaning": "a full paper-cut landscape of the place where this happens",
-     "kind": "ujjain_night",
-     "pal": "night"
+     "meaning": "a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors",
+     "kind": "ujjain_night"
     },
     {
      "k": "divine_rays",
@@ -4766,7 +1837,7 @@
      "x": 640,
      "y": 330,
      "w": 520,
-     "alpha": 0.8,
+     "alpha": 0.45,
      "par": 1.0,
      "behind": true,
      "meaning": "a calm golden light after the fight"
@@ -4779,7 +1850,7 @@
      "w": 140,
      "alpha": 0.9,
      "par": 1.0,
-     "behind": false,
+     "behind": true,
      "meaning": "the Shivling glowing in the temple",
      "glow": 0.8
     }
@@ -4826,215 +1897,18 @@
    "layers": [
     {
      "d": "far",
-     "contents": "layered dark mountains and distant clouds",
-     "fog": 0.6,
-     "haze": "#5a70b0",
-     "items": [
-      {
-       "o": "mountain",
-       "x": 420,
-       "y": 470,
-       "s": 1.1,
-       "w": 230,
-       "h": 190,
-       "col": "#2a3a6a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 550,
-       "y": 478,
-       "s": 0.9,
-       "w": 200,
-       "h": 130,
-       "col": "#202e56",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 700,
-       "y": 468,
-       "s": 1.25,
-       "w": 250,
-       "h": 215,
-       "col": "#2a3a6a",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 835,
-       "y": 480,
-       "s": 0.95,
-       "w": 210,
-       "h": 150,
-       "col": "#202e56",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 480,
-       "y": 490,
-       "s": 0.6,
-       "w": 160,
-       "h": 90,
-       "col": "#202e56",
-       "snow": false
-      },
-      {
-       "o": "cloud",
-       "x": 500,
-       "y": 200,
-       "s": 1.0,
-       "col": "#24366a"
-      },
-      {
-       "o": "cloud",
-       "x": 790,
-       "y": 250,
-       "s": 0.9,
-       "col": "#24366a"
-      }
-     ]
+     "contents": "the sky and distant scenery are part of the hand-made set piece",
+     "items": [],
+     "from_background": true,
+     "blur": 0,
+     "hazeBand": false
     },
     {
      "d": "mid",
-     "contents": "faded dark silhouettes of the place far behind the figures",
-     "fog": 0.5,
-     "items": [
-      {
-       "o": "hill",
-       "x": 640,
-       "y": 482,
-       "s": 1.0,
-       "w": 1100,
-       "h": 12,
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 405,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 450,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 495,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 540,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 585,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 630,
-       "y": 508,
-       "s": 0.4,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 675,
-       "y": 508,
-       "s": 0.3,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 720,
-       "y": 508,
-       "s": 0.35,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 765,
-       "y": 508,
-       "s": 0.4,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 810,
-       "y": 508,
-       "s": 0.3,
-       "kind": "pine",
-       "col": "#18224a"
-      },
-      {
-       "o": "tree",
-       "x": 855,
-       "y": 508,
-       "s": 0.35,
-       "kind": "round",
-       "col": "#18224a"
-      },
-      {
-       "o": "rock",
-       "x": 450,
-       "y": 522,
-       "s": 0.9,
-       "col": "#101830"
-      },
-      {
-       "o": "rock",
-       "x": 840,
-       "y": 518,
-       "s": 0.8,
-       "col": "#101830"
-      }
-     ]
-    },
-    {
-     "d": "near",
-     "contents": "small low dark rocks at the very bottom corners, nothing in front of the faces",
-     "dark": 0.5,
-     "blur": 2,
-     "items": [
-      {
-       "o": "rock",
-       "x": 432,
-       "y": 758,
-       "s": 0.9,
-       "col": "#0a0610"
-      },
-      {
-       "o": "rock",
-       "x": 852,
-       "y": 760,
-       "s": 0.85,
-       "col": "#0a0610"
-      }
-     ]
+     "contents": "the buildings, trees and walls of the place are part of the set piece behind the actors",
+     "items": [],
+     "from_background": true,
+     "blur": 0
     }
    ],
    "background": {
@@ -5054,7 +1928,8 @@
      "#101830"
     ],
     "haze": "200,160,170",
-    "dust": 10
+    "dust": 10,
+    "fore": false
    },
    "mood": {
     "emotion": "calm",
@@ -5074,7 +1949,7 @@
    ],
    "effects": [
     {
-     "k": "scene_kit",
+     "k": "set_piece",
      "word": "इसीलिए",
      "x": 640,
      "y": 360,
@@ -5082,9 +1957,8 @@
      "alpha": 1,
      "par": 1.0,
      "behind": true,
-     "meaning": "a full paper-cut landscape of the place where this happens",
-     "kind": "ujjain_night",
-     "pal": "night"
+     "meaning": "a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors",
+     "kind": "ujjain_night"
     },
     {
      "k": "divine_rays",
@@ -5092,21 +1966,10 @@
      "x": 640,
      "y": 330,
      "w": 520,
-     "alpha": 0.8,
+     "alpha": 0.45,
      "par": 1.0,
      "behind": true,
      "meaning": "the golden glow rising over the temple"
-    },
-    {
-     "k": "mist_wisps",
-     "word": "इसीलिए",
-     "x": 640,
-     "y": 560,
-     "w": 640,
-     "alpha": 0.5,
-     "par": 1.0,
-     "behind": true,
-     "meaning": "mist around the Ujjain temples at night"
     }
    ],
    "transition_in": "cut"
@@ -5151,141 +2014,18 @@
    "layers": [
     {
      "d": "far",
-     "contents": "layered dark mountains and distant clouds",
-     "fog": 0.6,
-     "haze": "#ffe0a0",
-     "items": [
-      {
-       "o": "mountain",
-       "x": 420,
-       "y": 470,
-       "s": 1.1,
-       "w": 230,
-       "h": 190,
-       "col": "#7a4a1a",
-       "snow": true
-      },
-      {
-       "o": "mountain",
-       "x": 550,
-       "y": 478,
-       "s": 0.9,
-       "w": 200,
-       "h": 130,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 700,
-       "y": 468,
-       "s": 1.25,
-       "w": 250,
-       "h": 215,
-       "col": "#7a4a1a",
-       "snow": true
-      },
-      {
-       "o": "mountain",
-       "x": 835,
-       "y": 480,
-       "s": 0.95,
-       "w": 210,
-       "h": 150,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "mountain",
-       "x": 480,
-       "y": 490,
-       "s": 0.6,
-       "w": 160,
-       "h": 90,
-       "col": "#5a3414",
-       "snow": false
-      },
-      {
-       "o": "cloud",
-       "x": 500,
-       "y": 200,
-       "s": 1.0,
-       "col": "#e89a3a"
-      },
-      {
-       "o": "cloud",
-       "x": 790,
-       "y": 250,
-       "s": 0.9,
-       "col": "#e89a3a"
-      }
-     ]
+     "contents": "the sky and distant scenery are part of the hand-made set piece",
+     "items": [],
+     "from_background": true,
+     "blur": 0,
+     "hazeBand": false
     },
     {
      "d": "mid",
-     "contents": "faded dark silhouettes of the place far behind the figures",
-     "fog": 0.5,
-     "items": [
-      {
-       "o": "hill",
-       "x": 640,
-       "y": 482,
-       "s": 1.0,
-       "w": 1100,
-       "h": 12,
-       "col": "#3e240e"
-      },
-      {
-       "o": "pillar",
-       "x": 455,
-       "y": 545,
-       "s": 0.7,
-       "col": "#2a1808"
-      },
-      {
-       "o": "pillar",
-       "x": 830,
-       "y": 545,
-       "s": 0.7,
-       "col": "#2a1808"
-      },
-      {
-       "o": "rock",
-       "x": 560,
-       "y": 525,
-       "s": 0.7,
-       "col": "#3e240e"
-      },
-      {
-       "o": "rock",
-       "x": 730,
-       "y": 525,
-       "s": 0.6,
-       "col": "#3e240e"
-      }
-     ]
-    },
-    {
-     "d": "near",
-     "contents": "small low dark rocks at the very bottom corners, nothing in front of the faces",
-     "dark": 0.5,
-     "blur": 2,
-     "items": [
-      {
-       "o": "rock",
-       "x": 432,
-       "y": 758,
-       "s": 0.9,
-       "col": "#0a0610"
-      },
-      {
-       "o": "rock",
-       "x": 852,
-       "y": 760,
-       "s": 0.85,
-       "col": "#0a0610"
-      }
-     ]
+     "contents": "the buildings, trees and walls of the place are part of the set piece behind the actors",
+     "items": [],
+     "from_background": true,
+     "blur": 0
     }
    ],
    "background": {
@@ -5305,7 +2045,8 @@
      "#2a1808"
     ],
     "haze": "200,160,170",
-    "dust": 10
+    "dust": 10,
+    "fore": false
    },
    "mood": {
     "emotion": "devotion",
@@ -5325,7 +2066,7 @@
    ],
    "effects": [
     {
-     "k": "scene_kit",
+     "k": "set_piece",
      "word": "एक",
      "x": 640,
      "y": 360,
@@ -5333,14 +2074,13 @@
      "alpha": 1,
      "par": 1.0,
      "behind": true,
-     "meaning": "a full paper-cut landscape of the place where this happens",
-     "kind": "ujjain_night",
-     "pal": "gold"
+     "meaning": "a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors",
+     "kind": "ujjain_night"
     },
     {
      "k": "lingam",
      "word": "एक",
-     "x": 860,
+     "x": 805,
      "y": 650,
      "w": 190,
      "alpha": 0.95,
@@ -5355,21 +2095,10 @@
      "x": 640,
      "y": 330,
      "w": 520,
-     "alpha": 0.9,
+     "alpha": 0.45,
      "par": 1.0,
      "behind": true,
      "meaning": "a golden light over the boy and the Shivling"
-    },
-    {
-     "k": "smoke_dark",
-     "word": "एक",
-     "x": 640,
-     "y": 330,
-     "w": 1500,
-     "alpha": 0.5,
-     "par": 1.0,
-     "behind": true,
-     "meaning": "a huge dark shape of Mahakal standing behind the boy"
     }
    ],
    "transition_in": "cut"
