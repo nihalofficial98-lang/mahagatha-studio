@@ -856,7 +856,7 @@ const XHEAD={
 };
 
 /* ---------- engine glue ---------- */
-const V2NAMES=new Set(['kacha','devayani','shukracharya','brihaspati','asura1','asura2','asura3','horse','deer','narada','kumara','jaya','vijaya','villager','villager_w','prasuti','sati','diti','danu','asikli','kashyapa','indra','surya','chandra','agni','vayu','hiranyaksha','hiranyakashipu','ravana','harihara','shiva','vishnu','hayagriva','daksha','manu','adishakti','brahmi','madhu','kaitabha','ardha','brahma','vishnu_rest','rudra','kapali','brahma5','kama','prakriti','swaha','nidra','kanya','balak','balika','deva_thin','deva_thin2','indra_thin','haryashva','shavalashva','narada_g','narada_old','cow','mare','doe','duck','hayagriva2','garuda','vinata','naga','naga2','naga_guard','vrikasura','bhasmasura','mohini','parvati','diti_p','maruta','maruta_baby','parashurama','rama','krishna','kalki','yama','ashwatthama','kumbhakarna','meghanada','bala','mahabali','vibhishana','markandeya','lakshmi','sita','arjuna','hanuman','sugriva','ravana10',...[0,1,2,3,4,5,6].map(i=>'rishi'+i)]);
+const V2NAMES=new Set(['shankhachuda','tulsi','gajasura','chandrasena','upamanyu','shrikar','kacha','devayani','shukracharya','brihaspati','asura1','asura2','asura3','horse','deer','narada','kumara','jaya','vijaya','villager','villager_w','prasuti','sati','diti','danu','asikli','kashyapa','indra','surya','chandra','agni','vayu','hiranyaksha','hiranyakashipu','ravana','harihara','shiva','vishnu','hayagriva','daksha','manu','adishakti','brahmi','madhu','kaitabha','ardha','brahma','vishnu_rest','rudra','kapali','brahma5','kama','prakriti','swaha','nidra','kanya','balak','balika','deva_thin','deva_thin2','indra_thin','haryashva','shavalashva','narada_g','narada_old','cow','mare','doe','duck','hayagriva2','garuda','vinata','naga','naga2','naga_guard','vrikasura','bhasmasura','mohini','parvati','diti_p','maruta','maruta_baby','parashurama','rama','krishna','kalki','yama','ashwatthama','kumbhakarna','meghanada','bala','mahabali','vibhishana','markandeya','lakshmi','sita','arjuna','hanuman','sugriva','ravana10',...[0,1,2,3,4,5,6].map(i=>'rishi'+i)]);
 const SCALE={shiva:.62,kumara:.5,default:.62};
 Object.assign(SCALE,{balak:.42,balika:.42});
 /* ---------- EP07 (Kacha and Devayani, dark cinematic look, Nov 2026): new specs, poses, hand props, Shukracharya's tearing / rising rig.
@@ -1084,4 +1084,29 @@ function drawAshwa(c,o,t,kk,face){const S=CAST.ashwatthama,P=poseOf(o.pose||'sta
   [[1,-29,15],[6,-26,22],[-5,-32,12]].forEach(([x,y0,y1])=>{PK.stroke(c,cc=>{cc.moveTo(x,y0);cc.lineTo(x+(x>0?1:-1),y1)},'#8a0c0c',1.6)});
   PK.cut(c,PK.P.ell(0,-30,13,5.5,.35),'rgba(150,20,20,.28)',{lw:0,sh:0});c.restore()}
 Object.assign(XFIG,{ashwatthama:drawAshwa});
+/* ---------- Shiv Puran Hindi reels (29-32): Shankhachuda, Tulsi, Gajasura (elephant demon), King Chandrasena, Upamanyu, Shrikar ---------- */
+Object.assign(CAST,{
+ shankhachuda:Object.assign({},CAST.asura2,{skin:'#5a3e86',skinH:'#8a6ab6',skinD:'#2a1a46',skinM:'#4a3070',armor:'#e0b040',armlet:'#e0b040',crownCol:'#e0b040',build:1.3,lower:L_('#2a1a46','#e0b040','short'),prop:'gada'}),
+ tulsi:Object.assign({},CAST.kanya,{lower:L_('#1f8a4a','#f2c14e','sari'),upper:{type:'choli',col:'#f2c14e'},pallu:'#8ad070',neck:['tulsi']}),
+ gajasura:Object.assign({},CAST.asura1,{skin:'#6a6a72',skinH:'#9a9aa4',skinD:'#34343c',skinM:'#58585f',build:1.5,lower:L_('#3a2a2a','#c9a24a','short'),armor:'#3a3a44',prop:'gada'}),
+ chandrasena:Object.assign({},CAST.daksha,{lower:L_('#1f4a8a','#f2c14e','dhoti',{pleat:true,fan:'#3a6ac8'}),uttariya:'#f2c14e',beard:'#2a2a30',tilak:'ash'}),
+ upamanyu:Object.assign({},CAST.balak,{hs:1.22,build:.92,tilak:'ash',lower:L_('#f2c030','#c8362b','short',{len:.25,fan:'#f6d860'}),sash:'#c8362b'}),
+ shrikar:Object.assign({},CAST.balak,{hs:1.2,build:.9,lower:L_('#8a6a4a','#c9a24a','short',{len:.25}),sash:'#2a8a54',tilak:null,neck:[]})
+});
+Object.assign(SCALE,{upamanyu:.42,shrikar:.42});
+function elephantHead(c,S,k,t,M){M=M||{};const ink='#2a2a30',an=Math.max(k||0,M.anger||0);
+  [-1,1].forEach(sd=>{PK.cut(c,cc=>{cc.moveTo(sd*16,-22);cc.bezierCurveTo(sd*70,-60,sd*80,24,sd*38,40);cc.bezierCurveTo(sd*26,26,sd*20,4,sd*16,-22)},PK.lg(c,sd*20,-30,sd*70,30,[S.skinH,S.skin,S.skinD]),{lw:2.2,ink:ink,sh:0});PK.cut(c,cc=>{cc.moveTo(sd*20,-14);cc.bezierCurveTo(sd*56,-40,sd*62,16,sd*36,30);cc.bezierCurveTo(sd*28,18,sd*24,2,sd*20,-14)},'#d8a8a0',{lw:0,sh:0})});
+  PK.cut(c,PK.P.ell(0,-2,34,36),PK.lg(c,-34,-38,34,34,[S.skinH,S.skin,S.skinD]),{lw:2.4,ink:ink});
+  PK.cut(c,PK.P.ell(0,-26,22,10),S.skinH,{lw:0,sh:0});
+  const sw=Math.sin(t*1.6)*3,TR=cc=>{cc.moveTo(0,10);cc.bezierCurveTo(6,40,-10,56+sw,4,84)};
+  PK.stroke(c,TR,ink,17);PK.stroke(c,TR,S.skin,12);PK.stroke(c,TR,S.skinH,3);
+  [-1,1].forEach(sd=>{const TK=cc=>{cc.moveTo(sd*13,18);cc.quadraticCurveTo(sd*34,36,sd*38,6)};PK.stroke(c,TK,ink,7);PK.stroke(c,TK,'#f6eed8',4.2)});
+  [-1,1].forEach(sd=>{PK.cut(c,PK.P.ell(sd*13,-8,6.5,5),'#fffaf0',{lw:1.4,ink:ink,sh:0});PK.cut(c,PK.P.ell(sd*13,-8,3,3.4),an>.3?'#c81e14':'#2a1208',{lw:0,sh:0})});
+  PK.stroke(c,cc=>{cc.moveTo(-22,-20);cc.lineTo(-6,-14)},ink,3.4);PK.stroke(c,cc=>{cc.moveTo(22,-20);cc.lineTo(6,-14)},ink,3.4);
+  PK.cut(c,cc=>{cc.moveTo(-18,-34);cc.lineTo(-14,-52);cc.lineTo(-4,-40);cc.lineTo(0,-56);cc.lineTo(4,-40);cc.lineTo(14,-52);cc.lineTo(18,-34);cc.closePath()},'#e0b040',{lw:1.4,ink:ink,sh:0})}
+const mkElephantDemon=who=>function(c,o,t,kk,face){const S=CAST[who],P=poseOf(o.pose||'stand','ravana');
+  drawHuman(c,S,P,{t:t,k:kk,expr:face,noHead:true,prop:o.prop,mood:o.mood});
+  c.save();leanAt(c,P);const hx=P.hd[0],hy=P.hd[1]+Math.sin(t*1.7)*2;c.translate(hx,hy+40);c.rotate(o.tilt||0);c.translate(0,-50);elephantHead(c,S,kk,t,o.mood);c.restore()};
+XFIG.gajasura=mkElephantDemon('gajasura');
+
 return {PK:PK,has:w=>V2NAMES.has(w),fig:v2fig,head:v2head,CAST:CAST,poseOf:poseOf,drawHuman:drawHuman,drawBrahmaRig:drawBrahmaRig,drawReclineVishnu:drawReclineVishnu,drawArdha:drawArdha,drawShiva:drawShiva,drawHead:drawHead,FX:REELFX,drawJata:drawJata,POSES:POSES,mixPose:mixPose,SH:SH};

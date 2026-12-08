@@ -8,8 +8,8 @@ sys.path.insert(0,'/home/user/mahagatha-studio/reels')
 from briefs_lib import *
 import auto_specs as SP
 IND=['#0e0820','#2a1850','#5a2a58','#b05a48'];EMB=['#12060c','#3a1018','#7a2020','#b04a28'];BRN=['#100a08','#2e1c14','#5e3a24','#9a6a3c'];NITE=['#06060e','#101a38','#24366a','#5a70b0'];TEAL=['#06101a','#12303a','#2a6a6a','#8ac0b0']
-SK={'indigo':IND,'ember':EMB,'brown':BRN,'night':NITE,'teal':TEAL}
-RIDGE={'indigo':['#3a2a5a','#2e2048','#241838','#1a1028'],'ember':['#6a2a2a','#521e22','#3a1618','#2a0e10'],'brown':['#6a4a34','#523a28','#3a281c','#2a1c12'],'night':['#2a3a6a','#202e56','#18224a','#101830'],'teal':['#2a5a5a','#204a4a','#183a3a','#102a2a']}
+SK={'indigo':IND,'ember':EMB,'brown':BRN,'night':NITE,'teal':TEAL,'day':['#4a9ae8','#8cc8ff','#ffe2a0','#fff2c8'],'dawn':['#241a4a','#7a3a6a','#e8804a','#ffd68a'],'gold':['#3a1a10','#9a4a1a','#e89a3a','#ffe0a0']}
+RIDGE={'indigo':['#3a2a5a','#2e2048','#241838','#1a1028'],'ember':['#6a2a2a','#521e22','#3a1618','#2a0e10'],'brown':['#6a4a34','#523a28','#3a281c','#2a1c12'],'night':['#2a3a6a','#202e56','#18224a','#101830'],'teal':['#2a5a5a','#204a4a','#183a3a','#102a2a'],'day':['#8cc060','#6aa84a','#4a8a3a','#2f6a2c'],'dawn':['#5a3a6a','#4a2a5a','#3a1a4a','#2a1038'],'gold':['#7a4a1a','#5a3414','#3e240e','#2a1808']}
 import os
 DARK=os.environ.get('STYLE')=='dark'   # STYLE=dark -> dark/edgy template (see backups/template_v1_soft for the old soft look)
 GRD='dark_edge' if DARK else 'ep07_dark'

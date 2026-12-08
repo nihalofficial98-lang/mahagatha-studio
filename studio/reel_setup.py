@@ -46,7 +46,7 @@ def main():
     segs=[];cur=[]
     for w in ws:
         cur.append(w['w'])
-        if re.search(r'[.?!]["”]?$',w['w']):segs.append(cur);cur=[]
+        if re.search(r'[.?!।]["”]?$',w['w']):segs.append(cur);cur=[]
     if cur:segs.append(cur)
     json.dump({'voice':'user','scenes':[{'beat':1,'narration':[{'t':' '.join(s)} for s in segs]}]},open(Bd+'/beats.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
     shutil.copy(au,Bd+'/audio/00.mp3')
