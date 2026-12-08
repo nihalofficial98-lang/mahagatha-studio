@@ -34,3 +34,9 @@ No invented numbers, quotes or sources. Anything unsure is marked (check) and sa
 ## ElevenLabs credit rule (owner)
 Before every voice generation, check mcp__ElevenLabs__account_get_usage. If remaining credits (character_limit - character_count) are at or below 20% of the limit, tell the owner before generating.
 Check on 2026-12-01: 85,215 / 132,801 used, 47,586 left (35.8%). 20% line = 26,560 left. Each episode voice costs ~700-860.
+
+## Owner decisions 2026-12-08 (this channel only; CLAUDE.md loop/name rules are for mythology reels)
+- Pick unique, lesser-known true stories; common ones (Eiffel, Pepsi jet, CrowdStrike, Boaty) were rejected as too familiar.
+- Hook does NOT use the person's name; say "a man", "a king", "the CIA" etc. Name comes in the story after the intro.
+- Ending: NO repeat of the hook. End on a closing joke (dark OK).
+- Format: hook, then "Welcome to a new episode of... HOW THE FUCK DID THIS HAPPEN?", then story with dark jokes.
