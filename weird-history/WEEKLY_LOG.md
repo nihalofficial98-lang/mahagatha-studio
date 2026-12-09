@@ -14,3 +14,4 @@
 - 2026-12-06 status: Ep9 dancing plague PUBLISHED https://www.youtube.com/shorts/3K7xmYXLEvw. YouTube queue is now EMPTY (Ep1-Ep9 live). Not yet posted: Ep10 Buffett (Drive sharing blocked), countdown pilot. Planner only holds mythology FB/IG posts (correct).
 - 2026-12-07 credits: 86,754 / 132,801 used, 46,047 left (34.7%).
 - 2026-12-08: ElevenLabs 86,754/132,801 used, 46,047 left (34.7%). Batch 2 scripts (weird-history/scripts/batch2_mix.md) waiting for owner review.
+- 2026-12-09: ElevenLabs 94,957/132,801 used, 37,844 left (28.5%). Up 8,203 since 12-08 (not from this channel's work).
