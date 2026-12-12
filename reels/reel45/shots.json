@@ -1,0 +1,1949 @@
+[
+{
+"beat": 1,
+"at": 0.0,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.2,
+"x": 0,
+"y": 6,
+"r": 0
+},
+"to": {
+"z": 1.02,
+"x": 0,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#241a4a",
+"#7a3a6a",
+"#e8804a",
+"#ffd68a"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#5a3a6a",
+"#4a2a5a",
+"#3a1a4a",
+"#2a1038"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "gautama",
+"x": 540,
+"y": 625,
+"s": 1.0,
+"flip": 1,
+"pose": "point",
+"emo": "calm",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "cow",
+"x": 800,
+"y": 625,
+"s": 1.0,
+"flip": -1,
+"pose": "stand",
+"emo": "calm",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [
+{
+"t": "name",
+"s": "गौतम",
+"x": 640,
+"y": 150,
+"size": 34,
+"c": 1,
+"d": 0.6
+}
+],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "drought",
+"ashram": 1,
+"well": -200,
+"c": 0,
+"d": 0.6
+},
+{
+"t": "pfx",
+"k": "straw",
+"x": 690,
+"y": 668,
+"w": 120,
+"alpha": 0.95,
+"par": 1.0,
+"glow": 0.6,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"ऋषि",
+"गौतम"
+],
+"vert": {
+"focus": "gautama"
+},
+"dx": 0,
+"title": {
+"text": "गौतम का तिनका",
+"sec": 2.5
+}
+},
+{
+"beat": 1,
+"at": 3.05,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.04,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.12,
+"x": 0,
+"y": -4,
+"r": 0.04
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#241a4a",
+"#7a3a6a",
+"#e8804a",
+"#ffd68a"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#5a3a6a",
+"#4a2a5a",
+"#3a1a4a",
+"#2a1038"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "cow",
+"x": 640,
+"y": 620,
+"s": 1.0,
+"flip": 1,
+"pose": "fall",
+"emo": "pain",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "drought",
+"ashram": 1,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"हटाया"
+],
+"vert": {
+"focus": "cow"
+},
+"shake": 2,
+"dx": 0
+},
+{
+"beat": 1,
+"at": 6.19,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 10,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": -10,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#12060c",
+"#3a1018",
+"#7a2020",
+"#b04a28"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#6a2a2a",
+"#521e22",
+"#3a1618",
+"#2a0e10"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "villager",
+"x": 640,
+"y": 620,
+"s": 1.0,
+"flip": 1,
+"pose": "stand",
+"emo": "sad",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "drought",
+"sunX": 120,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"एक"
+],
+"vert": {
+"focus": "villager"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 10.17,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.16,
+"x": 0,
+"y": -6,
+"r": 0.025
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#241a4a",
+"#7a3a6a",
+"#e8804a",
+"#ffd68a"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#5a3a6a",
+"#4a2a5a",
+"#3a1a4a",
+"#2a1038"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "gautama",
+"x": 600,
+"y": 514,
+"s": 1.0,
+"flip": 1,
+"pose": "sitpray",
+"emo": "devotion",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "drought",
+"well": 160,
+"c": 0,
+"d": 0.6
+},
+{
+"t": "pfx",
+"k": "om_symbol",
+"x": 640,
+"y": 280,
+"w": 220,
+"alpha": 0.6,
+"par": 1.0,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"गौतम"
+],
+"vert": {
+"focus": "gautama"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 13.45,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 10,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": -10,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#241a4a",
+"#7a3a6a",
+"#e8804a",
+"#ffd68a"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#5a3a6a",
+"#4a2a5a",
+"#3a1a4a",
+"#2a1038"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "gautama",
+"x": 560,
+"y": 620,
+"s": 1.0,
+"flip": 1,
+"pose": "open",
+"emo": "joy",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "drought",
+"well": 200,
+"ashram": 1,
+"c": 0,
+"d": 0.6
+},
+{
+"t": "pfx",
+"k": "water_splash",
+"x": 780,
+"y": 640,
+"w": 120,
+"alpha": 0.9,
+"par": 1.0,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"पाया"
+],
+"vert": {
+"focus": "gautama"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 17.52,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": -10,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": 10,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#12060c",
+"#3a1018",
+"#7a2020",
+"#b04a28"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#6a2a2a",
+"#521e22",
+"#3a1618",
+"#2a0e10"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "gautama",
+"x": 540,
+"y": 605,
+"s": 0.95,
+"flip": 1,
+"pose": "stand",
+"emo": "calm",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "rishi1",
+"x": 800,
+"y": 590,
+"s": 0.9,
+"flip": -1,
+"pose": "stand",
+"emo": "sad",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "drought",
+"well": -200,
+"ashram": 1,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"गौतम"
+],
+"vert": {
+"focus": "gautama"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 22.07,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.16,
+"x": 0,
+"y": -6,
+"r": 0.025
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#12060c",
+"#3a1018",
+"#7a2020",
+"#b04a28"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#6a2a2a",
+"#521e22",
+"#3a1618",
+"#2a0e10"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "rishi1",
+"x": 540,
+"y": 604,
+"s": 0.95,
+"flip": 1,
+"pose": "stand",
+"emo": "anger",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "rishi2",
+"x": 790,
+"y": 589,
+"s": 0.9,
+"flip": -1,
+"pose": "stand",
+"emo": "anger",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "drought",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"धीरेधीरे"
+],
+"vert": {
+"focus": "rishi1"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 25.62,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 10,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": -10,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#3a1a10",
+"#9a4a1a",
+"#e89a3a",
+"#ffe0a0"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#7a4a1a",
+"#5a3414",
+"#3e240e",
+"#2a1808"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "rishi1",
+"x": 560,
+"y": 505,
+"s": 0.95,
+"flip": 1,
+"pose": "sitpray",
+"emo": "anger",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [
+{
+"t": "name",
+"s": "गणेश जी",
+"x": 640,
+"y": 150,
+"size": 34,
+"c": 1,
+"d": 0.6
+}
+],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "shrine_hall",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"उन्होंने",
+"गणेश"
+],
+"vert": {
+"focus": "rishi1"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 30.49,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": -10,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": 10,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#241a4a",
+"#7a3a6a",
+"#e8804a",
+"#ffd68a"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#5a3a6a",
+"#4a2a5a",
+"#3a1a4a",
+"#2a1038"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "cow",
+"x": 640,
+"y": 620,
+"s": 1.0,
+"flip": 1,
+"pose": "stand",
+"emo": "calm",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "drought",
+"ashram": 1,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"गणेश"
+],
+"vert": {
+"focus": "cow"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 35.3,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.16,
+"x": 0,
+"y": -6,
+"r": 0.025
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#241a4a",
+"#7a3a6a",
+"#e8804a",
+"#ffd68a"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#5a3a6a",
+"#4a2a5a",
+"#3a1a4a",
+"#2a1038"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "gautama",
+"x": 540,
+"y": 619,
+"s": 1.0,
+"flip": 1,
+"pose": "point",
+"emo": "calm",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "cow",
+"x": 800,
+"y": 619,
+"s": 1.0,
+"flip": -1,
+"pose": "stand",
+"emo": "calm",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "drought",
+"ashram": 1,
+"c": 0,
+"d": 0.6
+},
+{
+"t": "pfx",
+"k": "straw",
+"x": 690,
+"y": 668,
+"w": 120,
+"alpha": 0.95,
+"par": 1.0,
+"glow": 0.6,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"गौतम"
+],
+"vert": {
+"focus": "gautama"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 39.13,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.04,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.12,
+"x": 0,
+"y": -4,
+"r": 0.04
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#241a4a",
+"#7a3a6a",
+"#e8804a",
+"#ffd68a"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#5a3a6a",
+"#4a2a5a",
+"#3a1a4a",
+"#2a1038"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "cow",
+"x": 640,
+"y": 620,
+"s": 1.0,
+"flip": 1,
+"pose": "fall",
+"emo": "pain",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "drought",
+"ashram": 1,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"तिनका"
+],
+"vert": {
+"focus": "cow"
+},
+"shake": 2,
+"dx": 0
+},
+{
+"beat": 1,
+"at": 42.34,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.04,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.12,
+"x": 0,
+"y": -4,
+"r": 0.04
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#12060c",
+"#3a1018",
+"#7a2020",
+"#b04a28"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#6a2a2a",
+"#521e22",
+"#3a1618",
+"#2a0e10"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "rishi1",
+"x": 540,
+"y": 605,
+"s": 0.95,
+"flip": 1,
+"pose": "point",
+"emo": "anger",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "gautama",
+"x": 800,
+"y": 605,
+"s": 0.95,
+"flip": -1,
+"pose": "stand",
+"emo": "shame",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "drought",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"सब"
+],
+"vert": {
+"focus": "rishi1"
+},
+"shake": 2,
+"dx": 0
+},
+{
+"beat": 1,
+"at": 45.43,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 10,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": -10,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#12060c",
+"#3a1018",
+"#7a2020",
+"#b04a28"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#6a2a2a",
+"#521e22",
+"#3a1618",
+"#2a0e10"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "gautama",
+"x": 640,
+"y": 620,
+"s": 1.0,
+"flip": 1,
+"pose": "stand",
+"emo": "grief",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "drought",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"और"
+],
+"vert": {
+"focus": "gautama"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 48.49,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.16,
+"x": 0,
+"y": -6,
+"r": 0.025
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#06101a",
+"#12303a",
+"#2a6a6a",
+"#8ac0b0"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#2a5a5a",
+"#204a4a",
+"#183a3a",
+"#102a2a"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "gautama",
+"x": 640,
+"y": 514,
+"s": 1.0,
+"flip": 1,
+"pose": "sitpray",
+"emo": "grief",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "deep_forest",
+"c": 0,
+"d": 0.6
+},
+{
+"t": "pfx",
+"k": "om_symbol",
+"x": 640,
+"y": 280,
+"w": 220,
+"alpha": 0.6,
+"par": 1.0,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"दुखी"
+],
+"vert": {
+"focus": "gautama"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 52.09,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.05,
+"x": 0,
+"y": 12,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": 0,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#3a1a10",
+"#9a4a1a",
+"#e89a3a",
+"#ffe0a0"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#7a4a1a",
+"#5a3414",
+"#3e240e",
+"#2a1808"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "shiva",
+"x": 540,
+"y": 626,
+"s": 1.0,
+"flip": 1,
+"pose": "open",
+"emo": "calm",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "gautama",
+"x": 800,
+"y": 596,
+"s": 0.9,
+"flip": -1,
+"pose": "namaste",
+"emo": "surprise",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "deep_forest",
+"c": 0,
+"d": 0.6
+},
+{
+"t": "pfx",
+"k": "divine_rays",
+"x": 640,
+"y": 330,
+"w": 520,
+"alpha": 0.45,
+"par": 1.0,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"शिव"
+],
+"vert": {
+"focus": "shiva"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 55.49,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.16,
+"x": 0,
+"y": -6,
+"r": 0.025
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#3a1a10",
+"#9a4a1a",
+"#e89a3a",
+"#ffe0a0"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#7a4a1a",
+"#5a3414",
+"#3e240e",
+"#2a1808"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "shiva",
+"x": 540,
+"y": 619,
+"s": 1.0,
+"flip": 1,
+"pose": "open",
+"emo": "calm",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "gautama",
+"x": 800,
+"y": 589,
+"s": 0.9,
+"flip": -1,
+"pose": "namaste",
+"emo": "surprise",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "deep_forest",
+"c": 0,
+"d": 0.6
+},
+{
+"t": "pfx",
+"k": "divine_rays",
+"x": 640,
+"y": 330,
+"w": 520,
+"alpha": 0.45,
+"par": 1.0,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"किया"
+],
+"vert": {
+"focus": "shiva"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 58.95,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.16,
+"x": 0,
+"y": -6,
+"r": 0.025
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#3a1a10",
+"#9a4a1a",
+"#e89a3a",
+"#ffe0a0"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#7a4a1a",
+"#5a3414",
+"#3e240e",
+"#2a1808"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "gautama",
+"x": 640,
+"y": 619,
+"s": 1.0,
+"flip": 1,
+"pose": "plead",
+"emo": "devotion",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "deep_forest",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"गौतम"
+],
+"vert": {
+"focus": "gautama"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 62.41,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 10,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": -10,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#241a4a",
+"#7a3a6a",
+"#e8804a",
+"#ffd68a"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#5a3a6a",
+"#4a2a5a",
+"#3a1a4a",
+"#2a1038"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "gautama",
+"x": 640,
+"y": 620,
+"s": 1.0,
+"flip": 1,
+"pose": "namaste",
+"emo": "joy",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "kashi_ghat",
+"sunX": -200,
+"c": 0,
+"d": 0.6
+},
+{
+"t": "pfx",
+"k": "divine_rays",
+"x": 640,
+"y": 330,
+"w": 520,
+"alpha": 0.45,
+"par": 1.0,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"गंगा"
+],
+"vert": {
+"focus": "gautama"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 65.66,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.05,
+"x": 0,
+"y": 12,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": 0,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#3a1a10",
+"#9a4a1a",
+"#e89a3a",
+"#ffe0a0"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#7a4a1a",
+"#5a3414",
+"#3e240e",
+"#2a1808"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "shiva",
+"x": 640,
+"y": 626,
+"s": 1.0,
+"flip": 1,
+"pose": "stand",
+"emo": "calm",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [
+{
+"t": "name",
+"s": "त्र्यंबकेश्वर",
+"x": 640,
+"y": 150,
+"size": 34,
+"c": 1,
+"d": 0.6
+}
+],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "kashi_ghat",
+"sunX": -200,
+"c": 0,
+"d": 0.6
+},
+{
+"t": "pfx",
+"k": "divine_rays",
+"x": 640,
+"y": 330,
+"w": 520,
+"alpha": 0.45,
+"par": 1.0,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"जी",
+"त्र्यंबकेश्वर"
+],
+"vert": {
+"focus": "shiva"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 68.86,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 10,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": -10,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#241a4a",
+"#7a3a6a",
+"#e8804a",
+"#ffd68a"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#5a3a6a",
+"#4a2a5a",
+"#3a1a4a",
+"#2a1038"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "gautama",
+"x": 540,
+"y": 620,
+"s": 1.0,
+"flip": 1,
+"pose": "point",
+"emo": "calm",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "cow",
+"x": 800,
+"y": 620,
+"s": 1.0,
+"flip": -1,
+"pose": "fall",
+"emo": "pain",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "drought",
+"ashram": 1,
+"c": 0,
+"d": 0.6
+},
+{
+"t": "pfx",
+"k": "straw",
+"x": 690,
+"y": 668,
+"w": 120,
+"alpha": 0.95,
+"par": 1.0,
+"glow": 0.6,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"जिस"
+],
+"vert": {
+"focus": "gautama"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 72.45,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.14,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.0,
+"x": 0,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#3a1a10",
+"#9a4a1a",
+"#e89a3a",
+"#ffe0a0"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#7a4a1a",
+"#5a3414",
+"#3e240e",
+"#2a1808"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "gautama",
+"x": 560,
+"y": 621,
+"s": 1.0,
+"flip": 1,
+"pose": "namaste",
+"emo": "devotion",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "shiva",
+"x": 800,
+"y": 621,
+"s": 1.0,
+"flip": -1,
+"pose": "stand",
+"emo": "calm",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "kashi_ghat",
+"sunX": -200,
+"c": 0,
+"d": 0.6
+},
+{
+"t": "pfx",
+"k": "divine_rays",
+"x": 640,
+"y": 330,
+"w": 520,
+"alpha": 0.45,
+"par": 1.0,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"के"
+],
+"vert": {
+"focus": "gautama"
+},
+"dx": 0
+}
+]
