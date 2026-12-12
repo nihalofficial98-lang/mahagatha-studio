@@ -129,12 +129,32 @@ def build(reel):
     G=Gen(reel);sents=SCRIPTS[reel];base=[];c=0
     for s_ in sents:base.append(c);c+=len(s_.split())
     ci=0
-    for sb in STORY[reel]:
+    # split any shot longer than 6.2 s into two (same frame, a second camera move from the middle word on)
+    tot=len(G.T);seq=[];L=STORY[reel]
+    for j,sb in enumerate(L):
+        a=base[sb['s']]+sb['o'];b=(base[L[j+1]['s']]+L[j+1]['o']) if j+1<len(L) else tot
+        ta=G.T[a][1];tb=G.T[b][1] if b<tot else G.T[-1][1]+1.0
+        seq.append(sb)
+        if tb-ta>6.2:
+            n=int((tb-ta)//5.0)
+            for q in range(1,n+1):
+                tm=ta+(tb-ta)*q/(n+1);k=min(range(a+1,b),key=lambda i:abs(G.T[i][1]-tm)) if b-a>1 else None
+                if k is None:continue
+                s2=k-base[sb['s']]
+                if s2<0 or sb['s']+1<len(base) and k>=base[sb['s']+1]:
+                    si=max(i for i in range(len(base)) if base[i]<=k);d=dict(sb,s=si,o=k-base[si])
+                else:d=dict(sb,o=s2)
+                d['fx']=[f for f in sb['fx'] if not f.get('name')]
+                d['cam']={'dl':'push','dr':'push','push':'pull','pull':'dl','tilt':'push','reveal':'push','shake':'push','end':'end'}[sb['cam']] if sb['cam']!='end' else 'end'
+                seq.append(d)
+        if sb['cam']=='end' and seq[-1] is not sb:
+            ii=next(i for i,x in enumerate(seq) if x is sb);seq[ii]=dict(sb,cam='pull')
+    for sb in seq:
         i0=base[sb['s']]+sb['o'];w,t=G.T[i0];first=re.sub(r'[,.?!"।:]','',w).strip('“”')
         ch=[dict(c_) for c_ in sb['chars']];who=[c_['who'] for c_ in ch];emo=sb['emo'] or (ch[0]['emo'] if ch else 'calm')
         pal=sb['pal']
         move,ca,cb,shs,mot,shk,rr=CAMP[sb['cam']]
-        idx=STORY[reel].index(sb);setk=sb['kind'] if sb['kind'] in DIRECT else (OVR.get(reel,{}).get(idx) or SETS[reel][sb['kind']])
+        idx=next((i for i,x in enumerate(STORY[reel]) if x is sb),-1);setk=sb['kind'] if sb['kind'] in DIRECT else (OVR.get(reel,{}).get(idx) or SETS[reel][sb['kind']])
         ks=[f.get('k') for f in sb['fx']];bolt=any(k in BOLT for k in ks)
         if any(k in('empty_bowl',) for k in ks):
             for c_ in ch:
@@ -157,7 +177,7 @@ def build(reel):
             fxs.append(pfx(f['k'],f['word'] or first,x,f['y'],f['w'],f['m'],alpha=a,behind=beh,**kw))
         theme=sb['theme']
         sh={"id":"x","beat":1,"start":{"t":t,"word":first}};G.S.append(sh)
-        mean=sb['mean'] if len(sb['mean'])>=10 else sb['mean']+' (a story frame)'
+        mean=sb['mean'] if len(sb['mean'])>=20 else sb['mean']+' (the story moment on screen)'
         sh.update(meaning=mean[:110],why=('The frame shows: '+sb['mean']+'.')[:160],camera=cam(move,ca,cb,shs,'normal',shk,mot,rr),focus={"subject":who[0] if who else "scene","depth":"deep"},
           vertical=sb['vert'] or ({"focus":who[0]} if who else {}),layers=[dict(d='far',contents='the sky and distant scenery are part of the hand-made set piece',items=[],from_background=True,blur=0,hazeBand=False),dict(d='mid',contents='the buildings, trees and walls of the place are part of the set piece behind the actors',items=[],from_background=True,blur=0)],background=dict(AB.background(pal),sx=640,fore=False),mood={"emotion":emo,"grade":AB.GRD},characters=ch,effects=fxs,transition_in="cut")
     G.finish()

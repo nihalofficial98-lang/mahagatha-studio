@@ -1,0 +1,1547 @@
+[
+{
+"beat": 1,
+"at": 0.0,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.2,
+"x": 0,
+"y": 6,
+"r": 0
+},
+"to": {
+"z": 1.02,
+"x": 0,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#0e0820",
+"#2a1850",
+"#5a2a58",
+"#b05a48"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#3a2a5a",
+"#2e2048",
+"#241838",
+"#1a1028"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "pippalada",
+"x": 540,
+"y": 625,
+"s": 1.0,
+"flip": 1,
+"pose": "point",
+"emo": "anger",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "shani",
+"x": 800,
+"y": 595,
+"s": 0.9,
+"flip": -1,
+"pose": "fall",
+"emo": "fear",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [
+{
+"t": "name",
+"s": "पिप्पलाद",
+"x": 640,
+"y": 150,
+"size": 34,
+"c": 1,
+"d": 0.6
+}
+],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "indra_sky",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"ऋषि",
+"पिप्पलाद"
+],
+"vert": {
+"focus": "pippalada"
+},
+"dx": 0,
+"title": {
+"text": "पिप्पलाद और शनि",
+"sec": 2.5
+}
+},
+{
+"beat": 1,
+"at": 5.14,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 10,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": -10,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#100a08",
+"#2e1c14",
+"#5e3a24",
+"#9a6a3c"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#6a4a34",
+"#523a28",
+"#3a281c",
+"#2a1c12"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "dadhichi",
+"x": 640,
+"y": 620,
+"s": 1.0,
+"flip": 1,
+"pose": "stand",
+"emo": "calm",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [
+{
+"t": "name",
+"s": "दधीचि",
+"x": 640,
+"y": 150,
+"size": 34,
+"c": 1,
+"d": 0.6
+}
+],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "ashram_home",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"पिप्पलाद",
+"दधीचि"
+],
+"vert": {
+"focus": "dadhichi"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 7.86,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.16,
+"x": 0,
+"y": -6,
+"r": 0.025
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#3a1a10",
+"#9a4a1a",
+"#e89a3a",
+"#ffe0a0"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#7a4a1a",
+"#5a3414",
+"#3e240e",
+"#2a1808"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "dadhichi",
+"x": 540,
+"y": 619,
+"s": 1.0,
+"flip": 1,
+"pose": "open",
+"emo": "devotion",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "indra",
+"x": 790,
+"y": 589,
+"s": 0.9,
+"flip": -1,
+"pose": "namaste",
+"emo": "calm",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "ashram_home",
+"c": 0,
+"d": 0.6
+},
+{
+"t": "pfx",
+"k": "divine_rays",
+"x": 640,
+"y": 330,
+"w": 520,
+"alpha": 0.4,
+"par": 1.0,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"दधीचि"
+],
+"vert": {
+"focus": "dadhichi"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 13.03,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.16,
+"x": 0,
+"y": -6,
+"r": 0.025
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#100a08",
+"#2e1c14",
+"#5e3a24",
+"#9a6a3c"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#6a4a34",
+"#523a28",
+"#3a281c",
+"#2a1c12"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "villager_w",
+"x": 640,
+"y": 619,
+"s": 1.0,
+"flip": 1,
+"pose": "stand",
+"emo": "sad",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "ashram_home",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"तब"
+],
+"vert": {
+"focus": "villager_w"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 16.17,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 10,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": -10,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#06101a",
+"#12303a",
+"#2a6a6a",
+"#8ac0b0"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#2a5a5a",
+"#204a4a",
+"#183a3a",
+"#102a2a"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "villager_w",
+"x": 640,
+"y": 605,
+"s": 0.95,
+"flip": 1,
+"pose": "fall",
+"emo": "grief",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "deep_forest",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"उनकी"
+],
+"vert": {
+"focus": "villager_w"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 19.21,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.05,
+"x": 0,
+"y": 12,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": 0,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#06101a",
+"#12303a",
+"#2a6a6a",
+"#8ac0b0"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#2a5a5a",
+"#204a4a",
+"#183a3a",
+"#102a2a"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "pippalada",
+"x": 640,
+"y": 521,
+"s": 0.65,
+"flip": 1,
+"pose": "stand",
+"emo": "calm",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [
+{
+"t": "name",
+"s": "पिप्पलाद",
+"x": 640,
+"y": 150,
+"size": 34,
+"c": 1,
+"d": 0.6
+}
+],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "deep_forest",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"पेड़",
+"पिप्पलाद।"
+],
+"vert": {
+"focus": "pippalada"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 23.44,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.16,
+"x": 0,
+"y": -6,
+"r": 0.025
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#06101a",
+"#12303a",
+"#2a6a6a",
+"#8ac0b0"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#2a5a5a",
+"#204a4a",
+"#183a3a",
+"#102a2a"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "pippalada",
+"x": 640,
+"y": 619,
+"s": 1.0,
+"flip": 1,
+"pose": "plead",
+"emo": "grief",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "deep_forest",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"बड़े"
+],
+"vert": {
+"focus": "pippalada"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 28.32,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 10,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": -10,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#3a1a10",
+"#9a4a1a",
+"#e89a3a",
+"#ffe0a0"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#7a4a1a",
+"#5a3414",
+"#3e240e",
+"#2a1808"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "indra",
+"x": 540,
+"y": 605,
+"s": 0.95,
+"flip": 1,
+"pose": "open",
+"emo": "sad",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "pippalada",
+"x": 790,
+"y": 605,
+"s": 0.95,
+"flip": -1,
+"pose": "stand",
+"emo": "doubt",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [
+{
+"t": "name",
+"s": "शनि",
+"x": 640,
+"y": 150,
+"size": 34,
+"c": 1,
+"d": 0.6
+}
+],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "indra_sky",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"देवताओं",
+"शनि"
+],
+"vert": {
+"focus": "indra"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 33.86,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.16,
+"x": 0,
+"y": -6,
+"r": 0.025
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#12060c",
+"#3a1018",
+"#7a2020",
+"#b04a28"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#6a2a2a",
+"#521e22",
+"#3a1618",
+"#2a0e10"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "pippalada",
+"x": 640,
+"y": 619,
+"s": 1.0,
+"flip": 1,
+"pose": "stand",
+"emo": "rage",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "indra_sky",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"यह"
+],
+"vert": {
+"focus": "pippalada"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 36.94,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": -10,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": 10,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#0e0820",
+"#2a1850",
+"#5a2a58",
+"#b05a48"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#3a2a5a",
+"#2e2048",
+"#241838",
+"#1a1028"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "pippalada",
+"x": 540,
+"y": 620,
+"s": 1.0,
+"flip": 1,
+"pose": "point",
+"emo": "anger",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "shani",
+"x": 800,
+"y": 590,
+"s": 0.9,
+"flip": -1,
+"pose": "stand",
+"emo": "pride",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "indra_sky",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"उन्होंने"
+],
+"vert": {
+"focus": "pippalada"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 40.49,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.04,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.12,
+"x": 0,
+"y": -4,
+"r": 0.04
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#0e0820",
+"#2a1850",
+"#5a2a58",
+"#b05a48"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#3a2a5a",
+"#2e2048",
+"#241838",
+"#1a1028"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "shani",
+"x": 640,
+"y": 620,
+"s": 1.0,
+"flip": 1,
+"pose": "fall",
+"emo": "fear",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "indra_sky",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"नज़र"
+],
+"vert": {
+"focus": "shani"
+},
+"shake": 2,
+"dx": 0
+},
+{
+"beat": 1,
+"at": 44.49,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 10,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": -10,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#3a1a10",
+"#9a4a1a",
+"#e89a3a",
+"#ffe0a0"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#7a4a1a",
+"#5a3414",
+"#3e240e",
+"#2a1808"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "indra",
+"x": 540,
+"y": 605,
+"s": 0.95,
+"flip": 1,
+"pose": "plead",
+"emo": "fear",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "pippalada",
+"x": 790,
+"y": 605,
+"s": 0.95,
+"flip": -1,
+"pose": "stand",
+"emo": "anger",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "indra_sky",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"देवता"
+],
+"vert": {
+"focus": "indra"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 49.72,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.16,
+"x": 0,
+"y": -6,
+"r": 0.025
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#3a1a10",
+"#9a4a1a",
+"#e89a3a",
+"#ffe0a0"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#7a4a1a",
+"#5a3414",
+"#3e240e",
+"#2a1808"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "pippalada",
+"x": 640,
+"y": 619,
+"s": 1.0,
+"flip": 1,
+"pose": "raise",
+"emo": "calm",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "indra_sky",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"पिप्पलाद"
+],
+"vert": {
+"focus": "pippalada"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 52.94,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": -10,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": 10,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#3a1a10",
+"#9a4a1a",
+"#e89a3a",
+"#ffe0a0"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#7a4a1a",
+"#5a3414",
+"#3e240e",
+"#2a1808"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "pippalada",
+"x": 540,
+"y": 620,
+"s": 1.0,
+"flip": 1,
+"pose": "point",
+"emo": "calm",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "shani",
+"x": 800,
+"y": 575,
+"s": 0.85,
+"flip": -1,
+"pose": "kneel",
+"emo": "fear",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "indra_sky",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"आज"
+],
+"vert": {
+"focus": "pippalada"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 58.18,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.1,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.0,
+"x": 0,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#3a1a10",
+"#9a4a1a",
+"#e89a3a",
+"#ffe0a0"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#7a4a1a",
+"#5a3414",
+"#3e240e",
+"#2a1808"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "balak",
+"x": 540,
+"y": 621,
+"s": 1.0,
+"flip": 1,
+"pose": "stand",
+"emo": "joy",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "balika",
+"x": 780,
+"y": 621,
+"s": 1.0,
+"flip": -1,
+"pose": "stand",
+"emo": "joy",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "ashram_home",
+"c": 0,
+"d": 0.6
+},
+{
+"t": "pfx",
+"k": "divine_rays",
+"x": 640,
+"y": 330,
+"w": 520,
+"alpha": 0.4,
+"par": 1.0,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"तभी"
+],
+"vert": {
+"focus": "balak"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 62.8,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.0,
+"x": 10,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.05,
+"x": -10,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#0e0820",
+"#2a1850",
+"#5a2a58",
+"#b05a48"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#3a2a5a",
+"#2e2048",
+"#241838",
+"#1a1028"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "pippalada",
+"x": 540,
+"y": 620,
+"s": 1.0,
+"flip": 1,
+"pose": "point",
+"emo": "anger",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "shani",
+"x": 800,
+"y": 590,
+"s": 0.9,
+"flip": -1,
+"pose": "fall",
+"emo": "fear",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "indra_sky",
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"जिस"
+],
+"vert": {
+"focus": "pippalada"
+},
+"dx": 0
+},
+{
+"beat": 1,
+"at": 66.97,
+"draw": "scene",
+"cam": {
+"from": {
+"z": 1.14,
+"x": 0,
+"y": 0,
+"r": 0
+},
+"to": {
+"z": 1.0,
+"x": 0,
+"y": 0,
+"r": 0
+}
+},
+"grade": "rgba(150,60,20,0.26)",
+"look": "ep07_dark",
+"sc": {
+"bg": {
+"k": "vista",
+"sky": [
+"#3a1a10",
+"#9a4a1a",
+"#e89a3a",
+"#ffe0a0"
+],
+"sx": 640,
+"sy": 300,
+"ridge": [
+"#7a4a1a",
+"#5a3414",
+"#3e240e",
+"#2a1808"
+],
+"haze": "200,160,170",
+"dust": 10,
+"fore": false
+},
+"figs": [
+{
+"who": "pippalada",
+"x": 640,
+"y": 621,
+"s": 1.0,
+"flip": 1,
+"pose": "stand",
+"emo": "calm",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "balak",
+"x": 450,
+"y": 591,
+"s": 0.9,
+"flip": 1,
+"pose": "stand",
+"emo": "joy",
+"mood": {
+"lx": 0.8
+}
+},
+{
+"who": "balika",
+"x": 830,
+"y": 591,
+"s": 0.9,
+"flip": -1,
+"pose": "stand",
+"emo": "joy",
+"mood": {
+"lx": 0.8
+}
+}
+],
+"fx": [],
+"fxb": [
+{
+"t": "pfx",
+"k": "set_piece",
+"x": 640,
+"y": 360,
+"w": 1280,
+"alpha": 1,
+"par": 1.0,
+"kind": "ashram_home",
+"c": 0,
+"d": 0.6
+},
+{
+"t": "pfx",
+"k": "divine_rays",
+"x": 640,
+"y": 330,
+"w": 520,
+"alpha": 0.4,
+"par": 1.0,
+"c": 0,
+"d": 0.6
+}
+]
+},
+"cues": [
+"वजह"
+],
+"vert": {
+"focus": "pippalada"
+},
+"dx": 0
+}
+]
