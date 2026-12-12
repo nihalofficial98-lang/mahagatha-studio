@@ -69,34 +69,34 @@ HOOK: Hackers made the fridges in French supermarkets so hot that stores had to 
 STORY:
 In October 2026, hackers hit three big supermarket chains in France (check). They did not steal any money. They did not lock any computers. They just cooked the groceries.
 They got into the system that runs the fridges. Temperatures reportedly climbed to 50 degrees Celsius, a hot day in Rajasthan (check). Fresh and frozen food all went in the bin, and some reports say hundreds of stores were hit (check).
-Somewhere, a hacker looked at France and thought, I will not take their money. I will take their cheese. The French can forgive war. They cannot forgive warm cheese.
-The fridges were online because someone thought a smart fridge was a good idea. It was smart in one way. It was the easiest door in the building.
-In the end, the hackers did not need a bomb. A warm fridge did more damage to French pride than most wars.
+Somewhere, a hacker looked at France and thought, I will not take their money. I will take their cheese. The French can forgive war. They cannot forgive warm cheese. Store managers reportedly threw the food out by the truckload (check).
+The fridges were online because some manager thought a smart fridge was a good idea. It was smart in one way. It let a stranger from another country turn up the heat.
+Nobody was hurt and nothing was stolen. A whole country just opened its fridge and found out how smart it was.
 
 ## 08 The Sock Spiders
 HOOK: Officers in Peru opened three suitcases and found three thousand live tarantulas in socks.
 STORY:
-In November 2026, officers at the airport in Lima, Peru, opened three suitcases (check). Inside were socks. Inside the socks were more than three thousand tarantulas.
+This happened in November 2026 at the airport in Lima, Peru (check). Officers opened three suitcases. Inside were socks. Inside the socks were more than three thousand tarantulas.
 Some were adults, some were babies, some were still eggs. The suitcases belonged to two Germans and a Pole, and officials suspect they planned to sell them to collectors in Europe.
 Think about packing this. You sit on a bed with three thousand spiders, and you say, one per sock. Then you still have to zip the bag. At some point, somebody had to count them.
 Reportedly each spider sells for hundreds of euros in Europe, so the bag could be worth over a million (check). Smuggling has never been a safe job, but this is the only one where the cargo can bite you back.
-Airport rules say no liquids over 100 ml. Nobody wrote a rule for three thousand spiders. They never needed to. Until now.
+Airport rules say no liquids over 100 ml. Nobody wrote a rule for three thousand spiders, because who would be that stupid? Apparently three people.
 
 ## 09 The Running Robot
-HOOK: A robot ran a half marathon faster than the human world record, and nobody paid it a salary.
+HOOK: A robot ran a half marathon faster than any human ever has, and it did not even sweat (check).
 STORY:
 In April 2026, Beijing held a half marathon for humanoid robots. More than 100 entered. One fell flat on its face at the start. Another walked into a barrier. That is also how I run.
-The winner, a robot called Lightning, reportedly finished in about 50 minutes (check). The human world record is about 57 (check). One catch: only some robots ran by themselves, and the rest were steered by remote. So it was a race where some contestants were cheating, and they still ran better than you.
-Here is the scary part. A year earlier, the best robot needed over two hours (check). The robot did not cramp, did not cry, and did not stop to ask itself why. Humans do all three.
+The winner, a robot called Lightning, reportedly finished in about 50 minutes (check). The human world record is about 57 (check). One catch: some robots ran on their own, and some were steered by a remote. So a few contestants had a driver, and they still ran better than you.
+Here is the scary part. Just a year earlier, the best robot needed over two hours (check). So in one year it got more than twice as fast. It did not cramp, did not cry, and did not need a lunch break. Your boss has already read this result twice.
 Humans took millions of years to run like this. The robot needed one year and a budget. Humans need a better excuse for skipping the gym.
 
 ## 10 The Rat Lawyer
-HOOK: A lawyer once told a French court that his clients, the rats, could not appear, because cats were waiting outside.
+HOOK: A French town put rats on trial for eating its crops, and the court gave the rats a lawyer.
 STORY:
 The story goes that in the 1500s, in the French town of Autun, rats were eating the barley crop (check). So the town did the only sensible thing. They took the rats to court.
-The rats got a lawyer, a man named Chassenée. The court sent a summons, and the rats did not show up. Just like jury duty.
+The rats got a lawyer, a man named Bartholomew Chassenée (check). The court sent a summons, and the rats did not show up. Just like jury duty.
 So he explained why. The road to court was full of cats. A rat that came would be eaten. His clients were simply afraid for their lives.
-It was a great defense, because it was not wrong. The judge put the case on hold, and the rats stayed out of jail.
+It was a great defense, because it was not wrong. The judge put the case on hold, and the rats walked free for now. A court spent its day arguing with barley thieves about road safety.
 Historians say the details change from book to book, and some call the story a legend (check).
 Chassenée went on to become a famous lawyer. And honestly, a client who never shows up and never argues back is every lawyer's dream.
 
@@ -105,10 +105,10 @@ HOOK: Thieves robbed the most famous museum in the world in about eight minutes,
 STORY:
 On October 19, 2025, four thieves in yellow safety vests pulled up to the Louvre in Paris with a furniture lift (check). Nobody stopped them. In France, nobody argues with a man in a vest.
 The lift took them to a balcony. They got in through a window, cut open the glass cases, and took crown jewels worth around 100 million dollars (check).
-Then they reportedly rode away on scooters. The whole thing took about eight minutes (check). That's less time than it takes to find parking near the Louvre.
+Then they reportedly rode away on scooters. The whole thing took about eight minutes (check). That's less time than it takes to find parking near the Louvre. On the way out they reportedly dropped one crown in the street, so even the thieves were in a hurry (check).
 The Mona Lisa sits behind bulletproof glass. The royal jewels were guarded by hope.
-Several suspects were arrested, but in the last reports, the jewels were still missing (check).
-A building full of the world's most famous art was robbed by four men who looked like they came to fix the pipes.
+Several suspects were arrested, but in the last reports, most of the jewels were still missing (check).
+France built a fortress around one painting and left the crowns by a window.
 
 ## 12 The Hippo Empire
 HOOK: A drug lord brought four hippos to his private zoo, and now about two hundred (check) of them live wild in Colombia.
