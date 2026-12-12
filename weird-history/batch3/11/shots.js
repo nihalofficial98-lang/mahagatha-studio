@@ -18,7 +18,7 @@ function thief(x,y,s,o={}){person(x,y,s,Object.assign({coat:'#ffd21a',pants:'#2a
   line([-40,-165],[40,-165],9,'#dfe6ea');line([-40,-135],[40,-135],9,'#dfe6ea');line([-22,-205],[-22,-87],7,'#dfe6ea');line([22,-205],[22,-87],7,'#dfe6ea');
   blob(0,-304,46,30,'#ffd21a',0,6);rrect(-54,-292,108,14,6,'#ffb800',5);g.restore()}
 function liftTruck(x,y,s,bounce=0){g.save();g.translate(x,y+bounce);g.scale(s,s);
-  rrect(-125,-125,175,90,8,'#f0f0f4',6);rrect(-125,-80,175,16,0,'#ffd21a',0);font(22,900);g.fillStyle=INK;g.textAlign='center';g.textBaseline='middle';g.fillText('FURNITURE LIFT',-38,-100);
+  rrect(-125,-125,175,90,8,'#f0f0f4',6);rrect(-125,-80,175,16,0,'#ffd21a',0);
   rrect(50,-145,82,110,12,'#c4161c',6);rrect(66,-128,50,40,6,'#bfe4f2',4);
   [[-72,0],[85,0]].forEach(([wx])=>{blob(wx,-30,30,30,'#222',0,6);blob(wx,-30,11,11,'#999',0,3)});
   blob(-100,-132,12,12,'#8a8a92',0,5);g.restore()}
@@ -109,7 +109,7 @@ function s5(u,d,t){blobBG('#c8e4ff','#f0f8ff');flagFR(150,260,1.4);
   const k=eb(seg(t,7.82,8.1));gold('FRANCE',360,220,150,k,-.03);
   guard(500,940,1,t);thief(200,940,1.1,{walk:0,mouth:'smirk',point:.6,bob:Math.sin(t*5)*3});
   card('NOBODY ARGUES','',360,420,eb(seg(t,8.44,8.7)),'#ffe27a');
-  stamp('VEST = BOSS',360,640,eb(seg(t,9.62,9.9)),-.06)}
+  stamp('VEST = BOSS',360,640,eb(seg(t,9.62,9.9))*.62,-.06)}
 function s6(u,d,t){blobBG('#ffd9a0','#f3c488');rrect(0,200,W,720,0,'#eadfc4',0);for(let i=0;i<8;i++)line([0,260+i*90],[W,260+i*90],2,'rgba(90,70,40,.15)');
   rrect(40,420,640,30,6,'#8a7a5a',7);for(let i=0;i<14;i++)line([60+i*46,380],[60+i*46,420],7,INK);line([40,380],[680,380],8,INK);
   const T=[120,930],P=[T[0]-95,T[1]-125],e=eo(seg(t,10.3,11.6)),tip=[lerp(P[0]+60,420,e),lerp(P[1]-40,440,e)];
