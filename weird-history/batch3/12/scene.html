@@ -420,7 +420,7 @@ function s4(u,d,t){blobBG('#fff0c8','#e8c98a');
   dog(180,900,1.7,{t:t,col:'#e0a84a',tongue:1});
   hippo(520,900,.95,{dir:-1,t:t,mouth:eo(seg(t,5.1,5.4)),angry:1});
   card('NORMAL PET','',200,420,eb(seg(t,4.32,4.6)));
-  stamp('BORING',200,540,eb(seg(t,4.9,5.1),0),-.12);
+  stamp('BORING',250,540,eb(seg(t,4.9,5.1),0),-.12);
   gold('DANGEROUS',360,250,120,eb(seg(t,5.1,5.4)),-.03)}
 function s5(u,d,t){blobBG('#2a2a45','#5a4a6a');for(let i=0;i<14;i++){const x=(i*61)%W,y=((t*70+i*130)%1000)+80;blob(x,y,2.5,2.5,'rgba(255,255,255,.5)',0,0)}
   grave(360,900,1.6,{a:'ESCOBAR',b:'1993'});
@@ -528,7 +528,7 @@ function s22(u,d,t){blobBG('#7fd0c8','#2f8a6a');
   [0,1,2,3,4,5,6].forEach(i=>{const k=eb(seg(t,43.3+i*.15,43.6+i*.15));g.save();g.translate(560,830);g.scale(k,k);g.translate(-560,-830);hippo(300+(i%4)*95,780+Math.floor(i/4)*130,.32+.04*(i%3),{t:t,cute:1,mouth:.1,bob:Math.sin(t*5+i)*2});g.restore()});
   hippo(430,930,1.0+.35*gr,{t:t,crown:1,mouth:.3,bob:Math.sin(t*5)*3,angry:0});
   arrowUp(630,700-Math.sin(t*4)*10,.6);
-  card('CARTEL: CLOSED','',190,250,eb(seg(t,42.98,43.2)));
+  card('CARTEL: CLOSED','',360,250,eb(seg(t,42.98,43.2)));
   gold('HIPPO EMPIRE',360,380,120,eb(seg(t,43.22,43.5)),-.03);
   gold('STILL GROWING',360,520,100,eb(seg(t,44.1,44.4)),.03)}
 

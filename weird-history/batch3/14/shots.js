@@ -35,7 +35,7 @@ function tree(x,y,s,sn){g.save();g.translate(x,y);g.scale(s,s);rrect(-9,-30,18,4
   [[-60,-20,0],[-48,-70,0],[-34,-120,0]].forEach(([w,yy])=>poly([[-w,yy],[w,yy],[0,yy-70]],'#2f7a4a',5));if(sn){poly([[-22,-100],[22,-100],[0,-146]],'#fff',0);}g.restore()}
 function snowfall(t,n=40){for(let i=0;i<n;i++){const x=(i*73+Math.sin(t*2+i)*20)%760,y=((t*90+i*61)%1300)-40;blob(x,y,5,5,'#fff',0,0)}}
 function copperChunk(x,y,s,rot,col){g.save();g.translate(x,y);g.rotate(rot);g.scale(s,s);poly([[-40,10],[-30,-30],[10,-44],[44,-10],[34,26],[-10,34]],col,6);poly([[-20,-18],[8,-30],[0,-6]],'rgba(255,255,255,.4)',0);g.restore()}
-function coinsRain(t,a){for(let i=0;i<16;i++){const x=(i*113)%700+10,y=((t-a)*320+i*140)%1500-200;if(t>a)coinS(x,y,24,t*6+i)}}
+function coinsRain(t,a){for(let i=0;i<16;i++){const x=(i*113)%620+50,y=((t-a)*320+i*140)%1500-200;if(t>a)coinS(x,y,24,t*6+i)}}
 function capitolS(x,y,s){capitol(x,y,s)}
 function gavelBang(x,y,t,a){const k=Math.sin(seg(t,a,a+.3)*3.14);gavel(x,y-k*0,-.9+k*1.2)}
 function crown(x,y,s){g.save();g.translate(x,y);g.scale(s,s);poly([[-40,0],[-44,-50],[-22,-24],[0,-60],[22,-24],[44,-50],[40,0]],'#ffd23c',6);g.restore()}
@@ -79,7 +79,7 @@ function s3(u,d,t){blobBG('#fff0c8','#e8c888');
   const a=eb(seg(t,7.04,7.6)),b=eb(seg(t,7.5,8.0));
   g.save();g.translate(0,Math.sin(t*3)*6);
   rrect(60,260,270,360,10,'#f4ead0',7);ohioShape(195,430,1.2*a,'#e8707a',.05);card('OHIO MAP','',195,300,a,'#ffd9d9');
-  rrect(390,260,270,360,10,'#f4ead0',7);michShape(525,430,1.2*b,'#6aa8e8',-.05);card('MICHIGAN MAP','',525,300,b,'#d9ecff');
+  rrect(390,260,270,360,10,'#f4ead0',7);michShape(525,430,1.2*b,'#6aa8e8',-.05);card('MICHIGAN MAP','',500,300,b,'#d9ecff');
   g.restore();
   mudStrip(360,700,300,90,t);cityBlocks(360,740,.8,t);
   bubble(195,215,"IT'S MINE!",eb(seg(t,8.84,9.12)),1);bubble(525,215,"IT'S MINE!",eb(seg(t,9.08,9.4)),-1);
@@ -105,7 +105,7 @@ function s6(u,d,t){grass(560);
   person(600,950,1.3,{coat:'#8a6a3a',pants:'#5a4a2a',hat:'floppy',dir:-1,mouth:'flat',brow:1,look:-1});
   card('MICHIGAN DEPUTY SHERIFF','',360,200,eb(seg(t,16.62,16.95)),'#d9ecff');
   gold('JOSEPH WOOD',360,340,100,eb(seg(t,17.86,18.2)),-.03);
-  card('OHIO MAN','',600,610,eb(seg(t,19.0,19.3)),'#ffd9d9')}
+  card('OHIO MAN','',550,610,eb(seg(t,19.0,19.3)),'#ffd9d9')}
 function s7(u,d,t){blobBG('#ffe9a8','#f3b76a');
   const hit=seg(t,20.3,20.5),x=lerp(190,300,eo(seg(t,19.3,20.3)));
   person(x,980,1.45,{coat:'#2a4a9a',pants:'#2a2a2e',hat:'bicorne',mouth:'shock',brow:1,bob:hit>0?Math.sin(t*30)*4:0});
@@ -117,7 +117,7 @@ function s7(u,d,t){blobBG('#ffe9a8','#f3b76a');
   if(t>20.3&&t<20.9)ptxt('OW!',x-90,720,64,'#fff',-.2);
   gold('SURVIVED',360,450,100,eb(seg(t,21.72,22.0)),-.03)}
 function s8(u,d,t){blobBG('#f3e0b0','#d8b878');
-  stamp('THE WHOLE WAR',360,380,eb(seg(t,22.98,23.3)),-.06);
+  stamp('THE WHOLE WAR',360,380,eb(seg(t,22.98,23.3))*.6,-.06);
   penknife(360,640,1.1,-.2+Math.sin(t*3)*.06);bandaid(360,820,150,.2);starsAround(360,820,170,t,6);
   card('THE ONLY WOUND','',360,950-60,eb(seg(t,23.56,23.9)));
   michShape(130,1.0*1100-260,.7*eb(seg(t,24.5,24.9)),'#6aa8e8');card('WANTS TO BE A STATE','',360,200,eb(seg(t,25.2,25.5)),'#d9ecff')}
@@ -155,7 +155,7 @@ function s13(u,d,t){blobBG('#fff0c8','#e8c888');
   const op=eo(seg(t,37.84,38.6));
   rrect(130,300,460,640,24,'#bfe6f5',9);rrect(160,330,400,580,10,'#2a2a33',5);
   if(op>0){for(let i=0;i<6;i++){const cx=230+(i%3)*130,cy=450+Math.floor(i/3)*190;copperChunk(cx,cy,1.2*op,i,i<3?'#d9803a':'#7a8088')}}
-  fridgeDoor(130,940,1.0,op);
+  fridgeDoor(165,940,1.0,op);
   gold('THE TWIST',360,170,140,eb(seg(t,36.6,36.95)),-.03);
   card('COPPER','',230,1.0*880+20,eb(seg(t,38.88,39.2)),'#ffcf9a');card('IRON','',480,900,eb(seg(t,39.42,39.7)),'#d6dce2')}
 function s14(u,d,t){blobBG('#c8f0c8','#78c878');

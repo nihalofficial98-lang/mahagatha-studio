@@ -402,7 +402,7 @@ function s4(u,d,t){blobBG('#c9d3dc','#8fa0b0');bars(.85);
   [[540,860],[620,930]].forEach((a,i)=>person(a[0],a[1],.8,{coat:'#a8322a',pants:'#6a3a1a',mouth:'open',brow:1,armUp:.8,bob:Math.sin(t*9+i)*3}));
   cuffs(460,700+Math.sin(t*4)*8,.9,t);
   card('YEARS ARRESTING SMUGGLERS','',360,230,eb(seg(t,7.3,7.6)));
-  if(t>8.86){g.fillStyle='rgba(20,60,20,.78)';g.fillRect(0,420,W,520);for(let i=0;i<10;i++){const p=((t-8.9)*.9+i/10)%1;g.save();g.translate(40+i*70,460+p*460);g.rotate(Math.sin(t*3+i));rrect(-30,-16,60,32,4,'#c9e6b8',4);font(18,900);g.fillStyle='#2a5a2a';g.textAlign='center';g.fillText('$',0,1);g.restore()}}
+  if(t>8.86){g.fillStyle='rgba(20,60,20,.78)';g.fillRect(0,420,W,520);for(let i=0;i<10;i++){const p=((t-8.9)*.9+i/10)%1;g.save();g.translate(70+i*64,460+p*460);g.rotate(Math.sin(t*3+i));rrect(-30,-16,60,32,4,'#c9e6b8',4);font(18,900);g.fillStyle='#2a5a2a';g.textAlign='center';g.fillText('$',0,1);g.restore()}}
   gold('PAID BETTER',360,330,150,eb(seg(t,9.86,10.1)),.03)}
 function s5(u,d,t){blobBG('#f7ecd0','#e3cd95');rrect(70,260,580,560,14,'#fffaf0',7);rrect(300,230,120,50,10,'#8a8a8a',6);
   font(40,900);g.fillStyle=INK;g.textAlign='center';g.textBaseline='middle';g.fillText('THE PLAN',360,330);
@@ -459,9 +459,9 @@ function s14(u,d,t){shopBG();rrect(60,300,600,640,20,'#5a3a22',10);rrect(90,330,
 function s15(u,d,t){cinemaBG(t);g.save();g.translate(360,540);g.rotate(Math.sin(t*3)*.03-.03);rrect(-230,-380,460,720,14,'#14101f',9);rrect(-214,-364,428,688,8,'#7a1a2a',0);grad(0,0,'#000','#000');
   bear(0,200,1.0,{t:t,eyes:'wired',powder:1,smile:1});font(70,900);g.fillStyle='#ffd23c';g.textAlign='center';g.textBaseline='middle';g.fillText('COCAINE',0,-300);g.fillText('BEAR',0,-228);font(26,900);g.fillStyle='#fff';g.fillText('A MOVIE. SERIOUSLY.',0,290);g.restore();
   gold('A MOVIE',360,160,170,eb(seg(t,34.56,34.8)),.03);card('SHE GOT A','',360,1000+1000,1)}
-function s16(u,d,t){blobBG('#efe9db','#d8cfb8');const z=1+eo(seg(u,.8,3.0))*1.6;
+function s16(u,d,t){blobBG('#efe9db','#d8cfb8');const z=1+eo(seg(u,.8,3.0))*1.0;
   g.save();g.translate(360,860);g.scale(z,z);g.translate(-360,-860);
-  rrect(90,160,540,900,8,'#fffdf5',7);font(36,900);g.fillStyle=INK;g.textAlign='center';g.textBaseline='middle';g.fillText('THE COCAINE BEAR',360,220);
+  rrect(90,160,540,900,8,'#fffdf5',7);font(30,900);g.fillStyle=INK;g.textAlign='center';g.textBaseline='middle';g.fillText('THE COCAINE BEAR',360,220);
   for(let i=0;i<14;i++)line([130,280+i*38],[590-(i%4)*40,280+i*38],7,'rgba(43,26,16,.28)');
   line([130,880],[590,880],3,'rgba(43,26,16,.5)');
   smuggler(180,880,.2,{mouth:'grim',brow:.6});font(15,800);g.textAlign='left';g.fillStyle=INK;g.fillText('* the man who dropped the drugs',215,860);
