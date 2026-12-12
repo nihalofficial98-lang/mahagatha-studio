@@ -18,3 +18,4 @@
 - 2026-12-10: ElevenLabs 97,768/132,801 used, 35,033 left (26.4%). Up 2,811 since 12-09 (not from this channel's work).
 - 2026-12-11: ElevenLabs 97,768/132,801 used, 35,033 left (26.4%). No change since 12-10.
 - 2026-12-12: ElevenLabs 97,768/132,801 used, 35,033 left (26.4%). No change since 12-10.
+- 2026-12-12: Batch 3 (15 weird-history videos) done: 15 voices ~7,300 credits used (est.), videos in renders/titled/ (titles 'How the Fuck Did This Happen - <Title>'). Not posted/scheduled.
