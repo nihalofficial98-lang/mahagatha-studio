@@ -59,9 +59,9 @@ HOOK: A court in France hanged a pig for murder, and dressed her in a little jac
 STORY:
 Falaise, France, 1386. A sow killed a baby, and the town did the logical thing. They arrested her.
 She sat in jail like any human prisoner, and the jailer reportedly billed the town for her food (check). Then she got a real trial, with a real judge.
-The judge asked her to explain herself. A pig has no lawyer and no answer, so she was found guilty. The punishment matched the crime. She had hurt a person, so she would be hurt the same way, and then hanged.
+The judge asked her to explain herself. A pig has no lawyer and no answer, so she was found guilty. The punishment was an eye for an eye. She had hurt a person, so she was hurt the same way first, and then hanged.
 They dressed her in a human jacket and hanged her in the town square. The executioner reportedly got new gloves, paid for by the town (check). Even a pig hanging had a budget line.
-Historians count at least 85 animal trials in Europe (check). Cows, rats and even insects got summoned to court. Some weevils reportedly even got a lawyer (check). Plenty of humans in 1386 got a worse trial than this pig, and none of them got a jacket.
+Historians count at least 85 animal trials in Europe (check). Cows, rats and even insects got summoned to court. Some weevils reportedly even got a lawyer (check). Plenty of humans in 1386 reportedly got a worse trial than this pig (check), and none of them got a jacket.
 
 ## 07 The Hot Fridges
 HOOK: Hackers made the fridges in French supermarkets so hot that stores had to throw all their food away.
