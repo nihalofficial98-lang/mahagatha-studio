@@ -60,9 +60,8 @@ STORY:
 Falaise, France, 1386. A sow killed a baby, and the town did the logical thing. They arrested her.
 She sat in jail like any human prisoner, and the jailer reportedly billed the town for her food (check). Then she got a real trial, with a real judge.
 The judge asked her to explain herself. A pig has no lawyer and no answer, so she was found guilty. The punishment matched the crime. She had hurt a person, so she would be hurt the same way, and then hanged.
-They dressed her in a human jacket and hanged her in the town square. The executioner reportedly asked for new gloves afterwards (check). It was the only part of the day that went by the book.
-Historians count at least 85 animal trials in Europe (check). Cows, rats and even insects got summoned to court. Some weevils reportedly even got a lawyer (check). The pig got a jacket.
-The pig was not even the unlucky one. Plenty of humans in 1386 got less of a trial. And somehow the animal got the better outfit.
+They dressed her in a human jacket and hanged her in the town square. The executioner reportedly got new gloves, paid for by the town (check). Even a pig hanging had a budget line.
+Historians count at least 85 animal trials in Europe (check). Cows, rats and even insects got summoned to court. Some weevils reportedly even got a lawyer (check). Plenty of humans in 1386 got a worse trial than this pig, and none of them got a jacket.
 
 ## 07 The Hot Fridges
 HOOK: Hackers made the fridges in French supermarkets so hot that stores had to throw all their food away.
@@ -86,7 +85,7 @@ Airport rules say no liquids over 100 ml. Nobody wrote a rule for three thousand
 HOOK: A robot ran a half marathon faster than any human ever has, and it did not even sweat (check).
 STORY:
 In April 2026, Beijing held a half marathon for humanoid robots. More than 100 entered. One fell flat on its face at the start. Another walked into a barrier. That is also how I run.
-The winner, a robot called Lightning, reportedly finished in about 50 minutes (check). The human world record is about 57 (check). One catch: some robots ran on their own, and some were steered by a remote. So a few contestants had a driver, and they still ran better than you.
+The winner, a robot called Lightning, reportedly finished in about 50 minutes (check). The human world record is about 57 minutes (check). One catch: some robots ran on their own, and some were steered by a remote. So a few contestants had a driver, and they still ran better than you.
 Here is the scary part. Just a year earlier, the best robot needed over two hours (check). So in one year it got more than twice as fast. It did not cramp, did not cry, and did not need a lunch break. Your boss has already read this result twice.
 Humans took millions of years to run like this. The robot needed one year and a budget. Humans need a better excuse for skipping the gym.
 
@@ -117,7 +116,7 @@ In the 1980s, Pablo Escobar had everything, so he bought hippos. He got four, be
 After Escobar was killed in 1993, the government moved the other animals. But nobody wanted to move a hippo. A hippo is basically a very angry pickup truck, so the four were left behind.
 They wandered into the Magdalena River, and nobody went after them. Free food, free river, no predators, and the boss was dead. So they did what anyone does when nobody is watching. They had babies.
 Scientists say they could reach a thousand in ten years (check). It is the only wild hippo population outside Africa. The government now wants to kill dozens of them (check), but the hippos are cute and have no idea.
-The Colombian state spent years hunting Escobar, and it caught him. It could not catch four hippos. His cocaine cartel is gone, but his hippo empire is still growing.
+The Colombian state spent years hunting Escobar, and it got him. It could not catch four hippos. His cocaine cartel is gone, but his hippo empire is still growing.
 
 ## 13 The Cocaine Bear
 HOOK: A drug smuggler threw cocaine out of a plane, then jumped out after it and died, and a bear ate the rest.
