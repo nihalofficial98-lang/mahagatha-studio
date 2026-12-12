@@ -856,7 +856,7 @@ const XHEAD={
 };
 
 /* ---------- engine glue ---------- */
-const V2NAMES=new Set(['shankhachuda','tulsi','gajasura','chandrasena','upamanyu','shrikar','kacha','devayani','shukracharya','brihaspati','asura1','asura2','asura3','horse','deer','narada','kumara','jaya','vijaya','villager','villager_w','prasuti','sati','diti','danu','asikli','kashyapa','indra','surya','chandra','agni','vayu','hiranyaksha','hiranyakashipu','ravana','harihara','shiva','vishnu','hayagriva','daksha','manu','adishakti','brahmi','madhu','kaitabha','ardha','brahma','vishnu_rest','rudra','kapali','brahma5','kama','prakriti','swaha','nidra','kanya','balak','balika','deva_thin','deva_thin2','indra_thin','haryashva','shavalashva','narada_g','narada_old','cow','mare','doe','duck','hayagriva2','garuda','vinata','naga','naga2','naga_guard','vrikasura','bhasmasura','mohini','parvati','diti_p','maruta','maruta_baby','parashurama','rama','krishna','kalki','yama','ashwatthama','kumbhakarna','meghanada','bala','mahabali','vibhishana','markandeya','lakshmi','sita','arjuna','hanuman','sugriva','ravana10',...[0,1,2,3,4,5,6].map(i=>'rishi'+i)]);
+const V2NAMES=new Set(['gunanidhi','kubera','gana','yamaduta','andhaka','andhaka_child','bhringi','dadhichi','kshuva','yaksha','grihapati','vishvanara','mahananda','merchant','monkey','rooster','pippalada','shani','ghushma','sudeha','sudharma','ghushma_son','daruka','hunter','babhruvahana','preta','gautama','bhima_asura','sudakshina','shankhachuda','tulsi','gajasura','chandrasena','upamanyu','shrikar','kacha','devayani','shukracharya','brihaspati','asura1','asura2','asura3','horse','deer','narada','kumara','jaya','vijaya','villager','villager_w','prasuti','sati','diti','danu','asikli','kashyapa','indra','surya','chandra','agni','vayu','hiranyaksha','hiranyakashipu','ravana','harihara','shiva','vishnu','hayagriva','daksha','manu','adishakti','brahmi','madhu','kaitabha','ardha','brahma','vishnu_rest','rudra','kapali','brahma5','kama','prakriti','swaha','nidra','kanya','balak','balika','deva_thin','deva_thin2','indra_thin','haryashva','shavalashva','narada_g','narada_old','cow','mare','doe','duck','hayagriva2','garuda','vinata','naga','naga2','naga_guard','vrikasura','bhasmasura','mohini','parvati','diti_p','maruta','maruta_baby','parashurama','rama','krishna','kalki','yama','ashwatthama','kumbhakarna','meghanada','bala','mahabali','vibhishana','markandeya','lakshmi','sita','arjuna','hanuman','sugriva','ravana10',...[0,1,2,3,4,5,6].map(i=>'rishi'+i)]);
 const SCALE={shiva:.62,kumara:.5,default:.62};
 Object.assign(SCALE,{balak:.42,balika:.42});
 /* ---------- EP07 (Kacha and Devayani, dark cinematic look, Nov 2026): new specs, poses, hand props, Shukracharya's tearing / rising rig.
@@ -1109,5 +1109,49 @@ const mkElephantDemon=who=>function(c,o,t,kk,face){const S=CAST[who],P=poseOf(o.
   drawHuman(c,S,P,{t:t,k:kk,expr:face,noHead:true,prop:o.prop,mood:o.mood});
   c.save();leanAt(c,P);const hx=P.hd[0],hy=P.hd[1]+Math.sin(t*1.7)*2;c.translate(hx,hy+40);c.rotate(o.tilt||0);c.translate(0,-50);elephantHead(c,S,kk,t,o.mood);c.restore()};
 XFIG.gajasura=mkElephantDemon('gajasura');
+/* ---------- Batch 2 Hindi reels (reel33-47, Dec 2026): new characters only ---------- */
+Object.assign(CAST,{
+ gunanidhi:skinSet('#c08a5a',{hair:{type:'wild',col:'#1a1416'},mustache:'#1a1416',lower:L_('#7a6a58','#4a3a2a','short',{len:.4}),gamcha:'#5a4a3a',muscle:.3,build:.9}),
+ kubera:skinSet('#e2aa6a',{hair:{type:'cap',col:'#1a1416'},crown:'raja',mustache:'#2a1a14',lower:L_('#e0a020','#8a2a1a','dhoti',{pleat:true,fan:'#f2c14e'}),uttariya:'#c8362b',neck:['hara','hara'],armlet:'#e0b040',muscle:.3,build:1.3}),
+ gana:Object.assign({},CAST.asura1,{skin:'#4a6a9a',skinH:'#7a9aca',skinD:'#22344e',skinM:'#3e5a86',horns:null,eyeRed:false,crown:null,hair:{type:'jata',col:'#1a1418',small:true},neck:['rudraksha'],tilak:'ash',lower:L_('#3a2a5a','#c9a24a','short'),armor:null,prop:'trishul',build:1.05}),
+ yamaduta:Object.assign({},CAST.asura1,{skin:'#2a2a34',skinH:'#4a4a58',skinD:'#121218',skinM:'#24242c',lower:L_('#1a1418','#6a5a3a','short'),armor:'#2a2a30',prop:'gada',build:1.15}),
+ andhaka:Object.assign({},CAST.asura2,{skin:'#3a2a4a',skinH:'#6a5a7a',skinD:'#1a1022',skinM:'#30223e',crown:'asura',crownCol:'#c9a24a',lower:L_('#1a1024','#c9a24a','short'),armor:'#4a3a5a',prop:'sword',build:1.25}),
+ andhaka_child:Object.assign({},CAST.balak,{skin:'#4a3a5a',skinH:'#7a6a8a',skinD:'#24182e',skinM:'#3e304c',lower:L_('#2a1a34','#c9a24a','short',{len:.25}),neck:[],tilak:null,sash:'#6a4a8a'}),
+ bhringi:skinSet('#a08a7a',{hair:{type:'jata',col:'#1a1418',small:true},lower:L_('#e8e0d0','#b8862a','short',{len:.3}),neck:['rudraksha'],tilak:'ash',muscle:0,build:.62}),
+ dadhichi:skinSet('#c89870',{hair:{type:'jata',col:'#e8e4ea'},beard:'#eeeaee',beardLen:30,mustache:'#eeeaee',lower:L_('#f0e0c0','#b8862a','short',{len:.4}),thread:true,neck:['rudraksha'],tilak:'ash',muscle:.3,build:.92,prop:'kamandalu'}),
+ kshuva:Object.assign({},CAST.daksha,{lower:L_('#1f5a8a','#f2c14e','dhoti',{pleat:true,fan:'#3a7ac8'}),uttariya:'#f2c14e',beard:'#2a2a30',prop:'vajra'}),
+ yaksha:Object.assign({},CAST.indra,{skin:'#f0c070',skinH:'#ffe0a0',skinD:'#a8783a',skinM:'#d8a860',crown:'small',lower:L_('#f6e8c0','#e0b040','dhoti',{fan:'#fff2c8'}),uttariya:'#ffffff',prop:'none',mustache:null,halo:{r:110,col:['#ffffff','#fff2c8','#f2c14e','#c8862a'],rgb:'255,220,140',rgb2:'255,245,210',petal:'rgba(255,250,230,.5)',g:.6}}),
+ grihapati:Object.assign({},CAST.balak,{hs:1.24,build:.95,tilak:'ash',neck:['rudraksha'],lower:L_('#f6d8a0','#e07a2a','short',{len:.25}),sash:'#e07a2a'}),
+ vishvanara:skinSet('#c8946a',{hair:{type:'jata',col:'#3a3034'},beard:'#4a4044',beardLen:20,mustache:'#4a4044',lower:L_('#f2eee4','#b8862a','short',{len:.4}),thread:true,neck:['rudraksha'],tilak:'ash',muscle:.3,build:.95,prop:'kamandalu'}),
+ mahananda:Object.assign({},CAST.kanya,{lower:L_('#b81a3a','#f2c14e','sari'),upper:{type:'choli',col:'#f2c14e'},pallu:'#e0305a',neck:['necklace','rudraksha'],bangle:'glass'}),
+ merchant:Object.assign({},CAST.villager,{skin:'#d0a070',hair:{type:'turban',col:'#e0a020'},lower:L_('#f6eed8','#c9a24a','dhoti',{fan:'#f2e0b0'}),uttariya:'#c8362b',neck:['hara'],gamcha:null}),
+ monkey:Object.assign({},CAST.sugriva,{crown:null,lower:L_('#8a6a3a','#5a4018','short',{len:.2}),armlet:null,neck:['rudraksha'],build:.85}),
+ pippalada:skinSet('#d0a070',{hair:{type:'jata',col:'#1a1418',small:true},lower:L_('#f2e8d0','#b8862a','short',{len:.35}),thread:true,neck:['rudraksha'],tilak:'ash',muscle:.45,build:.95}),
+ shani:skinSet('#2e3a6a',{skinH:'#5a6aa0',skinD:'#141a34',skinM:'#26305a',hair:{type:'cap',col:'#0a0a12'},crown:'raja',lower:L_('#141420','#7a7aa0','dhoti',{pleat:true,fan:'#2a2a40'}),uttariya:'#4a4a6a',neck:['hara'],armlet:'#9a9ab8',muscle:.6,prop:'sword'}),
+ ghushma:Object.assign({},CAST.kanya,{lower:L_('#e8a020','#c8362b','sari'),upper:{type:'choli',col:'#c8362b'},pallu:'#f2c14e',neck:['rudraksha']}),
+ sudeha:Object.assign({},CAST.villager_w,{lower:L_('#5a1a4a','#c9a24a','sari'),upper:{type:'choli',col:'#2a1a2a'},pallu:'#7a2a5a'}),
+ sudharma:skinSet('#c8946a',{hair:{type:'topknot',col:'#1a1416'},mustache:'#1a1416',lower:L_('#f2eee4','#b8862a','dhoti',{fan:'#f6e0b0'}),thread:true,tilak:'ash',muscle:.3,build:.95}),
+ ghushma_son:Object.assign({},CAST.balak,{hs:1.08,build:1,lower:L_('#f2e0b0','#c8362b','dhoti'),neck:[],tilak:'dot'}),
+ daruka:Object.assign({},CAST.asura1,{skin:'#3a4a2e',skinH:'#6a7a52',skinD:'#1a2414',skinM:'#2e3c24',crown:'asura',crownCol:'#c9a24a',lower:L_('#1a2010','#c9a24a','short'),armor:'#3a3a2a',prop:'sword',build:1.3}),
+ hunter:Object.assign({},CAST.villager,{skin:'#8a5a3a',hair:{type:'wild',col:'#141010'},lower:L_('#5a4a2a','#3a2a14','short',{len:.35}),gamcha:'#3a5a2a',prop:'bow',muscle:.6}),
+ babhruvahana:Object.assign({},CAST.daksha,{lower:L_('#2a6a3a','#f2c14e','dhoti',{pleat:true,fan:'#3a8a4a'}),uttariya:'#f2c14e',beard:null,prop:'bow'}),
+ preta:skinSet('#9aa4a8',{skinH:'#c8d0d0',skinD:'#4a5458',skinM:'#7a8488',hair:{type:'wild',col:'#d8d8d0'},lower:L_('#5a5650','#3a3630','short',{len:.3}),muscle:0,build:.58,brow:'#2a2a2a'}),
+ bhima_asura:Object.assign({},CAST.kumbhakarna,{skin:'#4a2a2a',skinH:'#7a4a4a',skinD:'#241212',skinM:'#3e2222',build:1.4,prop:'sword'}),
+ sudakshina:Object.assign({},CAST.daksha,{lower:L_('#6a2a8a','#f2c14e','dhoti',{pleat:true,fan:'#8a4aaa'}),uttariya:'#f2c14e',beard:'#2a2a30'})});
+CAST.gautama=Object.assign({},CAST.dadhichi,{beard:'#3a3034',mustache:'#3a3034',hair:{type:'jata',col:'#3a3034'}});
+Object.assign(SCALE,{grihapati:.44,andhaka_child:.4,ghushma_son:.52,monkey:.34,rooster:.62});
+XFIG.monkey=mkVanara('monkey');
+function drawRooster(c,o,t){const b=Math.sin(t*6)*3,ink='rgba(30,14,10,.6)';
+  [[-6,0],[10,0]].forEach(([x])=>PK.stroke(c,cc=>{cc.moveTo(x,-40);cc.lineTo(x,0);cc.lineTo(x+10,0)},'#d89a2a',4));
+  PK.cut(c,cc=>{cc.moveTo(-40,-60+b);cc.quadraticCurveTo(-90,-130+b,-70,-150+b);cc.quadraticCurveTo(-50,-120+b,-30,-80+b);cc.closePath()},PK.lg(c,0,-150,0,-60,['#1a3a6a','#2a6a4a']),{lw:1.6,ink:ink});
+  PK.cut(c,cc=>{cc.moveTo(-34,-70+b);cc.quadraticCurveTo(-60,-140+b,-90,-120+b);cc.quadraticCurveTo(-60,-100+b,-40,-60+b);cc.closePath()},'#1a4a5a',{lw:1.2,ink:ink});
+  PK.cut(c,PK.P.ell(0,-62+b,44,30),PK.lg(c,0,-92,0,-32,['#e8902a','#a8401a']),{lw:2,ink:ink});
+  PK.cut(c,cc=>{cc.moveTo(18,-80+b);cc.quadraticCurveTo(30,-120+b,40,-128+b);cc.lineTo(50,-108+b);cc.quadraticCurveTo(44,-86+b,36,-70+b);cc.closePath()},'#e8a83a',{lw:1.6,ink:ink});
+  PK.cut(c,PK.P.ell(44,-122+b,14,12),'#e8a83a',{lw:1.4,ink:ink});
+  PK.cut(c,cc=>{cc.moveTo(36,-132+b);cc.lineTo(40,-146+b);cc.lineTo(46,-136+b);cc.lineTo(52,-148+b);cc.lineTo(54,-132+b);cc.closePath()},'#d81e1e',{lw:1,ink:ink,sh:0});
+  PK.cut(c,cc=>{cc.moveTo(56,-124+b);cc.lineTo(70,-120+b);cc.lineTo(56,-116+b);cc.closePath()},'#f2c14e',{lw:1,ink:ink,sh:0});
+  PK.cut(c,PK.P.ell(50,-110+b,4,7),'#d81e1e',{lw:0,sh:0});c.fillStyle='#120a06';c.beginPath();c.arc(47,-124+b,2.6,0,7);c.fill();
+  c.fillStyle='#4a2a12';for(let i=0;i<5;i++){c.beginPath();c.arc(14+i*6,-100+b+i*4,2.4,0,7);c.fill()}}
+XFIG.rooster=(c,o,t)=>drawRooster(c,o,t);
 
 return {PK:PK,has:w=>V2NAMES.has(w),fig:v2fig,head:v2head,CAST:CAST,poseOf:poseOf,drawHuman:drawHuman,drawBrahmaRig:drawBrahmaRig,drawReclineVishnu:drawReclineVishnu,drawArdha:drawArdha,drawShiva:drawShiva,drawHead:drawHead,FX:REELFX,drawJata:drawJata,POSES:POSES,mixPose:mixPose,SH:SH};

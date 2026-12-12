@@ -27,7 +27,8 @@ CAMP={ # name -> (move, from, to, shot size, motivation, shake, tilt)
  'dl':('dolly_left',(1.0,10,0),(1.05,-10,0),'medium','a slow sideways drift',0,(0,0)),
  'dr':('dolly_right',(1.0,-10,0),(1.05,10,0),'medium','a slow sideways drift',0,(0,0)),
  'end':('pull_out',(1.14,0,0),(1.0,0,0),'wide','closing: slowly pull back as the story ends',0,(0,0))}
-def S(s,o=0,kind='kailash',pal='indigo',chars=(),fx=(),cam='dl',mean='',emo=None,theme='hills',vert=None):return dict(s=s,o=o,kind=kind,pal=pal,chars=list(chars),fx=list(fx),cam=cam,mean=mean,emo=emo,theme=theme,vert=vert)
+def S(s,o=0,kind='kailash',pal='indigo',chars=(),fx=(),cam='dl',mean='',emo=None,theme='hills',vert=None,sp=None):return dict(s=s,o=o,kind=kind,pal=pal,chars=list(chars),fx=list(fx),cam=cam,mean=mean,emo=emo,theme=theme,vert=vert,sp=sp)
+DIRECT={'kailash_puja','demon_hall','battlefield','tulsi_court','vaikuntha','indra_sky','deep_forest','banyan_night','ashram_home','milk_shore','meadow','shrine_hall','city_gate','ujjain_night','prison','kashi_ghat','dance_hall','lake_night','sky_cities','sea_boat','drought'}
 STORY={}
 # ---------------------------------------------------------------- reel 29: why no conch in Shiva puja (Shankhachuda)
 STORY['reel29']=[
@@ -131,15 +132,15 @@ def build(reel):
     for sb in STORY[reel]:
         i0=base[sb['s']]+sb['o'];w,t=G.T[i0];first=re.sub(r'[,.?!"।:]','',w).strip('“”')
         ch=[dict(c_) for c_ in sb['chars']];who=[c_['who'] for c_ in ch];emo=sb['emo'] or (ch[0]['emo'] if ch else 'calm')
-        kind=KIND[sb['kind']];pal=sb['pal']
+        pal=sb['pal']
         move,ca,cb,shs,mot,shk,rr=CAMP[sb['cam']]
-        idx=STORY[reel].index(sb);setk=OVR[reel].get(idx) or SETS[reel][sb['kind']]
+        idx=STORY[reel].index(sb);setk=sb['kind'] if sb['kind'] in DIRECT else (OVR.get(reel,{}).get(idx) or SETS[reel][sb['kind']])
         ks=[f.get('k') for f in sb['fx']];bolt=any(k in BOLT for k in ks)
         if any(k in('empty_bowl',) for k in ks):
             for c_ in ch:
                 if c_['who']=='upamanyu':c_['prop']='bowl'
         fx0=ch[0]['x']-640 if ch else 0
-        sp=dict(kind=setk)
+        sp=dict(kind=setk);sp.update(sb.get('sp') or {})
         if bolt:sp.update(bolt=1,boltX=[fx0-150,fx0+170])
         fxs=[pfx('set_piece',first,640,360,1280,'a hand-made paper-cut set of the place where this happens, sharp, nothing in front of the actors',alpha=1,behind=True,**sp)]
         cx=[c_['x'] for c_ in ch]
@@ -164,4 +165,7 @@ def build(reel):
 def sb_words(G,i0,sb):
     # words of the shot's sentence (for name-card word lookup)
     return [w for w,_ in G.T[i0:i0+14]]
+try:
+    from hindi_story_b2 import STORY2;STORY.update(STORY2)
+except ImportError:pass
 if __name__=='__main__':build(sys.argv[1])
