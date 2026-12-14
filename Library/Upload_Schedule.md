@@ -39,19 +39,26 @@ All 11 reels have their video in the date folders of this Library. The long vide
 Not in this plan: EP01 (not rendered here), Reels 5 to 7, 9, 10, 15, 17 (assumed already posted).
 
 
-## Hindi reels, 15-20 Dec (2 a day: 11:00 and 19:30 IST, Instagram + Facebook; YouTube by hand)
+## Hindi reels, 15-20 Dec (2 a day, Instagram + Facebook; YouTube by hand)
 
 | Date | Day | Time IST | Video |
 |---|---|---|---|
-| 2026-12-15 | Tuesday | 11:00 | Reel 29 - शिव जी की पूजा में शंख क्यों नहीं बजता |
-| 2026-12-15 | Tuesday | 19:30 | Reel 30 - शिव जी ने हाथी की खाल क्यों पहनी |
-| 2026-12-16 | Wednesday | 11:00 | Reel 31 - उपमन्यु ने शिव जी से दूध का समुद्र माँगा |
-| 2026-12-16 | Wednesday | 19:30 | Reel 32 - उज्जैन में शिव जी महाकाल बनकर क्यों रुके |
-| 2026-12-17 | Thursday | 11:00 | Reel 33 - गुणनिधि - वह चोर जो कुबेर बना |
-| 2026-12-17 | Thursday | 19:30 | Reel 34 - अंधक - शिव जी का बेटा जो शिव जी से लड़ा |
-| 2026-12-18 | Friday | 11:00 | Reel 35 - दधीचि को सुदर्शन चक्र छू भी नहीं पाया |
-| 2026-12-18 | Friday | 19:30 | Reel 36 - यक्ष का तिनका जिसे अग्नि और वायु भी नहीं हिला पाए |
-| 2026-12-19 | Saturday | 11:00 | Reel 37 - गृहपति - जिस बच्चे पर बिजली गिरनी थी |
-| 2026-12-19 | Saturday | 19:30 | Reel 38 - महानंदा ने वचन के लिए आग में छलाँग लगाई |
-| 2026-12-20 | Sunday | 11:00 | Reel 39 - पिप्पलाद ने शनि देव को आसमान से गिराया |
-| 2026-12-20 | Sunday | 19:30 | Reel 40 - घुश्मा का बेटा तालाब से ज़िंदा लौटा |
+| 2026-12-15 | Tuesday | 11:00 | Reel 29 - Why Is the Conch Never Blown in Shiva Puja |
+| 2026-12-15 | Tuesday | 19:30 | Reel 30 - Why Does Shiva Wear an Elephant Skin |
+| 2026-12-16 | Wednesday | 11:00 | Reel 31 - Upamanyu Asked Shiva for an Ocean of Milk |
+| 2026-12-16 | Wednesday | 19:30 | Reel 32 - Why Did Shiva Stay in Ujjain as Mahakal |
+| 2026-12-17 | Thursday | 11:00 | Reel 33 - Gunanidhi, the Thief Who Became Kubera |
+| 2026-12-17 | Thursday | 19:30 | Reel 34 - Andhaka, the Son Who Fought Shiva |
+| 2026-12-18 | Friday | 11:00 | Reel 35 - The Sudarshan Chakra Could Not Touch Dadhichi |
+| 2026-12-18 | Friday | 19:30 | Reel 36 - The Yaksha Straw That Agni Could Not Burn |
+| 2026-12-19 | Saturday | 11:00 | Reel 37 - Grihapati, the Boy Lightning Was Meant to Strike |
+| 2026-12-19 | Saturday | 19:30 | Reel 38 - Mahananda Jumped Into Fire to Keep Her Word |
+| 2026-12-20 | Sunday | 11:00 | Reel 39 - Pippalada Knocked Shani Out of the Sky |
+| 2026-12-20 | Sunday | 19:30 | Reel 40 - Ghushma Got Her Son Back Alive from the Pond |
+| 2026-12-21 | Monday | 11:00 | Reel 41 - Tripura, Three Flying Cities and One Arrow |
+| 2026-12-21 | Monday | 19:30 | Reel 42 - Supriya Called and Shiva Broke Through the Ground |
+| 2026-12-22 | Tuesday | 11:00 | Reel 43 - Gurudruh, the Hunter Who Worshipped Shiva Without Knowing |
+| 2026-12-22 | Tuesday | 19:30 | Reel 44 - Sudeva, the Good Man Who Became a Hungry Ghost |
+| 2026-12-23 | Wednesday | 11:00 | Reel 45 - Sage Gautama, the Blade of Grass and the Cow |
+| 2026-12-23 | Wednesday | 19:30 | Reel 46 - Why Ravana Could Not Take Shiva to Lanka |
+| 2026-12-24 | Thursday | 11:00 | Reel 47 - Bhima Swung His Sword at a Shivling |
