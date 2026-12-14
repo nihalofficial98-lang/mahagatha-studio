@@ -37,3 +37,21 @@ Instagram and Facebook dates in the table above are unchanged.
 *Reel 8's earlier YouTube post went to the wrong channel; upload it to Mystery Puraan if it is not there.
 All 11 reels have their video in the date folders of this Library. The long videos EP04 to EP07 are rendered but not in this folder.
 Not in this plan: EP01 (not rendered here), Reels 5 to 7, 9, 10, 15, 17 (assumed already posted).
+
+
+## Hindi reels, 15-20 Dec (2 a day: 11:00 and 19:30 IST, Instagram + Facebook; YouTube by hand)
+
+| Date | Day | Time IST | Video |
+|---|---|---|---|
+| 2026-12-15 | Tuesday | 11:00 | Reel 29 - शिव जी की पूजा में शंख क्यों नहीं बजता |
+| 2026-12-15 | Tuesday | 19:30 | Reel 30 - शिव जी ने हाथी की खाल क्यों पहनी |
+| 2026-12-16 | Wednesday | 11:00 | Reel 31 - उपमन्यु ने शिव जी से दूध का समुद्र माँगा |
+| 2026-12-16 | Wednesday | 19:30 | Reel 32 - उज्जैन में शिव जी महाकाल बनकर क्यों रुके |
+| 2026-12-17 | Thursday | 11:00 | Reel 33 - गुणनिधि - वह चोर जो कुबेर बना |
+| 2026-12-17 | Thursday | 19:30 | Reel 34 - अंधक - शिव जी का बेटा जो शिव जी से लड़ा |
+| 2026-12-18 | Friday | 11:00 | Reel 35 - दधीचि को सुदर्शन चक्र छू भी नहीं पाया |
+| 2026-12-18 | Friday | 19:30 | Reel 36 - यक्ष का तिनका जिसे अग्नि और वायु भी नहीं हिला पाए |
+| 2026-12-19 | Saturday | 11:00 | Reel 37 - गृहपति - जिस बच्चे पर बिजली गिरनी थी |
+| 2026-12-19 | Saturday | 19:30 | Reel 38 - महानंदा ने वचन के लिए आग में छलाँग लगाई |
+| 2026-12-20 | Sunday | 11:00 | Reel 39 - पिप्पलाद ने शनि देव को आसमान से गिराया |
+| 2026-12-20 | Sunday | 19:30 | Reel 40 - घुश्मा का बेटा तालाब से ज़िंदा लौटा |
