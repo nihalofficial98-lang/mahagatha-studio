@@ -22,3 +22,5 @@
 
 - **Scheduling rule (owner):** schedule Mystery Puraan posts in Metricool ONLY on Facebook and Instagram. Never schedule on YouTube: the YouTube channel linked to the Metricool brand "themysterypuraan" is History WTF, not Mystery Puraan. Do not touch the History WTF Shorts in the planner. Reel 8's YouTube post went to the wrong channel by mistake (owner deletes it); Reel 16 and 18 YouTube posts were turned into drafts.
 - **YouTube rule (owner):** the YouTube channel in Metricool is History WTF. Only weird-history videos go to YouTube through Metricool. Mystery Puraan videos are never scheduled to YouTube there (Facebook and Instagram only).
+
+- **YouTube publishing rule (owner):** Mystery Puraan videos are now scheduled on YouTube directly by `studio/yt_publish.py` (not through Metricool, which has expired). The owner only adds `thumbnail.jpg` to each `Library/<date>/<item>/` folder; title, description, tags, date and time are read from that folder's `captions.txt`, so write them there exactly as they should appear. The full rules are in `guides/PUBLISH_RULES.md` and `studio/publish_rules.json`; follow them and keep the two in step.
