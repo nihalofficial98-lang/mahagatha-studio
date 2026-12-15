@@ -13,6 +13,7 @@
   studio.py learn                 rebuild library/BACKLOG.md from open feedback
   studio.py publish-auth          one-time YouTube login (see studio/publish.py for setup)
   studio.py publish 03 [--at ISO] [--dry-run]   upload the rendered video to YouTube (optionally scheduled)
+  studio.py publish-inbox --inbox DIR   upload + schedule every video in DIR that has a same-named thumbnail
   studio.py gallery               reference stills of the asset library for the current engine version
 """
 import argparse,json,os,re,subprocess,sys,glob,datetime,shutil
@@ -153,17 +154,20 @@ def cmd_publish_auth(a):
     import publish as P;P.auth()
 def cmd_publish(a):
     import publish as P;P.publish(a.n,a.video,a.at,a.dry_run,a.res,a.force)
+def cmd_publish_inbox(a):
+    import inbox as I;I.run(a.inbox,a.time,a.tz,a.dry_run,a.limit)
 def cmd_gallery(a):
     sh(['python3','studio/gallery.py'])
 if __name__=='__main__':
     p=argparse.ArgumentParser();s=p.add_subparsers(dest='c',required=True)
-    for name,f in [('new',cmd_new),('check',cmd_check),('voice-docs',cmd_voice),('tts',cmd_tts),('align',cmd_align),('shots',cmd_shots),('stills',cmd_stills),('qa',cmd_qa),('render',cmd_render),('feedback',cmd_feedback),('learn',cmd_learn),('gallery',cmd_gallery),('publish-auth',cmd_publish_auth),('publish',cmd_publish)]:
+    for name,f in [('new',cmd_new),('check',cmd_check),('voice-docs',cmd_voice),('tts',cmd_tts),('align',cmd_align),('shots',cmd_shots),('stills',cmd_stills),('qa',cmd_qa),('render',cmd_render),('feedback',cmd_feedback),('learn',cmd_learn),('gallery',cmd_gallery),('publish-auth',cmd_publish_auth),('publish',cmd_publish),('publish-inbox',cmd_publish_inbox)]:
         q=s.add_parser(name);q.set_defaults(f=f)
-        if name not in('learn','gallery','publish-auth'):q.add_argument('n')
+        if name not in('learn','gallery','publish-auth','publish-inbox'):q.add_argument('n')
         if name=='new':q.add_argument('title')
         if name=='align':q.add_argument('voice');q.add_argument('--timestamps',default=None)
         if name=='qa':q.add_argument('--video')
         if name=='render':q.add_argument('--res',default='1080p');q.add_argument('--workers',type=int,default=4);q.add_argument('--silent',action='store_true',help='no guide voice in the video: subtitles only (owner records the voiceover)')
         if name=='publish':q.add_argument('--video');q.add_argument('--at');q.add_argument('--dry-run',action='store_true');q.add_argument('--res',default='1080p');q.add_argument('--force',action='store_true')
+        if name=='publish-inbox':q.add_argument('--inbox',required=True);q.add_argument('--time',default='18:30');q.add_argument('--tz',default='+05:30');q.add_argument('--dry-run',action='store_true');q.add_argument('--limit',type=int)
         if name=='feedback':q.add_argument('text');q.add_argument('--cat',default='visual');q.add_argument('--shot',type=int)
     a=p.parse_args();a.f(a)
