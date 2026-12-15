@@ -19,7 +19,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SECRETS = os.path.join(ROOT, '.secrets')
 CLIENT = os.path.join(SECRETS, 'youtube_client.json')
 TOKEN = os.path.join(SECRETS, 'youtube_token.json')
-SCOPE = 'https://www.googleapis.com/auth/youtube.upload'
+SCOPE = 'https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly'
 PORT = 8765
 REDIRECT = f'http://localhost:{PORT}'
 
@@ -77,6 +77,17 @@ def access_token():
     r = _post(c['token_uri'], {'client_id': c['client_id'], 'client_secret': c['client_secret'],
                                'refresh_token': json.load(open(TOKEN))['refresh_token'], 'grant_type': 'refresh_token'})
     return r['access_token']
+
+
+def channel_title(tok):
+    """Name of the channel the login points at (needs the readonly scope; None if the old login lacks it)."""
+    req = urllib.request.Request('https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true',
+                                 headers={'Authorization': 'Bearer ' + tok})
+    try:
+        items = json.load(urllib.request.urlopen(req)).get('items') or []
+        return items[0]['snippet']['title'] if items else None
+    except urllib.error.HTTPError:
+        return None
 
 
 def _iso_utc(s):

@@ -1,0 +1,19 @@
+{
+  "_readme": "Machine-enforced rules for studio/yt_publish.py. Human version: guides/PUBLISH_RULES.md. Edit here, not in the code.",
+  "channel": {
+    "must_not_be": ["History WTF"],
+    "expected_hint": "The Mystery Puraan"
+  },
+  "start_date": "2026-12-19",
+  "timezone_offset": "+05:30",
+  "min_lead_minutes": 15,
+  "max_uploads_per_run": 6,
+  "catch_up_slots": ["11:00", "19:30"],
+  "require_thumbnail": true,
+  "thumbnail": { "names": ["thumbnail"], "extensions": [".jpg", ".jpeg", ".png"], "max_mb": 2 },
+  "title_max_chars": 100,
+  "tags_max_chars": 480,
+  "short_title_must_contain": "#Shorts",
+  "description_must_contain_any": ["#TheMysteryPuraan"],
+  "youtube": { "category": "24", "language": "hi", "made_for_kids": false }
+}
