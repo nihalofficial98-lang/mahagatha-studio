@@ -22,3 +22,4 @@
 - 2026-12-13: ElevenLabs 111,474/132,801 used, 21,327 left (16.1%) - BELOW 20% LINE, owner told.
 - 2026-12-14: ElevenLabs 111,474/132,801 used, 21,327 left (16.1%) - still below 20% line, no change since 12-13.
 - 2026-12-15: ElevenLabs 111,474/132,801 used, 21,327 left (16.1%) - still below 20% line, no change since 12-13.
+- 2026-12-16: ElevenLabs 112,519/132,801 used, 20,282 left (15.3%) - below 20% line; up 1,045 since 12-15 (not from this channel).
