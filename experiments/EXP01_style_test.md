@@ -20,7 +20,7 @@ Tracker: `experiments/EXP01_tracker.csv` (one row per reel, A/B and slot already
 - Same day for both reels of a pair. A and B swap between 11:00 and 19:30 across pairs, so time of day cancels out.
 - Same length (35-55 s), same caption format, same hashtag set, same account, same voice.
 - Script rules from CLAUDE.md apply to both: name the character in the first sentence, simple words, close the loop to the hook, no invented calls to action.
-- All 10 stories come from `source/` and are not yet used. Hooks in the tracker are **drafts: check every fact against the story text** before scripting.
+- All 10 stories come from `source/` and are not yet used. Hooks in the tracker were **checked against the story text on 20 Dec** (see the `hook_check` column; three claims that the text did not support were removed). Hook rule: a famous name or familiar thing in the first five words; unknown names come after the hook.
 
 ## Schedule (adjust if production runs late; keep the pair order)
 | Date | 11:00 | 19:30 |
