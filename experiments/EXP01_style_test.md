@@ -13,13 +13,13 @@ Tracker: `experiments/EXP01_tracker.csv` (one row per reel, A/B and slot already
 ## The two looks
 - **A, current:** the Mahagatha engine as it is today. Same voice, same captions.
 - **B, new look:** AI-generated still illustrations in one fixed style per character (keep a prompt sheet so faces stay consistent), 6-10 images per reel, animated with slow push-ins and parallax in the existing engine. Strongest image plus the hook line as bold text in the first 3 seconds. Same voiceover pipeline, same subtitles.
-- **Step 0, pilot (before the 5 B reels):** make ONE B reel on a throwaway topic. Check (1) does it look clearly better than A, (2) minutes of work, (3) cost. Choose the image tool at this step: try the free options first and write the cost in the tracker. If the pilot does not look better, stop and rethink B before spending more.
+- **Step 0, pilot (before the other 4 B reels):** make the Ganesha Comes to Life B reel first. It is a real test reel, but if it does not look clearly better it is not published and we rethink B. Check (1) does it look clearly better than A, (2) minutes of work, (3) cost. Choose the image tool at this step: try the free options first and write the cost in the tracker. If the pilot does not look better, stop and rethink B before spending more.
 
 ## What is held equal (do not change these)
 - 5 pairs. Inside a pair both topics are similarly famous; which one gets A or B was drawn at random (fixed seed 20261220).
 - Same day for both reels of a pair. A and B swap between 11:00 and 19:30 across pairs, so time of day cancels out.
 - Same length (35-55 s), same caption format, same hashtag set, same account, same voice.
-- Script rules from CLAUDE.md apply to both: name the character in the first sentence, simple words, close the loop to the hook, no invented calls to action.
+- Script rules from CLAUDE.md apply to both: a famous name or familiar thing in the first five words (unknown names after the hook), simple words, close the loop to the hook, no invented calls to action.
 - All 10 stories come from `source/` and are not yet used. Hooks in the tracker were **checked against the story text on 20 Dec** (see the `hook_check` column; three claims that the text did not support were removed). Hook rule: a famous name or familiar thing in the first five words; unknown names come after the hook.
 
 ## Schedule (adjust if production runs late; keep the pair order)
